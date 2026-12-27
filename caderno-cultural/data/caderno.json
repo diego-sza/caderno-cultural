@@ -1,8 +1,577 @@
 {
- "gerado_em": "2026-12-27T17:57+00:00",
+ "gerado_em": "2026-12-27T22:01+00:00",
  "secoes": {
   "ultima_chance": [],
   "quinzena": [
+   {
+    "id": "tmdb:891621",
+    "tipo": "filme",
+    "titulo": "Cavalo Selvagem Nove",
+    "titulo_original": "Wild Horse Nine",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 54472,
+      "nome": "Martin McDonagh"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 54472,
+      "nome": "Martin McDonagh"
+     }
+    ],
+    "producao": [
+     "Searchlight Pictures",
+     "Blueprint Pictures"
+    ],
+    "elenco": [],
+    "paises": [
+     "GB",
+     "US"
+    ],
+    "duracao": 120,
+    "data_br": "2026-11-05",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2026-12-27",
+      "hora": "20:20",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "20:20",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "20:20",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-01",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
+    "link": "https://www.themoviedb.org/movie/891621",
+    "pontos": {
+     "base": 11.12,
+     "afinidade": 0,
+     "total": 13.12
+    },
+    "motivos": [
+     "diretor com 5 filmes bem avaliados",
+     "produção Searchlight Pictures",
+     "nota 7.9 no TMDB"
+    ],
+    "tracos": [
+     "genero:35",
+     "genero:80",
+     "genero:53",
+     "pais:GB",
+     "pais:US",
+     "diretor:54472",
+     "idioma:en"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Disney",
+    "link_ingresso": "https://www.ingresso.com/filme/cavalo-selvagem-nove?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:848700",
+    "tipo": "filme",
+    "titulo": "Minotauro",
+    "titulo_original": "Minotaure",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 68519,
+      "nome": "Андрей Звягинцев"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 3026073,
+      "nome": "Семён Ляшенко"
+     },
+     {
+      "id": 68519,
+      "nome": "Андрей Звягинцев"
+     }
+    ],
+    "producao": [
+     "MK Productions",
+     "CG Cinéma"
+    ],
+    "elenco": [],
+    "paises": [
+     "FR",
+     "LV",
+     "US",
+     "CH",
+     "DE",
+     "TR"
+    ],
+    "duracao": 141,
+    "data_br": "2026-11-20",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2026-12-27",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "20:40",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "21:10",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/3MMxmWhcGJTboXgw6HMAgwbvWuA.jpg",
+    "link": "https://www.themoviedb.org/movie/848700",
+    "pontos": {
+     "base": 7.5,
+     "afinidade": 0,
+     "total": 11.5
+    },
+    "motivos": [
+     "diretor com 5 filmes bem avaliados"
+    ],
+    "tracos": [
+     "genero:18",
+     "genero:80",
+     "genero:53",
+     "pais:FR",
+     "pais:LV",
+     "pais:US",
+     "pais:CH",
+     "pais:DE",
+     "pais:TR",
+     "diretor:68519",
+     "idioma:fr"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Imovision",
+    "link_ingresso": "https://www.ingresso.com/filme/minotauro?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1765072",
+    "tipo": "filme",
+    "titulo": "Tudo Pode Ser Visto",
+    "titulo_original": "You Can See Everything",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 1212667,
+      "nome": "Nathan Fielder"
+     },
+     {
+      "id": 1405665,
+      "nome": "Lance Oppenheim"
+     }
+    ],
+    "roteiro": [],
+    "producao": [
+     "Blow Out Productions",
+     "To Be Formed"
+    ],
+    "elenco": [
+     {
+      "id": 71070,
+      "nome": "Amanda Seyfried"
+     }
+    ],
+    "paises": [
+     "US"
+    ],
+    "duracao": 175,
+    "data_br": "2026-11-26",
+    "onde": [
+     {
+      "sala": "Cine Marquise Paulista",
+      "horas": [
+       "16:15",
+       "17:15"
+      ],
+      "dublado": false
+     }
+    ],
+    "sessoes": [
+     {
+      "data": "2026-12-27",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "20:00",
+      "sala": "Cinesystem Belas Artes Frei Caneca",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "20:00",
+      "sala": "Cinesystem Belas Artes Frei Caneca",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
+    "link": "https://www.themoviedb.org/movie/1765072",
+    "pontos": {
+     "base": 7.12,
+     "afinidade": 0,
+     "total": 10.12
+    },
+    "motivos": [
+     "produção A24",
+     "nota 8.2 no TMDB",
+     "marcado como cinema de arte"
+    ],
+    "tracos": [
+     "genero:99",
+     "pais:US",
+     "diretor:1212667",
+     "diretor:1405665",
+     "idioma:en",
+     "duracao:longa"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Sony Pictures",
+    "link_ingresso": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:31767",
+    "tipo": "filme",
+    "titulo": "Os Demônios",
+    "titulo_original": "The Devils",
+    "ano": "1971",
+    "diretores": [
+     {
+      "id": 32327,
+      "nome": "Ken Russell"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 32327,
+      "nome": "Ken Russell"
+     }
+    ],
+    "producao": [
+     "Russo Productions"
+    ],
+    "elenco": [],
+    "paises": [
+     "GB"
+    ],
+    "duracao": 112,
+    "data_br": "1999-04-15",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2026-12-27",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-27",
+      "hora": "20:00",
+      "sala": "Instituto Moreira Salles SP",
+      "lat": -23.55609,
+      "lng": 46.66197,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 9297.4,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-28",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-29",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
+    "link": "https://www.themoviedb.org/movie/31767",
+    "pontos": {
+     "base": 2.6,
+     "afinidade": 0,
+     "total": 8.1
+    },
+    "motivos": [
+     "clássico em tela grande",
+     "nota 7.6 no TMDB"
+    ],
+    "tracos": [
+     "genero:18",
+     "genero:36",
+     "genero:27",
+     "pais:GB",
+     "diretor:32327",
+     "idioma:en"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Vitrine Filmes",
+    "link_ingresso": "https://www.ingresso.com/filme/os-demonios?city=sao-paulo",
+    "epoca": "antigo"
+   },
    {
     "id": "tmdb:1381273",
     "tipo": "filme",
@@ -13,6 +582,22 @@
      {
       "id": 20561,
       "nome": "James Gray"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 20561,
+      "nome": "James Gray"
+     }
+    ],
+    "producao": [
+     "RT Features",
+     "Leone Film Group"
+    ],
+    "elenco": [
+     {
+      "id": 1245,
+      "nome": "Scarlett Johansson"
      }
     ],
     "paises": [
@@ -26,13 +611,93 @@
     ],
     "duracao": 115,
     "data_br": "2026-12-25",
-    "sinopse": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de…",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2026-12-27",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-01",
+      "hora": "20:40",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-01",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "20:40",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "19:00",
+      "sala": "Espaço Petrobras de Cinema",
+      "lat": -23.55664,
+      "lng": -46.65837,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.9,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "20:40",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     }
+    ],
     "poster": "https://image.tmdb.org/t/p/w185/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
     "link": "https://www.themoviedb.org/movie/1381273",
     "pontos": {
      "base": 4.85,
      "afinidade": 0,
-     "total": 4.85
+     "total": 6.85
     },
     "motivos": [
      "produção RT Features",
@@ -53,7 +718,372 @@
      "diretor:20561",
      "idioma:en"
     ],
-    "descoberta": false
+    "descoberta": true,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Diamond",
+    "link_ingresso": "https://www.ingresso.com/filme/tigre-de-papel?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1074074",
+    "tipo": "filme",
+    "titulo": "O Ser Querido",
+    "titulo_original": "El ser querido",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 96690,
+      "nome": "Rodrigo Sorogoyen"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 1303404,
+      "nome": "Isabel Peña"
+     },
+     {
+      "id": 96690,
+      "nome": "Rodrigo Sorogoyen"
+     }
+    ],
+    "producao": [
+     "Movistar Plus",
+     "Caballo Films"
+    ],
+    "elenco": [],
+    "paises": [
+     "ES",
+     "FR"
+    ],
+    "duracao": 135,
+    "data_br": "2026-11-26",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-02",
+      "hora": "15:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "15:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
+    "link": "https://www.themoviedb.org/movie/1074074",
+    "pontos": {
+     "base": 7.97,
+     "afinidade": 0,
+     "total": 11.97
+    },
+    "motivos": [
+     "diretor com 3 filmes bem avaliados",
+     "produção Le Pacte",
+     "nota 7.1 no TMDB"
+    ],
+    "tracos": [
+     "genero:18",
+     "pais:ES",
+     "pais:FR",
+     "diretor:96690",
+     "idioma:es"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Vitrine Filmes",
+    "link_ingresso": "https://www.ingresso.com/filme/o-ser-querido?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1437696",
+    "tipo": "filme",
+    "titulo": "A Terra do Meu Pai",
+    "titulo_original": "Fatherland",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 64194,
+      "nome": "Paweł Pawlikowski"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 64194,
+      "nome": "Paweł Pawlikowski"
+     },
+     {
+      "id": 17549,
+      "nome": "Hendrik Handloegten"
+     }
+    ],
+    "producao": [
+     "Our Films",
+     "Extreme Emotions"
+    ],
+    "elenco": [],
+    "paises": [
+     "PL",
+     "DE",
+     "FR",
+     "IT",
+     "GB",
+     "FI"
+    ],
+    "duracao": 82,
+    "data_br": "2026-10-29",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-02",
+      "hora": "13:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "16:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "13:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "16:00",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/5ppRUNVOcmw1oend2FgLMVRGm3x.jpg",
+    "link": "https://www.themoviedb.org/movie/1437696",
+    "pontos": {
+     "base": 5.4,
+     "afinidade": 0,
+     "total": 9.4
+    },
+    "motivos": [
+     "diretor com 2 filmes bem avaliados",
+     "produção MUBI"
+    ],
+    "tracos": [
+     "genero:18",
+     "genero:36",
+     "pais:PL",
+     "pais:DE",
+     "pais:FR",
+     "pais:IT",
+     "pais:GB",
+     "pais:FI",
+     "diretor:64194",
+     "idioma:en"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Imovision",
+    "link_ingresso": "https://www.ingresso.com/filme/a-terra-do-meu-pai?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1422041",
+    "tipo": "filme",
+    "titulo": "A Bola Preta",
+    "titulo_original": "La bola negra",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 95606,
+      "nome": "Javier Ambrossi"
+     },
+     {
+      "id": 1443615,
+      "nome": "Javier Calvo"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 95606,
+      "nome": "Javier Ambrossi"
+     },
+     {
+      "id": 1443615,
+      "nome": "Javier Calvo"
+     },
+     {
+      "id": 3337887,
+      "nome": "Alberto Conejero"
+     }
+    ],
+    "producao": [
+     "Movistar Plus",
+     "Le Pacte"
+    ],
+    "elenco": [],
+    "paises": [
+     "ES",
+     "FR"
+    ],
+    "duracao": 155,
+    "data_br": "2027-01-14",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-07",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-08",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-09",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-10",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-11",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     },
+     {
+      "data": "2027-01-12",
+      "hora": "20:50",
+      "sala": "Cine Tutu",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/66Pj7O90qWce4pYZYKriVkFNcOS.jpg",
+    "link": "https://www.themoviedb.org/movie/1422041",
+    "pontos": {
+     "base": 5.43,
+     "afinidade": 0,
+     "total": 7.43
+    },
+    "motivos": [
+     "produção Le Pacte",
+     "nota 7.8 no TMDB"
+    ],
+    "tracos": [
+     "genero:18",
+     "genero:10752",
+     "pais:ES",
+     "pais:FR",
+     "diretor:95606",
+     "diretor:1443615",
+     "idioma:es",
+     "duracao:longa"
+    ],
+    "descoberta": true,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "Paris Filmes",
+    "link_ingresso": "https://www.ingresso.com/filme/a-bola-preta?city=sao-paulo",
+    "epoca": "lancamento"
    }
   ],
   "radar": [
@@ -69,6 +1099,21 @@
       "nome": "Lauren Montgomery"
      }
     ],
+    "roteiro": [
+     {
+      "id": 1252484,
+      "nome": "Tim Hedrick"
+     },
+     {
+      "id": 109542,
+      "nome": "Christopher L. Yost"
+     }
+    ],
+    "producao": [
+     "Nickelodeon Movies",
+     "Paramount Pictures"
+    ],
+    "elenco": [],
     "paises": [
      "US",
      "KR",
@@ -76,18 +1121,19 @@
     ],
     "duracao": 99,
     "data_br": null,
-    "sinopse": "O Avatar Aang, o último mestre do ar do mundo, toma conhecimento de um poder antigo que poderia salvar sua cultura da extinção. Com a ajuda de seus amigos, ele embarca em uma busca global para encontrá-lo antes que caia em mãos erradas…",
+    "onde": [],
+    "sessoes": [],
     "poster": "https://image.tmdb.org/t/p/w185/tiUtJXN4OZaK2PQM0q8mbbBgKS4.jpg",
     "link": "https://www.themoviedb.org/movie/980431",
     "pontos": {
-     "base": 10.58,
+     "base": 12.08,
      "afinidade": 0,
-     "total": 10.58
+     "total": 12.08
     },
     "motivos": [
+     "diretor de animação reconhecido",
      "diretor com 6 filmes bem avaliados",
-     "nota 8.9 no TMDB",
-     "ainda sem data no Brasil"
+     "nota 8.9 no TMDB"
     ],
     "tracos": [
      "genero:16",
@@ -100,85 +1146,138 @@
      "diretor:74863",
      "idioma:en"
     ],
-    "descoberta": false
+    "descoberta": false,
+    "animacao": true,
+    "estudio": "Nickelodeon Movies",
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
    },
    {
-    "id": "tmdb:1591675",
+    "id": "tmdb:1588237",
     "tipo": "filme",
-    "titulo": "ルックバック",
-    "titulo_original": "ルックバック",
-    "ano": "2026",
+    "titulo": "O Capítulo Perdido: A Vingança de Yuki",
+    "titulo_original": "The Lost Chapter: Yuki's Revenge",
+    "ano": "2025",
     "diretores": [
      {
-      "id": 25645,
-      "nome": "Hirokazu Kore-eda"
+      "id": 138,
+      "nome": "Quentin Tarantino"
+     }
+    ],
+    "roteiro": [],
+    "producao": [
+     "Epic Games",
+     "The Third Floor"
+    ],
+    "elenco": [
+     {
+      "id": 138,
+      "nome": "Quentin Tarantino"
      }
     ],
     "paises": [
-     "JP"
+     "US"
     ],
-    "duracao": 100,
+    "duracao": 11,
     "data_br": null,
-    "sinopse": "",
-    "poster": "https://image.tmdb.org/t/p/w185/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
-    "link": "https://www.themoviedb.org/movie/1591675",
+    "onde": [],
+    "sessoes": [],
+    "poster": "https://image.tmdb.org/t/p/w185/clyc29xcK0gXii0Sg3ugCiDIPBa.jpg",
+    "link": "https://www.themoviedb.org/movie/1588237",
     "pontos": {
-     "base": 10.5,
+     "base": 10.0,
      "afinidade": 0,
-     "total": 10.5
+     "total": 10.0
     },
     "motivos": [
-     "diretor com 11 filmes bem avaliados",
-     "nota 8.5 no TMDB",
+     "técnica: adult animation",
+     "diretor com 12 filmes bem avaliados",
      "ainda sem data no Brasil"
     ],
     "tracos": [
-     "genero:18",
-     "pais:JP",
-     "diretor:25645",
-     "idioma:ja"
+     "genero:16",
+     "genero:28",
+     "genero:80",
+     "pais:US",
+     "diretor:138",
+     "idioma:en",
+     "duracao:curta"
     ],
-    "descoberta": false
+    "descoberta": false,
+    "animacao": true,
+    "estudio": "Epic Games",
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
    },
    {
-    "id": "tmdb:1623160",
+    "id": "tmdb:1007757",
     "tipo": "filme",
-    "titulo": "Em Nome de Outro",
-    "titulo_original": "En nombre de otro",
+    "titulo": "Como Mágica",
+    "titulo_original": "Swapped",
     "ano": "2026",
     "diretores": [
      {
-      "id": 1051305,
-      "nome": "Oriol Paulo"
+      "id": 121830,
+      "nome": "Nathan Greno"
      }
     ],
+    "roteiro": [
+     {
+      "id": 1313762,
+      "nome": "Christian Magalhaes"
+     },
+     {
+      "id": 1313763,
+      "nome": "Robert Snow"
+     },
+     {
+      "id": 1492059,
+      "nome": "John Whittington"
+     }
+    ],
+    "producao": [
+     "Skydance Animation",
+     "Skydance Animation"
+    ],
+    "elenco": [],
     "paises": [
+     "US",
      "ES"
     ],
-    "duracao": 126,
+    "duracao": 102,
     "data_br": null,
-    "sinopse": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
-    "poster": "https://image.tmdb.org/t/p/w185/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
-    "link": "https://www.themoviedb.org/movie/1623160",
+    "onde": [],
+    "sessoes": [],
+    "poster": "https://image.tmdb.org/t/p/w185/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg",
+    "link": "https://www.themoviedb.org/movie/1007757",
     "pontos": {
-     "base": 9.44,
+     "base": 9.56,
      "afinidade": 0,
-     "total": 9.44
+     "total": 9.56
     },
     "motivos": [
-     "diretor com 5 filmes bem avaliados",
-     "nota 7.8 no TMDB",
-     "ainda sem data no Brasil"
+     "diretor de animação reconhecido",
+     "diretor com 3 filmes bem avaliados",
+     "nota 8.8 no TMDB"
     ],
     "tracos": [
-     "genero:9648",
-     "genero:53",
-     "genero:80",
+     "genero:12",
+     "genero:16",
+     "genero:10751",
+     "genero:14",
+     "pais:US",
      "pais:ES",
-     "diretor:1051305",
-     "idioma:es"
+     "diretor:121830",
+     "idioma:en"
     ],
-    "descoberta": false
+    "descoberta": false,
+    "animacao": true,
+    "estudio": "Skydance Animation",
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
    },
    {
     "id": "tmdb:1299655",
@@ -192,13 +1291,25 @@
       "nome": "Richard Linklater"
      }
     ],
+    "roteiro": [
+     {
+      "id": 1164689,
+      "nome": "Robert Kaplow"
+     }
+    ],
+    "producao": [
+     "Detour Filmproduction",
+     "Sony Pictures Classics"
+    ],
+    "elenco": [],
     "paises": [
      "IE",
      "US"
     ],
     "duracao": 100,
     "data_br": null,
-    "sinopse": "Na noite de 31 de março de 1943, o lendário letrista Lorenz Hart enfrenta sua autoconfiança abalada no bar Sardi's, enquanto seu ex-colaborador Richard Rodgers comemora a noite de estreia de seu inovador musical \"Oklahoma!\".",
+    "onde": [],
+    "sessoes": [],
     "poster": "https://image.tmdb.org/t/p/w185/9RpNqMynVFX0FdEuYZMcxuVNEBy.jpg",
     "link": "https://www.themoviedb.org/movie/1299655",
     "pontos": {
@@ -219,98 +1330,154 @@
      "diretor:564",
      "idioma:en"
     ],
-    "descoberta": false
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
    },
    {
-    "id": "tmdb:1621552",
+    "id": "tmdb:829202",
     "tipo": "filme",
-    "titulo": "A Captura",
-    "titulo_original": "La captura",
-    "ano": "2026",
+    "titulo": "앨리",
+    "titulo_original": "앨리",
+    "ano": "2027",
     "diretores": [
      {
-      "id": 964826,
-      "nome": "Chava Cartas"
+      "id": 21684,
+      "nome": "Bong Joon-ho"
      }
     ],
-    "paises": [
-     "MX"
+    "roteiro": [
+     {
+      "id": 21684,
+      "nome": "Bong Joon-ho"
+     },
+     {
+      "id": 2919106,
+      "nome": "유재선"
+     }
     ],
-    "duracao": 91,
+    "producao": [
+     "Barunson C&C",
+     "CJ ENM"
+    ],
+    "elenco": [],
+    "paises": [
+     "KR",
+     "FR"
+    ],
+    "duracao": 0,
     "data_br": null,
-    "sinopse": "Dois policiais mexicanos precisam sobreviver às últimas horas de seu turno após cruzarem o caminho de um chefe de cartel implacável.",
-    "poster": "https://image.tmdb.org/t/p/w185/z1BazG57E5JaNbxQ5kpXt8h8whv.jpg",
-    "link": "https://www.themoviedb.org/movie/1621552",
+    "onde": [],
+    "sessoes": [],
+    "poster": "https://image.tmdb.org/t/p/w185/bRrRysb0INIRmB8gSXkAKqf8O9r.jpg",
+    "link": "https://www.themoviedb.org/movie/829202",
     "pontos": {
-     "base": 8.42,
+     "base": 9.0,
      "afinidade": 0,
-     "total": 8.42
+     "total": 9.0
     },
     "motivos": [
-     "diretor com 3 filmes bem avaliados",
-     "nota 8.7 no TMDB",
+     "diretor de animação reconhecido",
+     "diretor com 5 filmes bem avaliados",
      "ainda sem data no Brasil"
     ],
     "tracos": [
-     "genero:80",
-     "genero:28",
-     "genero:53",
-     "pais:MX",
-     "diretor:964826",
-     "idioma:es"
-    ],
-    "descoberta": true
-   },
-   {
-    "id": "tmdb:1007757",
-    "tipo": "filme",
-    "titulo": "Como Mágica",
-    "titulo_original": "Swapped",
-    "ano": "2026",
-    "diretores": [
-     {
-      "id": 121830,
-      "nome": "Nathan Greno"
-     }
-    ],
-    "paises": [
-     "US",
-     "ES"
-    ],
-    "duracao": 102,
-    "data_br": null,
-    "sinopse": "Uma pequena criatura da floresta e um pássaro majestoso trocam de corpo e precisam se unir para sobreviver à aventura mais incrível de suas vidas.",
-    "poster": "https://image.tmdb.org/t/p/w185/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg",
-    "link": "https://www.themoviedb.org/movie/1007757",
-    "pontos": {
-     "base": 8.06,
-     "afinidade": 0,
-     "total": 8.06
-    },
-    "motivos": [
-     "diretor com 3 filmes bem avaliados",
-     "nota 8.8 no TMDB",
-     "ainda sem data no Brasil"
-    ],
-    "tracos": [
-     "genero:12",
      "genero:16",
      "genero:10751",
-     "genero:14",
-     "pais:US",
-     "pais:ES",
-     "diretor:121830",
-     "idioma:en"
+     "genero:12",
+     "pais:KR",
+     "pais:FR",
+     "diretor:21684",
+     "idioma:ko"
     ],
-    "descoberta": true
+    "descoberta": true,
+    "animacao": true,
+    "estudio": "Barunson C&C",
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1498729",
+    "tipo": "filme",
+    "titulo": "Brunello: The Gracious Visionary",
+    "titulo_original": "Brunello - Il visionario garbato",
+    "ano": "2025",
+    "diretores": [
+     {
+      "id": 65314,
+      "nome": "Giuseppe Tornatore"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 65314,
+      "nome": "Giuseppe Tornatore"
+     }
+    ],
+    "producao": [
+     "RAI Cinema",
+     "MasiFilm"
+    ],
+    "elenco": [],
+    "paises": [
+     "IT"
+    ],
+    "duracao": 121,
+    "data_br": null,
+    "onde": [],
+    "sessoes": [],
+    "poster": "https://image.tmdb.org/t/p/w185/kpnsAPMYzLxDPNv4yIxACCWQ6qg.jpg",
+    "link": "https://www.themoviedb.org/movie/1498729",
+    "pontos": {
+     "base": 8.0,
+     "afinidade": 0,
+     "total": 8.0
+    },
+    "motivos": [
+     "diretor com 10 filmes bem avaliados",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:99",
+     "genero:18",
+     "pais:IT",
+     "diretor:65314",
+     "idioma:it"
+    ],
+    "descoberta": true,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "lancamento"
    }
   ]
  },
  "estatisticas": {
-  "candidatos": 367,
-  "quinzena_avaliados": 27,
-  "radar_avaliados": 137,
+  "candidatos": 469,
+  "quinzena_avaliados": 47,
+  "radar_avaliados": 138,
+  "ultima_avaliados": 0,
+  "filmes_em_cartaz": 27,
+  "salas_com_filmes": 4,
+  "ingresso_filmes": 47,
+  "ingresso_estreias": 119,
+  "sessoes_total": 4005,
+  "sessoes_sem_casar": 0,
   "erros": 0
  },
+ "avisos": [
+  "Cinemateca Brasileira: nenhum filme reconhecido na página",
+  "Cinusp Paulo Emílio: nenhum filme reconhecido na página",
+  "Circuito Spcine Olido: nenhum filme reconhecido na página",
+  "Circuito Spcine CCSP: nenhum filme reconhecido na página",
+  "Ingresso.com, Espaço Petrobras de Cinema / Anexo: Expecting value: line 1 column 1 (char 0)",
+  "Ingresso.com, Sato Cinema: Expecting value: line 1 column 1 (char 0)"
+ ],
+ "sem_casar": [],
  "erros": []
 }
