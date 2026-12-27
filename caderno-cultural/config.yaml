@@ -1,0 +1,90 @@
+# Caderno Cultural: regras de seleção
+# Pode editar à vontade pelo próprio GitHub (ícone de lápis). Vale na próxima coleta.
+
+janelas:
+  quinzena_dias: 15        # "Nesta quinzena": estreias até N dias à frente
+  recentes_dias: 7         # inclui o que estreou há até N dias
+  radar_dias: 120          # "No radar": estreias de 15 a N dias à frente
+  radar_sem_data_meses: 18 # filmes de autores sem data no Brasil lançados lá fora há até N meses
+
+limites:
+  quinzena: 8              # máximo de itens por seção
+  radar: 6
+  descoberta_fracao: 0.25  # parte das vagas reservada a itens fora do seu perfil
+  corte_minimo: 4.0        # pontuação mínima para entrar no caderno
+
+# Um diretor é "autor" se tem pelo menos N filmes bem avaliados
+autor:
+  filmes_minimos: 2
+  nota_minima: 7.0
+  votos_minimos: 150
+
+pesos:
+  autor_por_filme: 1.2     # por filme bem avaliado do diretor (até o teto)
+  autor_teto: 6.0
+  autor_seguido: 6.0       # diretor que você marcou para seguir
+  produtora_arte: 2.0
+  nao_franquia: 1.0
+  franquia: -3.0
+  nota_propria: 1.5        # quando o filme já tem nota relevante (por ponto acima de 6.5)
+  idioma_nao_ingles: 0.5
+  palavra_chave_arte: 1.0
+  documentario: 0.5
+  afinidade_teto: 4.0      # quanto suas avaliações podem somar ou tirar
+
+# Produtoras e distribuidoras associadas a cinema autoral (comparação por trecho do nome)
+produtoras_arte:
+  - A24
+  - Neon
+  - Mubi
+  - Janus
+  - Criterion
+  - Les Films du Losange
+  - Memento
+  - Komplizen
+  - Match Factory
+  - Wild Bunch
+  - Celluloid Dreams
+  - Pyramide
+  - MK2
+  - Le Pacte
+  - Ad Vitam
+  - Sony Pictures Classics
+  - Focus Features
+  - Searchlight
+  - Annapurna
+  - Plan B
+  - Kino Lorber
+  - Vitrine Filmes
+  - Imovision
+  - Pandora Filmes
+  - Embaúba
+  - Fênix Filmes
+  - Zeta Filmes
+  - O2 Play
+  - Bonfilm
+  - Scópio
+  - Desvia
+  - Videofilmes
+  - Gullane
+  - RT Features
+  - Rei Pictures
+  - Mostra Internacional
+
+palavras_chave_arte:
+  - independent film
+  - arthouse
+  - slow cinema
+  - auteur
+  - experimental film
+  - art film
+
+# Pesos das suas respostas no aprendizado
+respostas:
+  imperdivel: 2.0
+  curioso: 1.0
+  nao: -1.5
+  excelente: 3.0
+  bom: 1.5
+  ok: 0.0
+  naogostei: -2.0
