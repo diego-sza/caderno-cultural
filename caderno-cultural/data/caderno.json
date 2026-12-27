@@ -1,0 +1,316 @@
+{
+ "gerado_em": "2026-12-27T17:57+00:00",
+ "secoes": {
+  "ultima_chance": [],
+  "quinzena": [
+   {
+    "id": "tmdb:1381273",
+    "tipo": "filme",
+    "titulo": "Tigre de Papel",
+    "titulo_original": "Paper Tiger",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 20561,
+      "nome": "James Gray"
+     }
+    ],
+    "paises": [
+     "US",
+     "BR",
+     "IT",
+     "FR",
+     "CY",
+     "GB",
+     "QA"
+    ],
+    "duracao": 115,
+    "data_br": "2026-12-25",
+    "sinopse": "Tigre de Papel acompanha a história de dois irmãos em busca do sonho americano. Enquanto o engenheiro Irwin Pearl construiu uma família com Hester, Gary seguiu carreira na polícia. Quando Gary apresenta ao irmão uma oportunidade de…",
+    "poster": "https://image.tmdb.org/t/p/w185/f6S1rwC1oGl2vlw15wiEC0V2Z6V.jpg",
+    "link": "https://www.themoviedb.org/movie/1381273",
+    "pontos": {
+     "base": 4.85,
+     "afinidade": 0,
+     "total": 4.85
+    },
+    "motivos": [
+     "produção RT Features",
+     "nota 7.1 no TMDB",
+     "marcado como cinema de arte"
+    ],
+    "tracos": [
+     "genero:80",
+     "genero:18",
+     "genero:53",
+     "pais:US",
+     "pais:BR",
+     "pais:IT",
+     "pais:FR",
+     "pais:CY",
+     "pais:GB",
+     "pais:QA",
+     "diretor:20561",
+     "idioma:en"
+    ],
+    "descoberta": false
+   }
+  ],
+  "radar": [
+   {
+    "id": "tmdb:980431",
+    "tipo": "filme",
+    "titulo": "Avatar Aang: O Último Mestre do Ar",
+    "titulo_original": "Avatar Aang: The Last Airbender",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 74863,
+      "nome": "Lauren Montgomery"
+     }
+    ],
+    "paises": [
+     "US",
+     "KR",
+     "AU"
+    ],
+    "duracao": 99,
+    "data_br": null,
+    "sinopse": "O Avatar Aang, o último mestre do ar do mundo, toma conhecimento de um poder antigo que poderia salvar sua cultura da extinção. Com a ajuda de seus amigos, ele embarca em uma busca global para encontrá-lo antes que caia em mãos erradas…",
+    "poster": "https://image.tmdb.org/t/p/w185/tiUtJXN4OZaK2PQM0q8mbbBgKS4.jpg",
+    "link": "https://www.themoviedb.org/movie/980431",
+    "pontos": {
+     "base": 10.58,
+     "afinidade": 0,
+     "total": 10.58
+    },
+    "motivos": [
+     "diretor com 6 filmes bem avaliados",
+     "nota 8.9 no TMDB",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:16",
+     "genero:12",
+     "genero:14",
+     "genero:28",
+     "pais:US",
+     "pais:KR",
+     "pais:AU",
+     "diretor:74863",
+     "idioma:en"
+    ],
+    "descoberta": false
+   },
+   {
+    "id": "tmdb:1591675",
+    "tipo": "filme",
+    "titulo": "ルックバック",
+    "titulo_original": "ルックバック",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 25645,
+      "nome": "Hirokazu Kore-eda"
+     }
+    ],
+    "paises": [
+     "JP"
+    ],
+    "duracao": 100,
+    "data_br": null,
+    "sinopse": "",
+    "poster": "https://image.tmdb.org/t/p/w185/6eXDHPwPDTZTgf4wuGIP49bxxJV.jpg",
+    "link": "https://www.themoviedb.org/movie/1591675",
+    "pontos": {
+     "base": 10.5,
+     "afinidade": 0,
+     "total": 10.5
+    },
+    "motivos": [
+     "diretor com 11 filmes bem avaliados",
+     "nota 8.5 no TMDB",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:18",
+     "pais:JP",
+     "diretor:25645",
+     "idioma:ja"
+    ],
+    "descoberta": false
+   },
+   {
+    "id": "tmdb:1623160",
+    "tipo": "filme",
+    "titulo": "Em Nome de Outro",
+    "titulo_original": "En nombre de otro",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 1051305,
+      "nome": "Oriol Paulo"
+     }
+    ],
+    "paises": [
+     "ES"
+    ],
+    "duracao": 126,
+    "data_br": null,
+    "sinopse": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
+    "poster": "https://image.tmdb.org/t/p/w185/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+    "link": "https://www.themoviedb.org/movie/1623160",
+    "pontos": {
+     "base": 9.44,
+     "afinidade": 0,
+     "total": 9.44
+    },
+    "motivos": [
+     "diretor com 5 filmes bem avaliados",
+     "nota 7.8 no TMDB",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:9648",
+     "genero:53",
+     "genero:80",
+     "pais:ES",
+     "diretor:1051305",
+     "idioma:es"
+    ],
+    "descoberta": false
+   },
+   {
+    "id": "tmdb:1299655",
+    "tipo": "filme",
+    "titulo": "Blue Moon: Música e Solidão",
+    "titulo_original": "Blue Moon",
+    "ano": "2025",
+    "diretores": [
+     {
+      "id": 564,
+      "nome": "Richard Linklater"
+     }
+    ],
+    "paises": [
+     "IE",
+     "US"
+    ],
+    "duracao": 100,
+    "data_br": null,
+    "sinopse": "Na noite de 31 de março de 1943, o lendário letrista Lorenz Hart enfrenta sua autoconfiança abalada no bar Sardi's, enquanto seu ex-colaborador Richard Rodgers comemora a noite de estreia de seu inovador musical \"Oklahoma!\".",
+    "poster": "https://image.tmdb.org/t/p/w185/9RpNqMynVFX0FdEuYZMcxuVNEBy.jpg",
+    "link": "https://www.themoviedb.org/movie/1299655",
+    "pontos": {
+     "base": 9.27,
+     "afinidade": 0,
+     "total": 9.27
+    },
+    "motivos": [
+     "diretor com 9 filmes bem avaliados",
+     "produção Sony Pictures Classics",
+     "nota 6.7 no TMDB"
+    ],
+    "tracos": [
+     "genero:36",
+     "genero:18",
+     "pais:IE",
+     "pais:US",
+     "diretor:564",
+     "idioma:en"
+    ],
+    "descoberta": false
+   },
+   {
+    "id": "tmdb:1621552",
+    "tipo": "filme",
+    "titulo": "A Captura",
+    "titulo_original": "La captura",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 964826,
+      "nome": "Chava Cartas"
+     }
+    ],
+    "paises": [
+     "MX"
+    ],
+    "duracao": 91,
+    "data_br": null,
+    "sinopse": "Dois policiais mexicanos precisam sobreviver às últimas horas de seu turno após cruzarem o caminho de um chefe de cartel implacável.",
+    "poster": "https://image.tmdb.org/t/p/w185/z1BazG57E5JaNbxQ5kpXt8h8whv.jpg",
+    "link": "https://www.themoviedb.org/movie/1621552",
+    "pontos": {
+     "base": 8.42,
+     "afinidade": 0,
+     "total": 8.42
+    },
+    "motivos": [
+     "diretor com 3 filmes bem avaliados",
+     "nota 8.7 no TMDB",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:80",
+     "genero:28",
+     "genero:53",
+     "pais:MX",
+     "diretor:964826",
+     "idioma:es"
+    ],
+    "descoberta": true
+   },
+   {
+    "id": "tmdb:1007757",
+    "tipo": "filme",
+    "titulo": "Como Mágica",
+    "titulo_original": "Swapped",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 121830,
+      "nome": "Nathan Greno"
+     }
+    ],
+    "paises": [
+     "US",
+     "ES"
+    ],
+    "duracao": 102,
+    "data_br": null,
+    "sinopse": "Uma pequena criatura da floresta e um pássaro majestoso trocam de corpo e precisam se unir para sobreviver à aventura mais incrível de suas vidas.",
+    "poster": "https://image.tmdb.org/t/p/w185/2TZiL4ZYOwWeIjGfz3glpMuPqpN.jpg",
+    "link": "https://www.themoviedb.org/movie/1007757",
+    "pontos": {
+     "base": 8.06,
+     "afinidade": 0,
+     "total": 8.06
+    },
+    "motivos": [
+     "diretor com 3 filmes bem avaliados",
+     "nota 8.8 no TMDB",
+     "ainda sem data no Brasil"
+    ],
+    "tracos": [
+     "genero:12",
+     "genero:16",
+     "genero:10751",
+     "genero:14",
+     "pais:US",
+     "pais:ES",
+     "diretor:121830",
+     "idioma:en"
+    ],
+    "descoberta": true
+   }
+  ]
+ },
+ "estatisticas": {
+  "candidatos": 367,
+  "quinzena_avaliados": 27,
+  "radar_avaliados": 137,
+  "erros": 0
+ },
+ "erros": []
+}
