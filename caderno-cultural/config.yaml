@@ -6,12 +6,90 @@ janelas:
   recentes_dias: 7         # inclui o que estreou há até N dias
   radar_dias: 120          # "No radar": estreias de 15 a N dias à frente
   radar_sem_data_meses: 18 # filmes de autores sem data no Brasil lançados lá fora há até N meses
+  ultima_chance_dias: 7    # sessão de repertório cuja última exibição é em até N dias
+  classico_ate: 2000       # filmes até este ano contam como clássicos (dão pontos em sessão)
+  antigo_anos: 5           # no e-mail, filme com N anos ou mais (ou relançamento) aparece como "antigo"
 
 limites:
   quinzena: 8              # máximo de itens por seção
   radar: 6
   descoberta_fracao: 0.25  # parte das vagas reservada a itens fora do seu perfil
   corte_minimo: 4.0        # pontuação mínima para entrar no caderno
+  ultima_chance: 4
+  corte_especial: 9.0      # pontuação para aceitar sessão em tarde de dia útil
+
+# Quando vocês podem ir
+horarios:
+  dia_util_a_partir: 19    # seg a sex, a partir das 19h; sábado e domingo, qualquer hora
+
+# Onde vocês moram (Moema), para ordenar as sessões do mesmo dia pela distância
+casa:
+  lat: -23.6005
+  lng: -46.6660
+
+# Coordenadas aproximadas das salas que não vêm do Ingresso.com
+salas_coordenadas:
+  Cinemateca: [-23.5925, -46.6450]
+  Segall: [-23.5880, -46.6370]
+  CCSP: [-23.5710, -46.6400]
+  Centro Cultural São Paulo: [-23.5710, -46.6400]
+  CineSesc: [-23.5617, -46.6640]
+  IMS: [-23.5560, -46.6620]
+  Moreira Salles: [-23.5560, -46.6620]
+  Itaú Augusta: [-23.5580, -46.6590]
+  Bijou: [-23.5490, -46.6460]
+  Satyros: [-23.5490, -46.6460]
+  CCBB: [-23.5470, -46.6340]
+  Cinusp: [-23.5590, -46.7310]
+  Marquise: [-23.5600, -46.6580]
+
+# Elenco: só aparece no e-mail, não entra na pontuação.
+# Mostra até 3 atores do elenco principal com popularidade no TMDB acima do mínimo.
+elenco:
+  popularidade_minima: 8.0
+  maximo: 3
+
+# Salas de São Paulo
+salas:
+  # Salas favoritas, em ordem de preferência. No mesmo dia, as sessões delas
+  # aparecem primeiro (nesta ordem) e ganham uma estrela. Não mudam a pontuação.
+  # Use um trecho do nome como aparece no Ingresso.com.
+  favoritas:
+    - Kinoplex Itaim
+    - Kinoplex Vila Olímpia
+    - Cinema Belas Artes
+    - Frei Caneca
+  # Salas que NÃO estão no Ingresso.com, acompanhadas pelo AdoroCinema
+  # (Reserva Cultural, Belas Artes e as redes comerciais vêm do Ingresso.com)
+  adorocinema:
+    - CineSesc
+    - Espaço Itaú
+    - Itaú Augusta
+    - Satyros
+    - Bijou
+    - Marquise
+    - IMS
+    - Cinemateca
+    - Spcine
+    - Cinusp
+    - Segall
+  # Contam como salas de arte (dão pontos extras)
+  arte:
+    - Espaço Petrobras
+    - Instituto Moreira Salles
+    - CineSesc
+    - Reserva Cultural
+    - Belas Artes
+    - Espaço Itaú
+    - Itaú Augusta
+    - Satyros
+    - Bijou
+    - Marquise
+    - IMS
+    - Cinemateca
+    - Spcine
+    - Cinusp
+    - Segall
 
 # Um diretor é "autor" se tem pelo menos N filmes bem avaliados
 autor:
@@ -27,10 +105,16 @@ pesos:
   nao_franquia: 1.0
   franquia: -3.0
   nota_propria: 1.5        # quando o filme já tem nota relevante (por ponto acima de 6.5)
+  nota_votos_minimos: 150  # abaixo disso a nota do TMDB é ignorada (evita notas de pré-estreia)
   idioma_nao_ingles: 0.5
   palavra_chave_arte: 1.0
   documentario: 0.5
+  familia: -2.5            # gênero "Família" em filmes que NÃO são animação
   afinidade_teto: 4.0      # quanto suas avaliações podem somar ou tirar
+  sessao_repertorio: 2.0   # sessão em sala de repertório (Cinemateca, CCSP, IMS…)
+  classico: 1.5            # clássico em sessão
+  em_cartaz_arte: 1.0      # em cartaz numa sala de arte
+  distribuidora_arte: 2.0  # distribuidora brasileira de cinema autoral (dado do Ingresso.com)
 
 # Produtoras e distribuidoras associadas a cinema autoral (comparação por trecho do nome)
 produtoras_arte:
@@ -71,6 +155,31 @@ produtoras_arte:
   - Rei Pictures
   - Mostra Internacional
 
+# Distribuidoras no Brasil associadas a cinema autoral (comparação por trecho do nome)
+distribuidoras_arte:
+  - Vitrine
+  - Imovision
+  - Pandora
+  - Mubi
+  - Embaúba
+  - Fênix
+  - Zeta
+  - O2 Play
+  - Bonfilm
+  - Synapse
+  - Autoral
+  - Filmicca
+  - Retrato Filmes
+  - Pagu
+  - Elo Studios
+  - Sato Company
+  - Arteplex
+  - Reserva Cultural
+  - Supo Mungam
+  - Olhar Distribuição
+  - Descoloniza
+  - Mostra Internacional
+
 palavras_chave_arte:
   - independent film
   - arthouse
@@ -79,11 +188,79 @@ palavras_chave_arte:
   - experimental film
   - art film
 
+# Animação: olhar especial, mas com critério.
+# Animação infantil/familiar não perde pontos por ser familiar; em troca,
+# precisa mostrar pelo menos um sinal de qualidade (estúdio de autor, técnica,
+# diretor reconhecido ou nota alta) para não ser rebaixada.
+animacao:
+  bonus_com_qualidade: 1.5     # você trabalha na área: animação boa sobe um pouco
+  estudio: 2.5                 # estúdio associado a animação de autor
+  tecnica: 1.5                 # técnica artesanal ou incomum (stop motion, 2D à mão…)
+  nota_alta: 7.2               # nota (com votos suficientes) que conta como sinal de qualidade
+  sem_sinal: -3.0              # animação sem nenhum sinal de qualidade
+  estudios:
+    - Studio Ghibli
+    - Studio Ponoc
+    - Studio Chizu
+    - Science SARU
+    - Studio 4°C
+    - CoMix Wave
+    - Madhouse
+    - Production I.G
+    - Tokyo Movie Shinsha
+    - Cartoon Saloon
+    - Laika
+    - Aardman
+    - Folivari
+    - Folimage
+    - Les Armateurs
+    - Sacrebleu
+    - Xilam
+    - Prima Linea
+    - Dream Well
+    - Atom Art
+    - Melusine
+    - Lunanime
+    - Mikros
+    - Fortiche
+    - Sony Pictures Animation
+    - Pixar
+    - Annapurna Animation
+    - ShadowMachine
+    - Studio Anima
+    - Filme de Papel
+    - Copa Studio
+    - Birdo
+    - Glaz
+    - National Film Board of Canada
+  tecnicas:
+    - stop motion
+    - stop-motion
+    - hand-drawn animation
+    - traditional animation
+    - 2d animation
+    - rotoscoping
+    - claymation
+    - clay animation
+    - cutout animation
+    - paint-on-glass animation
+    - puppet animation
+    - adult animation
+    - experimental animation
+    - anime
+
+# Jogo de avaliação (link no e-mail)
+jogo:
+  fila: 150                # filmes na fila do jogo (sem fim: você para quando quiser)
+  idiomas: [fr, it, ja, ko, es, pt, de, sv, fa, ru, zh, pl, ro, da]
+
 # Pesos das suas respostas no aprendizado
 respostas:
-  imperdivel: 2.0
-  curioso: 1.0
+  querover: 2.0
+  talvez: 1.0
   nao: -1.5
+  imperdivel: 2.0          # nomes antigos, mantidos para respostas já gravadas
+  curioso: 1.0
   excelente: 3.0
   bom: 1.5
   ok: 0.0
