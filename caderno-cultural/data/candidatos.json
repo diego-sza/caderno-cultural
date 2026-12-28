@@ -1,546 +1,202 @@
 [
  {
-  "titulo": "Scarlet",
-  "original": "果てしなきスカーレット",
-  "data_br": "2026-04-16",
-  "total": 13.55,
+  "titulo": "Apenas uma Ilusão",
+  "original": "Juste une illusion",
+  "data_br": "2026-11-12",
+  "total": 24.58,
   "motivos": [
-   "animação de Studio Chizu",
-   "diretor com 7 filmes bem avaliados",
-   "nota 6.9 no TMDB"
+   "você segue Olivier Nakache",
+   "você segue Éric Toledano",
+   "diretor com 5 filmes bem avaliados",
+   "nota 7.2 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Cavalo Selvagem Nove",
   "original": "Wild Horse Nine",
   "data_br": "2026-11-05",
-  "total": 13.12,
+  "total": 23.12,
   "motivos": [
+   "na sua lista",
+   "você segue Martin McDonagh",
    "diretor com 5 filmes bem avaliados",
    "produção Searchlight Pictures",
-   "nota 7.9 no TMDB"
-  ]
- },
- {
-  "titulo": "窓",
-  "original": "窓",
-  "data_br": "",
-  "total": 13.0,
-  "motivos": [
-   "animação de CoMix Wave Films",
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "宇宙戦艦ヤマト√2199",
-  "original": "宇宙戦艦ヤマト√2199",
-  "data_br": "",
-  "total": 13.0,
-  "motivos": [
-   "animação de Production I.G",
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Avatar Aang: O Último Mestre do Ar",
-  "original": "Avatar Aang: The Last Airbender",
-  "data_br": "",
-  "total": 12.08,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 6 filmes bem avaliados",
-   "nota 8.9 no TMDB",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Ray Gunn",
-  "original": "Ray Gunn",
-  "data_br": "2026-12-03",
-  "total": 12.07,
-  "motivos": [
-   "técnica: adult animation",
-   "diretor com 7 filmes bem avaliados",
-   "nota 7.9 no TMDB"
-  ]
- },
- {
-  "titulo": "O Ser Querido",
-  "original": "El ser querido",
-  "data_br": "2026-11-26",
-  "total": 11.97,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção Le Pacte",
-   "nota 7.1 no TMDB"
-  ]
- },
- {
-  "titulo": "夢みる機械",
-  "original": "夢みる機械",
-  "data_br": "",
-  "total": 11.8,
-  "motivos": [
-   "animação de Madhouse",
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Minotauro",
-  "original": "Minotaure",
-  "data_br": "2026-11-20",
-  "total": 11.5,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "nota 7.9 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Filme não anunciado de Hayao Miyasaki",
   "original": "宮崎駿監督の未発表映画",
   "data_br": "",
-  "total": 11.5,
+  "total": 21.5,
   "motivos": [
    "animação de Studio Ghibli",
-   "diretor com 12 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Kindred Spirits",
-  "original": "Kindred Spirits",
-  "data_br": "",
-  "total": 11.3,
-  "motivos": [
-   "animação de Cartoon Saloon",
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Acossado",
-  "original": "À bout de souffle",
-  "data_br": "1961-03-07",
-  "total": 10.96,
-  "motivos": [
-   "diretor com 8 filmes bem avaliados",
-   "nota 7.5 no TMDB"
-  ]
- },
- {
-  "titulo": "Tudo Pode Ser Visto",
-  "original": "You Can See Everything",
-  "data_br": "2026-11-26",
-  "total": 10.12,
-  "motivos": [
-   "produção A24",
-   "nota 8.2 no TMDB",
-   "marcado como cinema de arte"
-  ]
- },
- {
-  "titulo": "Tarkovsky: Tempo de Viagem",
-  "original": "Tempo di viaggio",
-  "data_br": "2026-12-03",
-  "total": 10.0,
-  "motivos": [
-   "diretor com 8 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "O Capítulo Perdido: A Vingança de Yuki",
-  "original": "The Lost Chapter: Yuki's Revenge",
-  "data_br": "",
-  "total": 10.0,
-  "motivos": [
-   "técnica: adult animation",
+   "você segue Hayao Miyazaki",
    "diretor com 12 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
-  "original": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
-  "data_br": "2025-09-11",
-  "total": 9.92,
-  "motivos": [
-   "técnica: anime",
-   "diretor com 7 filmes bem avaliados",
-   "nota 8.8 no TMDB"
-  ]
- },
- {
-  "titulo": "Cara de Um, Focinho de Outro",
-  "original": "Hoppers",
-  "data_br": "2026-03-05",
-  "total": 9.78,
-  "motivos": [
-   "animação de Pixar",
-   "diretor com 2 filmes bem avaliados",
-   "nota 8.1 no TMDB"
-  ]
- },
- {
-  "titulo": "Como Mágica",
-  "original": "Swapped",
-  "data_br": "",
-  "total": 9.56,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados",
-   "nota 8.8 no TMDB",
-   "ainda sem data no Brasil"
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "A Terra do Meu Pai",
   "original": "Fatherland",
   "data_br": "2026-10-29",
-  "total": 9.4,
+  "total": 20.36,
   "motivos": [
+   "você segue Paweł Pawlikowski",
    "diretor com 2 filmes bem avaliados",
-   "produção MUBI"
+   "produção MUBI",
+   "nota 7.1 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "A Odisseia",
-  "original": "The Odyssey",
-  "data_br": "2026-07-16",
-  "total": 9.32,
+  "titulo": "O Capítulo Perdido: A Vingança de Yuki",
+  "original": "The Lost Chapter: Yuki's Revenge",
+  "data_br": "",
+  "total": 20.0,
   "motivos": [
+   "técnica: adult animation",
+   "você segue Quentin Tarantino",
    "diretor com 12 filmes bem avaliados",
-   "nota 8.0 no TMDB"
-  ]
- },
- {
-  "titulo": "Blue Moon: Música e Solidão",
-  "original": "Blue Moon",
-  "data_br": "",
-  "total": 9.27,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "produção Sony Pictures Classics",
-   "nota 6.7 no TMDB",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Untitled Richard Linklater John Brinkley Project",
-  "original": "Untitled Richard Linklater John Brinkley Project",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "produção Annapurna Pictures"
-  ]
- },
- {
-  "titulo": "Untitled Richard Linklater Bill Hicks Project",
-  "original": "Untitled Richard Linklater Bill Hicks Project",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "produção Focus Features"
-  ]
- },
- {
-  "titulo": "앨리",
-  "original": "앨리",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 5 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Antarctica",
-  "original": "Antarctica",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "produção Searchlight Pictures"
-  ]
- },
- {
-  "titulo": "Honey, Não!",
-  "original": "Honey Don't!",
-  "data_br": "2025-11-06",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "produção Focus Features"
-  ]
- },
- {
-  "titulo": "Go, Beavers!",
-  "original": "Go, Beavers!",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "produção Focus Features"
-  ]
- },
- {
-  "titulo": "Untitled Elon Musk Biopic",
-  "original": "Untitled Elon Musk Biopic",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "produção A24"
-  ]
- },
- {
-  "titulo": "Breakthrough",
-  "original": "Breakthrough",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "produção A24"
-  ]
- },
- {
-  "titulo": "Barn 8",
-  "original": "Barn 8",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados",
-   "produção Searchlight Pictures"
-  ]
- },
- {
-  "titulo": "Untitled Hirokazu Kore-eda Film",
-  "original": "Untitled Hirokazu Kore-eda Film",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 11 filmes bem avaliados",
-   "produção Searchlight Pictures"
-  ]
- },
- {
-  "titulo": "The Heart in Winter",
-  "original": "The Heart in Winter",
-  "data_br": "",
-  "total": 9.0,
-  "motivos": [
-   "diretor com 24 filmes bem avaliados",
-   "produção Focus Features"
   ]
  },
  {
   "titulo": "A Única Saída",
   "original": "어쩔수가없다",
   "data_br": "2026-01-22",
-  "total": 8.99,
+  "total": 19.0,
   "motivos": [
+   "você segue Park Chan-wook",
    "diretor com 9 filmes bem avaliados",
-   "nota 7.5 no TMDB"
+   "nota 7.5 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Frankenstein",
-  "original": "Frankenstein",
-  "data_br": "2025-10-23",
-  "total": 8.62,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 7.6 no TMDB"
-  ]
- },
- {
-  "titulo": "Um Longo Inverno",
-  "original": "A Long Winter",
+  "titulo": "앨리",
+  "original": "앨리",
   "data_br": "",
-  "total": 8.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção MUBI"
-  ]
- },
- {
-  "titulo": "Apenas uma Ilusão",
-  "original": "Juste une illusion",
-  "data_br": "2026-11-12",
-  "total": 8.58,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 7.2 no TMDB"
-  ]
- },
- {
-  "titulo": "Nouvelle Vague",
-  "original": "Nouvelle Vague",
-  "data_br": "2025-12-18",
-  "total": 8.53,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "nota 7.2 no TMDB"
-  ]
- },
- {
-  "titulo": "Cosmic Motors",
-  "original": "Cosmic Motors",
-  "data_br": "",
-  "total": 8.5,
+  "total": 19.0,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 6 filmes bem avaliados"
+   "você segue Bong Joon-ho",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
   ]
  },
  {
   "titulo": "Na Zona Cinzenta",
   "original": "In the Grey",
   "data_br": "2026-05-14",
-  "total": 8.44,
+  "total": 18.44,
   "motivos": [
+   "você segue Guy Ritchie",
    "diretor com 10 filmes bem avaliados",
-   "nota 7.5 no TMDB"
+   "nota 7.5 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Toy Story 5",
   "original": "Toy Story 5",
   "data_br": "2026-06-18",
-  "total": 8.34,
+  "total": 18.35,
   "motivos": [
    "animação de Pixar",
+   "você segue Andrew Stanton",
    "diretor com 4 filmes bem avaliados",
-   "nota 8.2 no TMDB"
+   "nota 8.2 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "A Ilha Esquecida",
   "original": "Forgotten Island",
   "data_br": "2026-09-10",
-  "total": 8.31,
+  "total": 18.35,
   "motivos": [
    "diretor de animação reconhecido",
+   "você segue Joel Crawford",
    "diretor com 3 filmes bem avaliados",
-   "nota 8.0 no TMDB"
-  ]
- },
- {
-  "titulo": "Dia D",
-  "original": "Disclosure Day",
-  "data_br": "2026-06-11",
-  "total": 8.29,
-  "motivos": [
-   "diretor com 24 filmes bem avaliados",
-   "nota 7.4 no TMDB"
+   "nota 8.0 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Uma Batalha Após a Outra",
   "original": "One Battle After Another",
   "data_br": "2025-09-25",
-  "total": 8.26,
+  "total": 18.26,
   "motivos": [
+   "você segue Paul Thomas Anderson",
    "diretor com 8 filmes bem avaliados",
-   "nota 7.3 no TMDB"
-  ]
- },
- {
-  "titulo": "Os Demônios",
-  "original": "The Devils",
-  "data_br": "1999-04-15",
-  "total": 8.1,
-  "motivos": [
-   "clássico em tela grande",
-   "nota 7.6 no TMDB"
-  ]
- },
- {
-  "titulo": "L'histoire de \"Scénario\"",
-  "original": "L'histoire de \"Scénario\"",
-  "data_br": "2025-07-18",
-  "total": 8.0,
-  "motivos": [
-   "diretor com 8 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Brunello: The Gracious Visionary",
-  "original": "Brunello - Il visionario garbato",
-  "data_br": "",
-  "total": 8.0,
-  "motivos": [
-   "diretor com 10 filmes bem avaliados",
-   "ainda sem data no Brasil"
+   "nota 7.3 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Ponto Sem Retorno",
   "original": "The Dog Stars",
   "data_br": "2026-08-27",
-  "total": 7.9,
+  "total": 17.88,
   "motivos": [
+   "você segue Ridley Scott",
    "diretor com 12 filmes bem avaliados",
-   "nota 7.1 no TMDB"
-  ]
- },
- {
-  "titulo": "Covarde",
-  "original": "Les Braves",
-  "data_br": "2026-12-17",
-  "total": 7.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "nota 7.1 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Chairman Spaceman",
   "original": "Chairman Spaceman",
   "data_br": "",
-  "total": 7.8,
+  "total": 17.8,
   "motivos": [
+   "você segue Andrew Stanton",
    "diretor com 4 filmes bem avaliados",
-   "produção Searchlight Pictures"
-  ]
- },
- {
-  "titulo": "The Defender",
-  "original": "The Defender",
-  "data_br": "",
-  "total": 7.8,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados",
-   "produção Searchlight Pictures"
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Em Um Piscar de Olhos",
   "original": "In the Blink of an Eye",
   "data_br": "",
-  "total": 7.8,
+  "total": 17.8,
   "motivos": [
+   "você segue Andrew Stanton",
    "diretor com 4 filmes bem avaliados",
    "produção Searchlight Pictures",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
  {
-  "titulo": "Miraculous : Les Aventures de Ladybug et Chat Noir",
-  "original": "Miraculous : Les Aventures de Ladybug et Chat Noir",
-  "data_br": "",
-  "total": 7.8,
+  "titulo": "Scarlet",
+  "original": "果てしなきスカーレット",
+  "data_br": "2026-04-16",
+  "total": 17.55,
   "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 4 filmes bem avaliados",
-   "ainda sem data no Brasil"
+   "animação de Studio Chizu",
+   "diretor com 7 filmes bem avaliados",
+   "nota 6.9 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Incoerência",
   "original": "지리멸렬",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
+   "você segue Bong Joon-ho",
    "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -548,120 +204,55 @@
   "titulo": "더 제일브레이커",
   "original": "더 제일브레이커",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
-   "diretor com 9 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Sang titre",
-  "original": "Sang titre",
-  "data_br": "2025-07-25",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 8 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Il sognatore indiscreto",
-  "original": "Il sognatore indiscreto",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 10 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Troublemaker",
-  "original": "Troublemaker",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Le Horla",
-  "original": "Le Horla",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Park Chan-wook",
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Shipwrecks of Sicily",
   "original": "Shipwrecks of Sicily",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Life Is a Carnival: A Musical Celebration of Robbie Robertson",
   "original": "Life Is a Carnival: A Musical Celebration of Robbie Robertson",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "A Margem do Rio",
-  "original": "A Margem do Rio",
-  "data_br": "2027-01-07",
-  "total": 7.5,
-  "motivos": [
-   "produção Vitrine Filmes"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "서울 배경의 공포 액션",
   "original": "서울 배경의 공포 액션",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Bong Joon-ho",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Aldeas: A New Story",
   "original": "Aldeas: A New Story",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
+   "você segue Martin Scorsese",
    "diretor com 21 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Sheep in the Box",
-  "original": "箱の中の羊",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 11 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Spinal Tap at Stonehenge: The Final Finale",
-  "original": "Spinal Tap at Stonehenge: The Final Finale",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 8 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "ルックバック",
-  "original": "ルックバック",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 11 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -669,414 +260,212 @@
   "titulo": "Cameron Winter at Carnegie Hall",
   "original": "Cameron Winter at Carnegie Hall",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
+   "você segue Paul Thomas Anderson",
    "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Untitled Dadasaheb Phalke Biopic",
-  "original": "Untitled Dadasaheb Phalke Biopic",
-  "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
   ]
  },
  {
   "titulo": "繁花",
   "original": "繁花",
   "data_br": "",
-  "total": 7.5,
+  "total": 17.5,
   "motivos": [
-   "diretor com 8 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Fjord",
-  "original": "Fjord",
-  "data_br": "2027-02-04",
-  "total": 7.46,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados",
-   "nota 7.3 no TMDB"
-  ]
- },
- {
-  "titulo": "Ladrões",
-  "original": "Caught Stealing",
-  "data_br": "2025-08-28",
-  "total": 7.45,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 6.8 no TMDB"
-  ]
- },
- {
-  "titulo": "A Bola Preta",
-  "original": "La bola negra",
-  "data_br": "2027-01-14",
-  "total": 7.43,
-  "motivos": [
-   "produção Le Pacte",
-   "nota 7.8 no TMDB"
-  ]
- },
- {
-  "titulo": "Gatto",
-  "original": "Gatto",
-  "data_br": "2027-03-04",
-  "total": 7.4,
-  "motivos": [
-   "animação de Pixar",
-   "diretor com 2 filmes bem avaliados"
+   "você segue Wong Kar-wai",
+   "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Duna: Parte Três",
   "original": "Dune: Part Three",
   "data_br": "2026-12-15",
-  "total": 7.39,
+  "total": 17.39,
   "motivos": [
+   "você segue Denis Villeneuve",
    "diretor com 10 filmes bem avaliados",
-   "nota 7.4 no TMDB"
-  ]
- },
- {
-  "titulo": "Eu Sou o Rocky",
-  "original": "I Play Rocky",
-  "data_br": "2026-11-19",
-  "total": 7.03,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "nota 8.1 no TMDB"
-  ]
- },
- {
-  "titulo": "The Street",
-  "original": "The Street",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Merrily We Roll Along",
-  "original": "Merrily We Roll Along",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Siege of Bethlehem",
-  "original": "Siege of Bethlehem",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Cat on a Hot Tin Roof",
-  "original": "Cat on a Hot Tin Roof",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Tower of Terror",
-  "original": "Tower of Terror",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Klara e o Sol",
-  "original": "Klara and the Sun",
-  "data_br": "2026-11-05",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "nota 7.4 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled Grateful Dead Film",
   "original": "Untitled Grateful Dead Film",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Jane",
-  "original": "Jane",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "What Happens at Night",
   "original": "What Happens at Night",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Narco Sub",
-  "original": "Narco Sub",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Veteran",
-  "original": "Veteran",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Emperor",
-  "original": "Emperor",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Naruto",
-  "original": "Naruto",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Billy Please Call Home",
-  "original": "Billy Please Call Home",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Refém Por um Fio",
   "original": "Dead Man's Wire",
   "data_br": "2026-08-20",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Nuclear War: A Scenario",
   "original": "Nuclear War: A Scenario",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 10 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Encore",
-  "original": "Encore",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Denis Villeneuve",
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Wife & Dog",
   "original": "Wife & Dog",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
+   "você segue Guy Ritchie",
    "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "James",
-  "original": "James",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
   ]
  },
  {
   "titulo": "Killing Gawker",
   "original": "Killing Gawker",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Home",
   "original": "Home",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Evel Knievel on Tour",
   "original": "Evel Knievel on Tour",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Damien Chazelle",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Devil in the White City",
   "original": "The Devil in the White City",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Flash Gordon",
-  "original": "Flash Gordon",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled Hawaiian Gangster Project",
   "original": "Untitled Hawaiian Gangster Project",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "My Friend",
   "original": "My Friend",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Gente Ansiosa",
-  "original": "Anxious People",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "O Sacrificio",
   "original": "Sacrifice",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Jack of Spades",
-  "original": "Jack of Spades",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 13 filmes bem avaliados"
+   "você segue Damien Chazelle",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "You Should Be Dancing",
   "original": "You Should Be Dancing",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 12 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Judge Dredd Film",
-  "original": "Untitled Judge Dredd Film",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "High Side",
-  "original": "High Side",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
+   "você segue Ridley Scott",
+   "diretor com 12 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "A Life of Jesus",
   "original": "A Life of Jesus",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "INK",
-  "original": "INK",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "ainda sem data no Brasil"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Explain it Like I’m Five",
   "original": "Explain it Like I’m Five",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Monument",
   "original": "Monument",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
+   "você segue Bryan Singer",
    "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -1084,145 +473,89 @@
   "titulo": "학살기관",
   "original": "학살기관",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 9 filmes bem avaliados"
+   "você segue Park Chan-wook",
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Fury",
-  "original": "Fury",
+  "titulo": "窓",
+  "original": "窓",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "animação de CoMix Wave Films",
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Nightmare Typhoon",
   "original": "Nightmare Typhoon",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Viva la Madness",
   "original": "Viva la Madness",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
+   "você segue Guy Ritchie",
    "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Phantom Son",
-  "original": "Phantom Son",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Hippies",
-  "original": "Hippies",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados"
   ]
  },
  {
   "titulo": "Battle of Britain",
   "original": "Battle of Britain",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 12 filmes bem avaliados"
+   "você segue Ridley Scott",
+   "diretor com 12 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Brigands of Rattlecreek",
   "original": "The Brigands of Rattlecreek",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 9 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Darren Aronofsky Erotic Thriller",
-  "original": "Untitled Darren Aronofsky Erotic Thriller",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "London, I Love You",
-  "original": "London, I Love You",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The First Dollar",
-  "original": "The First Dollar",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 10 filmes bem avaliados"
+   "você segue Park Chan-wook",
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Midnight Vendetta",
   "original": "Midnight Vendetta",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Gerron's Last Film",
-  "original": "Gerron's Last Film",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Titan: The Life of John D. Rockefeller",
-  "original": "Titan: The Life of John D. Rockefeller",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Hannibal Film",
-  "original": "Untitled Hannibal Film",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Treasure Island",
   "original": "Treasure Island",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
+   "você segue Ridley Scott",
    "diretor com 12 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -1230,1202 +563,289 @@
   "titulo": "Untitled Hoyt Richards Film",
   "original": "Untitled Hoyt Richards Film",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "você segue Gus Van Sant",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Untitled Lou Gehrig Biopic",
-  "original": "Untitled Lou Gehrig Biopic",
+  "titulo": "宇宙戦艦ヤマト√2199",
+  "original": "宇宙戦艦ヤマト√2199",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 9 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
-  "original": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Retratos da Várzea",
-  "original": "Retratos da Várzea",
-  "data_br": "2026-11-26",
-  "total": 7.0,
-  "motivos": []
- },
- {
-  "titulo": "Untitled Hawaii Five-0 Film",
-  "original": "Untitled Hawaii Five-0 Film",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "animação de Production I.G",
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Dogfight",
   "original": "Dogfight",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 10 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Dungeon Crawler Carl",
-  "original": "Dungeon Crawler Carl",
-  "data_br": "",
-  "total": 7.0,
-  "motivos": [
-   "diretor com 6 filmes bem avaliados"
+   "você segue Guy Ritchie",
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Wager",
   "original": "The Wager",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 21 filmes bem avaliados"
+   "você segue Martin Scorsese",
+   "diretor com 21 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Rendezvous with Rama",
   "original": "Rendezvous with Rama",
   "data_br": "",
-  "total": 7.0,
+  "total": 17.0,
   "motivos": [
-   "diretor com 10 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Tigre de Papel",
-  "original": "Paper Tiger",
-  "data_br": "2026-12-25",
-  "total": 6.85,
-  "motivos": [
-   "produção RT Features",
-   "nota 7.1 no TMDB",
-   "marcado como cinema de arte"
-  ]
- },
- {
-  "titulo": "Operação Sombra",
-  "original": "捕风追影",
-  "data_br": "",
-  "total": 6.68,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "nota 8.4 no TMDB",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Jogos Vorazes: Amanhecer na Colheita",
-  "original": "The Hunger Games: Sunrise on the Reaping",
-  "data_br": "2026-11-18",
-  "total": 6.64,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 7.6 no TMDB"
-  ]
- },
- {
-  "titulo": "Untitled Craig Gillespie/Daniel Casey Heist Film",
-  "original": "Untitled Craig Gillespie/Daniel Casey Heist Film",
-  "data_br": "",
-  "total": 6.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção Plan B Entertainment"
-  ]
- },
- {
-  "titulo": "Lobis-Homem",
-  "original": "Werwulf",
-  "data_br": "2027-01-21",
-  "total": 6.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção Focus Features"
-  ]
- },
- {
-  "titulo": "The Tragedy of Romeo and Juliet",
-  "original": "The Tragedy of Romeo and Juliet",
-  "data_br": "",
-  "total": 6.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção Focus Features"
-  ]
- },
- {
-  "titulo": "劇場版 僕のヒーローアカデミア",
-  "original": "劇場版 僕のヒーローアカデミア",
-  "data_br": "",
-  "total": 6.6,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Devoradores de Estrelas",
-  "original": "Project Hail Mary",
-  "data_br": "2026-03-19",
-  "total": 6.54,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "nota 8.6 no TMDB"
-  ]
- },
- {
-  "titulo": "Jim Queen à la recherche de la Chloroqueer",
-  "original": "Jim Queen à la recherche de la Chloroqueer",
-  "data_br": "2026-11-19",
-  "total": 6.5,
-  "motivos": [
-   "técnica: adult animation"
-  ]
- },
- {
-  "titulo": "劇場版「鬼滅の刃」無限城編 2",
-  "original": "劇場版「鬼滅の刃」無限城編 2",
-  "data_br": "",
-  "total": 6.5,
-  "motivos": [
-   "técnica: anime",
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "劇場版「鬼滅の刃」無限城編 3",
-  "original": "劇場版「鬼滅の刃」無限城編 3",
-  "data_br": "",
-  "total": 6.5,
-  "motivos": [
-   "técnica: anime",
-   "diretor com 7 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Victor, como Hugo",
-  "original": "Victor comme tout le monde",
-  "data_br": "2026-12-24",
-  "total": 6.5,
-  "motivos": []
- },
- {
-  "titulo": "O Tesouro de Sarah",
-  "original": "Sarah's Oil",
-  "data_br": "",
-  "total": 6.44,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "nota 7.9 no TMDB",
-   "marcado como cinema de arte",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "The Ocean at the End of the Lane",
-  "original": "The Ocean at the End of the Lane",
-  "data_br": "",
-  "total": 6.4,
-  "motivos": [
-   "técnica: stop motion",
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Zona Zero",
-  "original": "군체",
-  "data_br": "2026-10-22",
-  "total": 6.34,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "nota 8.1 no TMDB"
-  ]
- },
- {
-  "titulo": "Como Treinar o seu Dragão 2",
-  "original": "How to Train Your Dragon 2",
-  "data_br": "2014-06-20",
-  "total": 6.3,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 5 filmes bem avaliados",
-   "nota 7.7 no TMDB"
-  ]
- },
- {
-  "titulo": "A sangre y fuego",
-  "original": "A sangre y fuego",
-  "data_br": "",
-  "total": 6.3,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Parque Lezama",
-  "original": "Parque Lezama",
-  "data_br": "",
-  "total": 6.3,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "El Enemigo del Pueblo",
-  "original": "El Enemigo del Pueblo",
-  "data_br": "",
-  "total": 6.3,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "você segue Denis Villeneuve",
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "As Novas Desventuras de Cliff Booth",
   "original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
   "data_br": "2026-11-25",
-  "total": 6.24,
+  "total": 16.35,
   "motivos": [
+   "você segue David Fincher",
    "diretor com 9 filmes bem avaliados",
    "produção Plan B Entertainment",
-   "nota 7.3 no TMDB"
+   "nota 7.4 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "The Wizard of Id",
-  "original": "The Wizard of Id",
+  "titulo": "Violência Gratuita",
+  "original": "Funny Games",
   "data_br": "",
-  "total": 6.1,
+  "total": 16.22,
+  "motivos": [
+   "clássico em tela grande",
+   "diretor com 6 filmes bem avaliados",
+   "nota 7.3 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Avatar Aang: O Último Mestre do Ar",
+  "original": "Avatar Aang: The Last Airbender",
+  "data_br": "",
+  "total": 16.1,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Nathan Greno Animated Movie",
-  "original": "Untitled Nathan Greno Animated Movie",
-  "data_br": "",
-  "total": 6.1,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Josh Cooley LEGO Film",
-  "original": "Untitled Josh Cooley LEGO Film",
-  "data_br": "",
-  "total": 6.1,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Super Rhino",
-  "original": "Super Rhino",
-  "data_br": "",
-  "total": 6.1,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Vingadores: Doutor Destino",
-  "original": "Avengers: Doomsday",
-  "data_br": "2026-12-16",
-  "total": 6.08,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 6.6 no TMDB"
-  ]
- },
- {
-  "titulo": "Michael",
-  "original": "Michael",
-  "data_br": "2026-04-23",
-  "total": 6.01,
-  "motivos": [
-   "diretor com 7 filmes bem avaliados",
-   "nota 8.5 no TMDB"
-  ]
- },
- {
-  "titulo": "Downton Abbey: O Grande Final",
-  "original": "Downton Abbey: The Grand Finale",
-  "data_br": "2025-09-11",
-  "total": 5.9,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "produção Focus Features",
-   "nota 7.1 no TMDB"
-  ]
- },
- {
-  "titulo": "O Sentido da Vida",
-  "original": "急に具合が悪くなる",
-  "data_br": "2026-11-04",
-  "total": 5.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Homem-Aranha: Um Novo Dia",
-  "original": "Spider-Man: Brand New Day",
-  "data_br": "2026-07-29",
-  "total": 5.85,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 8.4 no TMDB"
-  ]
- },
- {
-  "titulo": "The Last Photograph",
-  "original": "The Last Photograph",
-  "data_br": "",
-  "total": 5.8,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados",
+   "diretor com 6 filmes bem avaliados",
+   "nota 8.9 no TMDB",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
  {
-  "titulo": "Filhos de Sangue e Osso",
-  "original": "Children of Blood and Bone",
-  "data_br": "2027-01-14",
-  "total": 5.8,
+  "titulo": "Ray Gunn",
+  "original": "Ray Gunn",
+  "data_br": "2026-12-03",
+  "total": 16.05,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "técnica: adult animation",
+   "diretor com 7 filmes bem avaliados",
+   "nota 7.9 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Truce",
-  "original": "Truce",
-  "data_br": "",
-  "total": 5.8,
+  "titulo": "O Ser Querido",
+  "original": "El ser querido",
+  "data_br": "2026-11-26",
+  "total": 15.98,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "produção Le Pacte",
+   "nota 7.1 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Revolver",
   "original": "Revolver",
   "data_br": "",
-  "total": 5.8,
+  "total": 15.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "você segue Andrew Stanton",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Untitled Zack Snyder LAPD Film",
-  "original": "Untitled Zack Snyder LAPD Film",
+  "titulo": "夢みる機械",
+  "original": "夢みる機械",
   "data_br": "",
-  "total": 5.8,
+  "total": 15.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "animação de Madhouse",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Brawler",
-  "original": "Brawler",
+  "titulo": "Minotauro",
+  "original": "Minotaure",
+  "data_br": "2026-11-20",
+  "total": 15.5,
+  "motivos": [
+   "na sua lista",
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Kindred Spirits",
+  "original": "Kindred Spirits",
   "data_br": "",
-  "total": 5.8,
+  "total": 15.3,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "animação de Cartoon Saloon",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "One Night Out",
-  "original": "One Night Out",
-  "data_br": "",
-  "total": 5.8,
+  "titulo": "Acossado",
+  "original": "À bout de souffle",
+  "data_br": "1961-03-07",
+  "total": 14.96,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 8 filmes bem avaliados",
+   "nota 7.5 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Damn Whitey",
-  "original": "Damn Whitey",
-  "data_br": "",
-  "total": 5.8,
+  "titulo": "Tudo Pode Ser Visto",
+  "original": "You Can See Everything",
+  "data_br": "2026-11-26",
+  "total": 14.05,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Attack on Titan",
-  "original": "Attack on Titan",
-  "data_br": "",
-  "total": 5.8,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Vidas Passadas",
-  "original": "Past Lives",
-  "data_br": "2024-01-25",
-  "total": 5.79,
-  "motivos": [
+   "na sua lista",
    "produção A24",
-   "nota 7.7 no TMDB",
-   "marcado como cinema de arte"
+   "nota 8.2 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Tutti Frutti",
-  "original": "Tutti Frutti",
-  "data_br": "",
-  "total": 5.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "TWICE: THIS IS FOR... YOU",
-  "original": "TWICE: THIS IS FOR... YOU",
-  "data_br": "",
-  "total": 5.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Nosso Segredo",
-  "original": "Nosso Segredo",
-  "data_br": "2026-08-27",
-  "total": 5.5,
-  "motivos": [
-   "produção Desvia Produções"
-  ]
- },
- {
-  "titulo": "Weekend Warriors",
-  "original": "Weekend Warriors",
-  "data_br": "",
-  "total": 5.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "produção Plan B Entertainment"
-  ]
- },
- {
-  "titulo": "Cave of Dreams",
-  "original": "Cave of Dreams",
-  "data_br": "",
-  "total": 5.4,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Kenny Dalglish",
-  "original": "Kenny Dalglish",
-  "data_br": "",
-  "total": 5.1,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Untitled Karan Johar - Vicky Kaushal Film",
-  "original": "Untitled Karan Johar - Vicky Kaushal Film",
-  "data_br": "",
-  "total": 5.1,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Behemoth! Uma Vida Composta em Peças",
-  "original": "Behemoth!",
+  "titulo": "Tarkovsky: Tempo de Viagem",
+  "original": "Tempo di viaggio",
   "data_br": "2026-12-03",
-  "total": 5.0,
+  "total": 14.0,
   "motivos": [
-   "produção Searchlight Pictures"
+   "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "A Midsummer Night's Dream",
-  "original": "A Midsummer Night's Dream",
-  "data_br": "",
-  "total": 4.9,
+  "titulo": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
+  "original": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+  "data_br": "2025-09-11",
+  "total": 13.92,
   "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Supergirl",
-  "original": "Supergirl",
-  "data_br": "2026-06-25",
-  "total": 4.77,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "nota 6.6 no TMDB"
-  ]
- },
- {
-  "titulo": "In the Garden of Beasts",
-  "original": "In the Garden of Beasts",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Dead or Alive",
-  "original": "Dead or Alive",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Malamander",
-  "original": "Malamander",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "A Lenda de Zelda",
-  "original": "The Legend of Zelda",
-  "data_br": "2027-04-29",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Great Beyond",
-  "original": "The Great Beyond",
-  "data_br": "2027-09-30",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Homewreckers",
-  "original": "Homewreckers",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Star Wars: Starfighter",
-  "original": "Star Wars: Starfighter",
-  "data_br": "2027-05-27",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Vestígios",
-  "original": "Remain",
-  "data_br": "2027-02-04",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Alignment",
-  "original": "Alignment",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled UAP Conspiracy Thriller",
-  "original": "Untitled UAP Conspiracy Thriller",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Miami Vice '85",
-  "original": "Miami Vice '85",
-  "data_br": "2028-05-18",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled Live-Action Transformers Film",
-  "original": "Untitled Live-Action Transformers Film",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Archie",
-  "original": "Archie",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Manhunt",
-  "original": "Manhunt",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Confessions of the Fox",
-  "original": "Confessions of the Fox",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Borrón y Vida Nueva",
-  "original": "Borrón y Vida Nueva",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Untitled Adam Elliot Feature Film",
-  "original": "Untitled Adam Elliot Feature Film",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Juice",
-  "original": "Juice",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Untitled M. Night Shyamalan Film",
-  "original": "Untitled M. Night Shyamalan Film",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Untitled Volodymyr Zelenskyy Project",
-  "original": "Untitled Volodymyr Zelenskyy Project",
-  "data_br": "",
-  "total": 4.6,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Super Mario Galaxy: O Filme",
-  "original": "The Super Mario Galaxy Movie",
-  "data_br": "2026-04-01",
-  "total": 4.55,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 3 filmes bem avaliados",
-   "nota 8.1 no TMDB"
-  ]
- },
- {
-  "titulo": "Sangue Para Drácula",
-  "original": "Blood for Dracula",
-  "data_br": "",
-  "total": 4.5,
-  "motivos": [
-   "clássico em tela grande"
-  ]
- },
- {
-  "titulo": "Witch on the Holy Night - O Filme",
-  "original": "魔法使いの夜",
-  "data_br": "2027-01-28",
-  "total": 4.5,
-  "motivos": [
-   "técnica: anime"
-  ]
- },
- {
-  "titulo": "Talismã",
-  "original": "Talismã",
-  "data_br": "2026-12-10",
-  "total": 4.5,
-  "motivos": [
-   "produção Vitrine Filmes"
-  ]
- },
- {
-  "titulo": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-  "original": "劇場版 薬屋のひとりごと 亡妃の秘宝",
-  "data_br": "2027-03-25",
-  "total": 4.5,
-  "motivos": [
-   "técnica: anime"
-  ]
- },
- {
-  "titulo": "Untitled The Adventures of Tintin Sequel",
-  "original": "Untitled The Adventures of Tintin Sequel",
-  "data_br": "",
-  "total": 4.5,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 9 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Leviticus: Ritual de Sangue",
-  "original": "Leviticus",
-  "data_br": "2026-11-26",
-  "total": 4.45,
-  "motivos": [
-   "nota 6.8 no TMDB",
-   "marcado como cinema de arte"
-  ]
- },
- {
-  "titulo": "A Última Praia",
-  "original": "La vita va così",
-  "data_br": "2026-12-10",
-  "total": 4.08,
-  "motivos": [
-   "nota 6.9 no TMDB"
-  ]
- },
- {
-  "titulo": "Uivo de Inverno",
-  "original": "Aullido de invierno",
-  "data_br": "2026-12-31",
-  "total": 4.0,
-  "motivos": []
- },
- {
-  "titulo": "Tangles",
-  "original": "Tangles",
-  "data_br": "2027-02-25",
-  "total": 4.0,
-  "motivos": [
-   "técnica: adult animation"
-  ]
- },
- {
-  "titulo": "Alucinação",
-  "original": "Alucinação",
-  "data_br": "2026-11-26",
-  "total": 4.0,
-  "motivos": []
- },
- {
-  "titulo": "O Sertão das Nossas Memórias",
-  "original": "O Sertão das Nossas Memórias",
-  "data_br": "",
-  "total": 4.0,
-  "motivos": []
- },
- {
-  "titulo": "Club Kid",
-  "original": "Club Kid",
-  "data_br": "",
-  "total": 3.95,
-  "motivos": [
-   "nota 7.8 no TMDB",
-   "marcado como cinema de arte"
-  ]
- },
- {
-  "titulo": "Our Apprenticeship",
-  "original": "Our Apprenticeship",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "100 Dias",
-  "original": "100 Dias",
-  "data_br": "2026-09-24",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "데스페라도",
-  "original": "데스페라도",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "técnica: anime",
+   "diretor com 7 filmes bem avaliados",
+   "nota 8.8 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Corrida dos Bichos",
   "original": "Corrida dos Bichos",
   "data_br": "",
-  "total": 3.9,
+  "total": 13.9,
   "motivos": [
+   "você segue Fernando Meirelles",
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "얼굴",
-  "original": "얼굴",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "Minha Vida com Shurastey",
-  "original": "Minha Vida com Shurastey",
-  "data_br": "2027-04-01",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Birds of a Feather",
-  "original": "Birds of a Feather",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "As Dez Vantagens de Morrer Depois de Você",
-  "original": "As Dez Vantagens de Morrer Depois de Você",
-  "data_br": "2026-10-29",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
   ]
  },
  {
   "titulo": "Les petites peurs",
   "original": "Les petites peurs",
   "data_br": "",
-  "total": 3.9,
+  "total": 13.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "몽유도원도",
-  "original": "몽유도원도",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Cássia - O Filme",
-  "original": "Cássia - O Filme",
-  "data_br": "2027-11-04",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "실낙원",
-  "original": "실낙원",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
+   "você segue Michel Gondry",
    "diretor com 2 filmes bem avaliados",
-   "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "捕风追影2",
-  "original": "捕风追影2",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Humpty Dumpty X",
   "original": "Humpty Dumpty X",
   "data_br": "",
-  "total": 3.9,
+  "total": 13.9,
   "motivos": [
+   "você segue Tony Kaye",
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
-  ]
- },
- {
-  "titulo": "예토",
-  "original": "예토",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "ドクター アポカリプス",
-  "original": "ドクター アポカリプス",
-  "data_br": "",
-  "total": 3.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
   ]
  },
  {
   "titulo": "Will You Still Love Me Tomorrow?",
   "original": "Will You Still Love Me Tomorrow?",
   "data_br": "",
-  "total": 3.9,
+  "total": 13.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Tony Kaye",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Untitled Nadine Labaki Film",
-  "original": "Untitled Nadine Labaki Film",
-  "data_br": "",
-  "total": 3.9,
+  "titulo": "Cara de Um, Focinho de Outro",
+  "original": "Hoppers",
+  "data_br": "2026-03-05",
+  "total": 13.78,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "animação de Pixar",
+   "diretor com 2 filmes bem avaliados",
+   "nota 8.1 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Miraculous World : Rio de Janeiro",
-  "original": "Miraculous World : Rio de Janeiro",
+  "titulo": "Como Mágica",
+  "original": "Swapped",
   "data_br": "",
-  "total": 3.8,
+  "total": 13.55,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Miraculous World : Dakar",
-  "original": "Miraculous World : Dakar",
-  "data_br": "",
-  "total": 3.8,
-  "motivos": [
-   "diretor de animação reconhecido",
-   "diretor com 4 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "As Provadoras de Hitler",
-  "original": "Le assaggiatrici",
-  "data_br": "2027-01-07",
-  "total": 3.8,
-  "motivos": [
-   "nota 6.7 no TMDB"
-  ]
- },
- {
-  "titulo": "Canalhas",
-  "original": "Canallas",
-  "data_br": "2026-04-30",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "9 Templos para o Céu",
-  "original": "9 วัด สู่สวรรค์",
-  "data_br": "2027-02-25",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Quem Matou Narciso?",
-  "original": "Narciso",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Um Amor",
-  "original": "Un amor",
-  "data_br": "2026-05-28",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Rose",
-  "original": "Rose",
-  "data_br": "2027-01-21",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Kabul Jan",
-  "original": "Kabul Jan",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Breve storia d'amore",
-  "original": "Breve storia d'amore",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Cinco Júlias",
-  "original": "Cinco Júlias",
-  "data_br": "2026-12-24",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Feito Pipa",
-  "original": "Feito Pipa",
-  "data_br": "2026-10-29",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Rua Málaga",
-  "original": "Calle Málaga",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Meu Verão na Sicília",
-  "original": "Gioia mia",
-  "data_br": "2026-10-22",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "A Conspiração Condor",
-  "original": "A Conspiração Condor",
-  "data_br": "2026-04-09",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Todos os Amantes da Noite",
-  "original": "すべて真夜中の恋人たち",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Verão da Lata",
-  "original": "Verão da Lata",
-  "data_br": "2026-12-03",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "Hombre al agua",
-  "original": "Hombre al agua",
-  "data_br": "",
-  "total": 3.5,
-  "motivos": []
- },
- {
-  "titulo": "The Claim",
-  "original": "The Claim",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Last Human",
-  "original": "Last Human",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Fruitloops",
-  "original": "Fruitloops",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Billion Dollar Spy",
-  "original": "Billion Dollar Spy",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "nota 8.8 no TMDB",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
   ]
  },
  {
   "titulo": "O Assalto",
   "original": "The Take",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
+   "você segue Fernando Meirelles",
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -2433,191 +853,2580 @@
   "titulo": "Love in Vain",
   "original": "Love in Vain",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Peter Ramsey",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "African History Y",
   "original": "African History Y",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Premonition: A Pandemic Story",
-  "original": "The Premonition: A Pandemic Story",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Tony Kaye",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Vent",
   "original": "Vent",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Florian Henckel von Donnersmarck",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Untitled Roberto Clemente Biopic",
-  "original": "Untitled Roberto Clemente Biopic",
+  "titulo": "The Island",
+  "original": "The Island",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Underworld",
-  "original": "Underworld",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Big Blow",
-  "original": "The Big Blow",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "John Rambo",
-  "original": "John Rambo",
-  "data_br": "2027-06-03",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Paweł Pawlikowski",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Josie Ho & The Hong Kong Sound",
   "original": "Josie Ho & The Hong Kong Sound",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Tony Kaye",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Sede de Sangue",
-  "original": "Day Drinker",
-  "data_br": "2027-03-25",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "35th Street",
-  "original": "35th Street",
+  "titulo": "Muse",
+  "original": "Muse",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "A Thousand Boy Kisses",
-  "original": "A Thousand Boy Kisses",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Os Incríveis 3",
-  "original": "Incredibles 3",
-  "data_br": "2028-06-15",
-  "total": 3.4,
-  "motivos": [
-   "animação de Pixar",
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Rope",
-  "original": "Rope",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Pattern Recognition",
-  "original": "Pattern Recognition",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Montreal Protocol",
-  "original": "The Montreal Protocol",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Sleeping Dogs",
-  "original": "Sleeping Dogs",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Shadow Kills",
-  "original": "The Shadow Kills",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "The Tiger Slam",
-  "original": "The Tiger Slam",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Paweł Pawlikowski",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
   ]
  },
  {
   "titulo": "Golden",
   "original": "Golden",
   "data_br": "",
-  "total": 3.4,
+  "total": 13.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "você segue Michel Gondry",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Art",
+  "original": "Art",
+  "data_br": "",
+  "total": 13.4,
+  "motivos": [
+   "você segue Fernando Meirelles",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Blue Moon: Música e Solidão",
+  "original": "Blue Moon",
+  "data_br": "",
+  "total": 13.27,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "produção Sony Pictures Classics",
+   "nota 6.7 no TMDB",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Untitled Richard Linklater John Brinkley Project",
+  "original": "Untitled Richard Linklater John Brinkley Project",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "produção Annapurna Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Richard Linklater Bill Hicks Project",
+  "original": "Untitled Richard Linklater Bill Hicks Project",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Antarctica",
+  "original": "Antarctica",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Honey, Não!",
+  "original": "Honey Don't!",
+  "data_br": "2025-11-06",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Go, Beavers!",
+  "original": "Go, Beavers!",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "007: O 26º filme",
+  "original": "Untitled James Bond Film",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "você segue Denis Villeneuve",
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Elon Musk Biopic",
+  "original": "Untitled Elon Musk Biopic",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "produção A24",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Breakthrough",
+  "original": "Breakthrough",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "produção A24",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Barn 8",
+  "original": "Barn 8",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Hirokazu Kore-eda Film",
+  "original": "Untitled Hirokazu Kore-eda Film",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 11 filmes bem avaliados",
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Heart in Winter",
+  "original": "The Heart in Winter",
+  "data_br": "",
+  "total": 13.0,
+  "motivos": [
+   "diretor com 24 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Frankenstein",
+  "original": "Frankenstein",
+  "data_br": "2025-10-23",
+  "total": 12.65,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "nota 7.6 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Um Longo Inverno",
+  "original": "A Long Winter",
+  "data_br": "",
+  "total": 12.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "produção MUBI",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Nouvelle Vague",
+  "original": "Nouvelle Vague",
+  "data_br": "2025-12-18",
+  "total": 12.53,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "nota 7.2 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Live Action Thomas & Friends Movie",
+  "original": "Untitled Live Action Thomas & Friends Movie",
+  "data_br": "",
+  "total": 12.5,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cosmic Motors",
+  "original": "Cosmic Motors",
+  "data_br": "",
+  "total": 12.5,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Dia D",
+  "original": "Disclosure Day",
+  "data_br": "2026-06-11",
+  "total": 12.35,
+  "motivos": [
+   "diretor com 24 filmes bem avaliados",
+   "nota 7.4 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Os Demônios",
+  "original": "The Devils",
+  "data_br": "1999-04-15",
+  "total": 12.15,
+  "motivos": [
+   "clássico em tela grande",
+   "nota 7.6 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "劇場版 僕のヒーローアカデミア",
+  "original": "劇場版 僕のヒーローアカデミア",
+  "data_br": "",
+  "total": 12.1,
+  "motivos": [
+   "técnica: anime",
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "L'histoire de \"Scénario\"",
+  "original": "L'histoire de \"Scénario\"",
+  "data_br": "2025-07-18",
+  "total": 12.0,
+  "motivos": [
+   "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Brunello: The Gracious Visionary",
+  "original": "Brunello - Il visionario garbato",
+  "data_br": "",
+  "total": 12.0,
+  "motivos": [
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Covarde",
+  "original": "Les Braves",
+  "data_br": "2026-12-17",
+  "total": 11.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Defender",
+  "original": "The Defender",
+  "data_br": "",
+  "total": 11.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Miraculous : Les Aventures de Ladybug et Chat Noir",
+  "original": "Miraculous : Les Aventures de Ladybug et Chat Noir",
+  "data_br": "",
+  "total": 11.8,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Sang titre",
+  "original": "Sang titre",
+  "data_br": "2025-07-25",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Il sognatore indiscreto",
+  "original": "Il sognatore indiscreto",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Troublemaker",
+  "original": "Troublemaker",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Le Horla",
+  "original": "Le Horla",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Fjord",
+  "original": "Fjord",
+  "data_br": "2027-02-04",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "nota 7.3 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Margem do Rio",
+  "original": "A Margem do Rio",
+  "data_br": "2027-01-07",
+  "total": 11.5,
+  "motivos": [
+   "produção Vitrine Filmes",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Sheep in the Box",
+  "original": "箱の中の羊",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 11 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Spinal Tap at Stonehenge: The Final Finale",
+  "original": "Spinal Tap at Stonehenge: The Final Finale",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "ルックバック",
+  "original": "ルックバック",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 11 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Untitled Dadasaheb Phalke Biopic",
+  "original": "Untitled Dadasaheb Phalke Biopic",
+  "data_br": "",
+  "total": 11.5,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Longa Marcha: Caminhe ou Morra",
+  "original": "The Long Walk",
+  "data_br": "2025-09-18",
+  "total": 11.48,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "nota 6.8 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Bola Preta",
+  "original": "La bola negra",
+  "data_br": "2027-01-14",
+  "total": 11.45,
+  "motivos": [
+   "produção Le Pacte",
+   "nota 7.8 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Ladrões",
+  "original": "Caught Stealing",
+  "data_br": "2025-08-28",
+  "total": 11.44,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "nota 6.8 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Gatto",
+  "original": "Gatto",
+  "data_br": "2027-03-04",
+  "total": 11.4,
+  "motivos": [
+   "animação de Pixar",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Eu Sou o Rocky",
+  "original": "I Play Rocky",
+  "data_br": "2026-11-19",
+  "total": 11.05,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "nota 8.1 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Cow",
+  "original": "The Cow",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Street",
+  "original": "The Street",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Merrily We Roll Along",
+  "original": "Merrily We Roll Along",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Siege of Bethlehem",
+  "original": "Siege of Bethlehem",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cat on a Hot Tin Roof",
+  "original": "Cat on a Hot Tin Roof",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Tower of Terror",
+  "original": "Tower of Terror",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Klara e o Sol",
+  "original": "Klara and the Sun",
+  "data_br": "2026-11-05",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Homem-Aranha: Além do Aranhaverso",
+  "original": "Spider-Man: Beyond the Spider-Verse",
+  "data_br": "2027-06-17",
+  "total": 11.0,
+  "motivos": [
+   "animação de Sony Pictures Animation",
+   "você segue Bob Persichetti",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "BioShock",
+  "original": "BioShock",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Jane",
+  "original": "Jane",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Narco Sub",
+  "original": "Narco Sub",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Veteran",
+  "original": "Veteran",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Emperor",
+  "original": "Emperor",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Naruto",
+  "original": "Naruto",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Billy Please Call Home",
+  "original": "Billy Please Call Home",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Encore",
+  "original": "Encore",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "James",
+  "original": "James",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Flash Gordon",
+  "original": "Flash Gordon",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Gente Ansiosa",
+  "original": "Anxious People",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Jack of Spades",
+  "original": "Jack of Spades",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 13 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Judge Dredd Film",
+  "original": "Untitled Judge Dredd Film",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "High Side",
+  "original": "High Side",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "INK",
+  "original": "INK",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Fury",
+  "original": "Fury",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Phantom Son",
+  "original": "Phantom Son",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Hippies",
+  "original": "Hippies",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Darren Aronofsky Erotic Thriller",
+  "original": "Untitled Darren Aronofsky Erotic Thriller",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "London, I Love You",
+  "original": "London, I Love You",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The First Dollar",
+  "original": "The First Dollar",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 10 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Gerron's Last Film",
+  "original": "Gerron's Last Film",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Titan: The Life of John D. Rockefeller",
+  "original": "Titan: The Life of John D. Rockefeller",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Hannibal Film",
+  "original": "Untitled Hannibal Film",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Carry Me to My Grave",
+  "original": "Carry Me to My Grave",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Lou Gehrig Biopic",
+  "original": "Untitled Lou Gehrig Biopic",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
+  "original": "Untitled Shang-Chi and the Legend of the Ten Rings Sequel",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Hawaii Five-0 Film",
+  "original": "Untitled Hawaii Five-0 Film",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Red Rising",
+  "original": "Red Rising",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Dungeon Crawler Carl",
+  "original": "Dungeon Crawler Carl",
+  "data_br": "",
+  "total": 11.0,
+  "motivos": [
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Tigre de Papel",
+  "original": "Paper Tiger",
+  "data_br": "2026-12-25",
+  "total": 10.9,
+  "motivos": [
+   "na sua lista",
+   "produção RT Features",
+   "nota 7.1 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Operação Sombra",
+  "original": "捕风追影",
+  "data_br": "",
+  "total": 10.75,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "nota 8.4 no TMDB",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+  "original": "The Hunger Games: Sunrise on the Reaping",
+  "data_br": "2026-11-18",
+  "total": 10.64,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "nota 7.6 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Craig Gillespie/Daniel Casey Heist Film",
+  "original": "Untitled Craig Gillespie/Daniel Casey Heist Film",
+  "data_br": "",
+  "total": 10.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "produção Plan B Entertainment",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Lobis-Homem",
+  "original": "Werwulf",
+  "data_br": "2027-01-21",
+  "total": 10.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Tragedy of Romeo and Juliet",
+  "original": "The Tragedy of Romeo and Juliet",
+  "data_br": "",
+  "total": 10.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "produção Focus Features",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Jim Queen à la recherche de la Chloroqueer",
+  "original": "Jim Queen à la recherche de la Chloroqueer",
+  "data_br": "2026-11-19",
+  "total": 10.5,
+  "motivos": [
+   "técnica: adult animation",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "劇場版「鬼滅の刃」無限城編 2",
+  "original": "劇場版「鬼滅の刃」無限城編 2",
+  "data_br": "",
+  "total": 10.5,
+  "motivos": [
+   "técnica: anime",
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "劇場版「鬼滅の刃」無限城編 3",
+  "original": "劇場版「鬼滅の刃」無限城編 3",
+  "data_br": "",
+  "total": 10.5,
+  "motivos": [
+   "técnica: anime",
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Victor, como Hugo",
+  "original": "Victor comme tout le monde",
+  "data_br": "2026-12-24",
+  "total": 10.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "O Tesouro de Sarah",
+  "original": "Sarah's Oil",
+  "data_br": "",
+  "total": 10.44,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "nota 7.9 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "The Ocean at the End of the Lane",
+  "original": "The Ocean at the End of the Lane",
+  "data_br": "",
+  "total": 10.4,
+  "motivos": [
+   "técnica: stop motion",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A sangre y fuego",
+  "original": "A sangre y fuego",
+  "data_br": "",
+  "total": 10.3,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Zona Zero",
+  "original": "군체",
+  "data_br": "2026-10-22",
+  "total": 10.3,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "nota 8.1 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Parque Lezama",
+  "original": "Parque Lezama",
+  "data_br": "",
+  "total": 10.3,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "El Enemigo del Pueblo",
+  "original": "El Enemigo del Pueblo",
+  "data_br": "",
+  "total": 10.3,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Como Treinar o seu Dragão 2",
+  "original": "How to Train Your Dragon 2",
+  "data_br": "2014-06-20",
+  "total": 10.28,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 5 filmes bem avaliados",
+   "nota 7.7 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Wizard of Id",
+  "original": "The Wizard of Id",
+  "data_br": "",
+  "total": 10.1,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Nathan Greno Animated Movie",
+  "original": "Untitled Nathan Greno Animated Movie",
+  "data_br": "",
+  "total": 10.1,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Josh Cooley LEGO Film",
+  "original": "Untitled Josh Cooley LEGO Film",
+  "data_br": "",
+  "total": 10.1,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Super Rhino",
+  "original": "Super Rhino",
+  "data_br": "",
+  "total": 10.1,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Vingadores: Doutor Destino",
+  "original": "Avengers: Doomsday",
+  "data_br": "2026-12-16",
+  "total": 10.08,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "nota 6.6 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Michael",
+  "original": "Michael",
+  "data_br": "2026-04-23",
+  "total": 10.01,
+  "motivos": [
+   "diretor com 7 filmes bem avaliados",
+   "nota 8.5 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Retratos da Várzea",
+  "original": "Retratos da Várzea",
+  "data_br": "2026-11-26",
+  "total": 10.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "O Sentido da Vida",
+  "original": "急に具合が悪くなる",
+  "data_br": "2026-11-04",
+  "total": 9.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Downton Abbey: O Grande Final",
+  "original": "Downton Abbey: The Grand Finale",
+  "data_br": "2025-09-11",
+  "total": 9.86,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "produção Focus Features",
+   "nota 7.1 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Last Photograph",
+  "original": "The Last Photograph",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Filhos de Sangue e Osso",
+  "original": "Children of Blood and Bone",
+  "data_br": "2027-01-14",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Vidas Passadas",
+  "original": "Past Lives",
+  "data_br": "2024-01-25",
+  "total": 9.8,
+  "motivos": [
+   "produção A24",
+   "nota 7.7 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Truce",
+  "original": "Truce",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Zack Snyder LAPD Film",
+  "original": "Untitled Zack Snyder LAPD Film",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Brawler",
+  "original": "Brawler",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "One Night Out",
+  "original": "One Night Out",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Damn Whitey",
+  "original": "Damn Whitey",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Attack on Titan",
+  "original": "Attack on Titan",
+  "data_br": "",
+  "total": 9.8,
+  "motivos": [
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Stray Kids: The dominATE Experience",
+  "original": "스트레이 키즈: 더 도미네이트 익스피리언스",
+  "data_br": "2026-02-05",
+  "total": 9.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Tutti Frutti",
+  "original": "Tutti Frutti",
+  "data_br": "",
+  "total": 9.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Rammstein: Live in Mexico City",
+  "original": "Rammstein: Live in Mexico City",
+  "data_br": "2026-11-04",
+  "total": 9.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "TWICE: THIS IS FOR... YOU",
+  "original": "TWICE: THIS IS FOR... YOU",
+  "data_br": "",
+  "total": 9.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Nosso Segredo",
+  "original": "Nosso Segredo",
+  "data_br": "2026-08-27",
+  "total": 9.5,
+  "motivos": [
+   "produção Desvia Produções",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Horácio",
+  "original": "Horácio",
+  "data_br": "",
+  "total": 9.4,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Weekend Warriors",
+  "original": "Weekend Warriors",
+  "data_br": "",
+  "total": 9.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "produção Plan B Entertainment",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Os Saltimbancos",
+  "original": "Os Saltimbancos",
+  "data_br": "",
+  "total": 9.4,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cave of Dreams",
+  "original": "Cave of Dreams",
+  "data_br": "",
+  "total": 9.4,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Lilo & Stitch 2",
+  "original": "Lilo & Stitch 2",
+  "data_br": "2028-05-25",
+  "total": 9.3,
+  "motivos": [
+   "você segue Chris Sanders",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "YUNGBLUD. Are You Ready, Boy?",
+  "original": "YUNGBLUD. Are You Ready, Boy?",
+  "data_br": "",
+  "total": 9.1,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Kenny Dalglish",
+  "original": "Kenny Dalglish",
+  "data_br": "",
+  "total": 9.1,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Katy Perry: The Lifetimes Tour – Live from Paris",
+  "original": "Katy Perry: The Lifetimes Tour – Live from Paris",
+  "data_br": "2026-09-02",
+  "total": 9.1,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Karan Johar - Vicky Kaushal Film",
+  "original": "Untitled Karan Johar - Vicky Kaushal Film",
+  "data_br": "",
+  "total": 9.1,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Behemoth! Uma Vida Composta em Peças",
+  "original": "Behemoth!",
+  "data_br": "2026-12-03",
+  "total": 9.0,
+  "motivos": [
+   "produção Searchlight Pictures",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Midsummer Night's Dream",
+  "original": "A Midsummer Night's Dream",
+  "data_br": "",
+  "total": 8.9,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Supergirl",
+  "original": "Supergirl",
+  "data_br": "2026-06-25",
+  "total": 8.78,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "nota 6.6 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "In the Garden of Beasts",
+  "original": "In the Garden of Beasts",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Better Woman",
+  "original": "The Better Woman",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Dead or Alive",
+  "original": "Dead or Alive",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Dark Army",
+  "original": "Dark Army",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Malamander",
+  "original": "Malamander",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Smile - Dreamstage Live Broadcast",
+  "original": "The Smile - Dreamstage Live Broadcast",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Backwards",
+  "original": "Backwards",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Boy Band",
+  "original": "Boy Band",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Spy Comedy",
+  "original": "Untitled Spy Comedy",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Lenda de Zelda",
+  "original": "The Legend of Zelda",
+  "data_br": "2027-04-29",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Belly of the Beast",
+  "original": "Belly of the Beast",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Time Runner",
+  "original": "The Time Runner",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Fall of Gods",
+  "original": "Fall of Gods",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Leonardo da Vinci Film",
+  "original": "Untitled Leonardo da Vinci Film",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Great Beyond",
+  "original": "The Great Beyond",
+  "data_br": "2027-09-30",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Ruiner",
+  "original": "Ruiner",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Homewreckers",
+  "original": "Homewreckers",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Star Wars: Starfighter",
+  "original": "Star Wars: Starfighter",
+  "data_br": "2027-05-27",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Vestígios",
+  "original": "Remain",
+  "data_br": "2027-02-04",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Alignment",
+  "original": "Alignment",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled UAP Conspiracy Thriller",
+  "original": "Untitled UAP Conspiracy Thriller",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Miami Vice '85",
+  "original": "Miami Vice '85",
+  "data_br": "2028-05-18",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Live-Action Transformers Film",
+  "original": "Untitled Live-Action Transformers Film",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Archie",
+  "original": "Archie",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Manhunt",
+  "original": "Manhunt",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Confessions of the Fox",
+  "original": "Confessions of the Fox",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Borrón y Vida Nueva",
+  "original": "Borrón y Vida Nueva",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Untitled J.J. Abrams Film",
+  "original": "Untitled J.J. Abrams Film",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Adam Elliot Feature Film",
+  "original": "Untitled Adam Elliot Feature Film",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Somewhere Out There",
+  "original": "Somewhere Out There",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Wild Bird",
+  "original": "Wild Bird",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Dua Lipa: Live from Mexico",
+  "original": "Dua Lipa: Live from Mexico",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Persona",
+  "original": "Persona",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The First Fifteen Lives of Harry August",
+  "original": "The First Fifteen Lives of Harry August",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Juice",
+  "original": "Juice",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Detention",
+  "original": "Detention",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Motoqueiro Fantasma",
+  "original": "Ghost Rider",
+  "data_br": "2028-07-27",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled M. Night Shyamalan Film",
+  "original": "Untitled M. Night Shyamalan Film",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Pretend",
+  "original": "Pretend",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Volodymyr Zelenskyy Project",
+  "original": "Untitled Volodymyr Zelenskyy Project",
+  "data_br": "",
+  "total": 8.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Sangue Para Drácula",
+  "original": "Blood for Dracula",
+  "data_br": "",
+  "total": 8.5,
+  "motivos": [
+   "clássico em tela grande",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Witch on the Holy Night - O Filme",
+  "original": "魔法使いの夜",
+  "data_br": "2027-01-28",
+  "total": 8.5,
+  "motivos": [
+   "técnica: anime",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+  "original": "劇場版 薬屋のひとりごと 亡妃の秘宝",
+  "data_br": "2027-03-25",
+  "total": 8.5,
+  "motivos": [
+   "técnica: anime",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled The Adventures of Tintin Sequel",
+  "original": "Untitled The Adventures of Tintin Sequel",
+  "data_br": "",
+  "total": 8.5,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 9 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Leviticus: Ritual de Sangue",
+  "original": "Leviticus",
+  "data_br": "2026-11-26",
+  "total": 8.45,
+  "motivos": [
+   "nota 6.8 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Última Praia",
+  "original": "La vita va così",
+  "data_br": "2026-12-10",
+  "total": 8.07,
+  "motivos": [
+   "nota 6.9 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Something",
+  "original": "The Something",
+  "data_br": "",
+  "total": 8.0,
+  "motivos": [
+   "você segue Rodney Rothman",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Ember",
+  "original": "Ember",
+  "data_br": "",
+  "total": 8.0,
+  "motivos": [
+   "você segue Sergio Pablos",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Uivo de Inverno",
+  "original": "Aullido de invierno",
+  "data_br": "2026-12-31",
+  "total": 8.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Tangles",
+  "original": "Tangles",
+  "data_br": "2027-02-25",
+  "total": 8.0,
+  "motivos": [
+   "técnica: adult animation",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Alucinação",
+  "original": "Alucinação",
+  "data_br": "2026-11-26",
+  "total": 8.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "O Sertão das Nossas Memórias",
+  "original": "O Sertão das Nossas Memórias",
+  "data_br": "",
+  "total": 8.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Club Kid",
+  "original": "Club Kid",
+  "data_br": "",
+  "total": 7.95,
+  "motivos": [
+   "nota 7.8 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Our Apprenticeship",
+  "original": "Our Apprenticeship",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Iemanjá – Deusa do Oceano",
+  "original": "Iemanjá – Deusa do Oceano",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Jerry and Ms. Universe",
+  "original": "Jerry and Ms. Universe",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "100 Dias",
+  "original": "100 Dias",
+  "data_br": "2026-09-24",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "데스페라도",
+  "original": "데스페라도",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "얼굴",
+  "original": "얼굴",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "Minha Vida com Shurastey",
+  "original": "Minha Vida com Shurastey",
+  "data_br": "2027-04-01",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Birds of a Feather",
+  "original": "Birds of a Feather",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "As Dez Vantagens de Morrer Depois de Você",
+  "original": "As Dez Vantagens de Morrer Depois de Você",
+  "data_br": "2026-10-29",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "몽유도원도",
+  "original": "몽유도원도",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cássia - O Filme",
+  "original": "Cássia - O Filme",
+  "data_br": "2027-11-04",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "실낙원",
+  "original": "실낙원",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "捕风追影2",
+  "original": "捕风追影2",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "예토",
+  "original": "예토",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "ドクター アポカリプス",
+  "original": "ドクター アポカリプス",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Nadine Labaki Film",
+  "original": "Untitled Nadine Labaki Film",
+  "data_br": "",
+  "total": 7.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Miraculous World : Rio de Janeiro",
+  "original": "Miraculous World : Rio de Janeiro",
+  "data_br": "",
+  "total": 7.8,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Miraculous World : Dakar",
+  "original": "Miraculous World : Dakar",
+  "data_br": "",
+  "total": 7.8,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "As Provadoras de Hitler",
+  "original": "Le assaggiatrici",
+  "data_br": "2027-01-07",
+  "total": 7.8,
+  "motivos": [
+   "nota 6.7 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Canalhas",
+  "original": "Canallas",
+  "data_br": "2026-04-30",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "9 Templos para o Céu",
+  "original": "9 วัด สู่สวรรค์",
+  "data_br": "2027-02-25",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Quem Matou Narciso?",
+  "original": "Narciso",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Um Amor",
+  "original": "Un amor",
+  "data_br": "2026-05-28",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Rose",
+  "original": "Rose",
+  "data_br": "2027-01-21",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Kabul Jan",
+  "original": "Kabul Jan",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Breve storia d'amore",
+  "original": "Breve storia d'amore",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cinco Júlias",
+  "original": "Cinco Júlias",
+  "data_br": "2026-12-24",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Feito Pipa",
+  "original": "Feito Pipa",
+  "data_br": "2026-10-29",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Rua Málaga",
+  "original": "Calle Málaga",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Meu Verão na Sicília",
+  "original": "Gioia mia",
+  "data_br": "2026-10-22",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Conspiração Condor",
+  "original": "A Conspiração Condor",
+  "data_br": "2026-04-09",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Todos os Amantes da Noite",
+  "original": "すべて真夜中の恋人たち",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Verão da Lata",
+  "original": "Verão da Lata",
+  "data_br": "2026-12-03",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Hombre al agua",
+  "original": "Hombre al agua",
+  "data_br": "",
+  "total": 7.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Daughter of Smoke & Bone",
+  "original": "Daughter of Smoke & Bone",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Claim",
+  "original": "The Claim",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Life on Mars",
+  "original": "Life on Mars",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Phantom Tollbooth",
+  "original": "The Phantom Tollbooth",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Last Human",
+  "original": "Last Human",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Fruitloops",
+  "original": "Fruitloops",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Billion Dollar Spy",
+  "original": "Billion Dollar Spy",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Deathrow-mance",
+  "original": "Deathrow-mance",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Premonition: A Pandemic Story",
+  "original": "The Premonition: A Pandemic Story",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled Roberto Clemente Biopic",
+  "original": "Untitled Roberto Clemente Biopic",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Underworld",
+  "original": "Underworld",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Big Blow",
+  "original": "The Big Blow",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "John Rambo",
+  "original": "John Rambo",
+  "data_br": "2027-06-03",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Sede de Sangue",
+  "original": "Day Drinker",
+  "data_br": "2027-03-25",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "35th Street",
+  "original": "35th Street",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Thousand Boy Kisses",
+  "original": "A Thousand Boy Kisses",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Os Incríveis 3",
+  "original": "Incredibles 3",
+  "data_br": "2028-06-15",
+  "total": 7.4,
+  "motivos": [
+   "animação de Pixar",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Rope",
+  "original": "Rope",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Pattern Recognition",
+  "original": "Pattern Recognition",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Montreal Protocol",
+  "original": "The Montreal Protocol",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Fairytale in New York",
+  "original": "Fairytale in New York",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Sleeping Dogs",
+  "original": "Sleeping Dogs",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Shadow Kills",
+  "original": "The Shadow Kills",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "The Tiger Slam",
+  "original": "The Tiger Slam",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Viva: A Vida é Uma Festa 2",
   "original": "Coco 2",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
    "animação de Pixar",
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -2625,9 +3434,10 @@
   "titulo": "Chork",
   "original": "Chork",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -2635,118 +3445,120 @@
   "titulo": "Dark Horse",
   "original": "Dark Horse",
   "data_br": "2027-02-18",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "All Day & All Night",
+  "original": "All Day & All Night",
+  "data_br": "",
+  "total": 7.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Ibelin",
   "original": "Ibelin",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "A Thousand Broken Pieces",
   "original": "A Thousand Broken Pieces",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Mist",
   "original": "The Mist",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Art",
-  "original": "Art",
-  "data_br": "",
-  "total": 3.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Remembered Soldier",
   "original": "The Remembered Soldier",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Burnout",
   "original": "The Burnout",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled 'The Thin Line' Adaptation",
   "original": "Untitled 'The Thin Line' Adaptation",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "More Things Change...",
   "original": "More Things Change...",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "In the Olympic Village",
   "original": "In the Olympic Village",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled Lukas Dhont Film",
   "original": "Untitled Lukas Dhont Film",
   "data_br": "",
-  "total": 3.4,
+  "total": 7.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Guerra nas Estrelas",
-  "original": "Star Wars",
-  "data_br": "1977-11-17",
-  "total": 3.16,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "nota 8.2 no TMDB"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Spinal Tap 2: O Último Ato",
   "original": "Spinal Tap II: The End Continues",
   "data_br": "",
-  "total": 3.0,
+  "total": 7.0,
   "motivos": [
    "diretor com 8 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -2754,597 +3566,730 @@
   "titulo": "Vingadores: Guerras Secretas",
   "original": "Avengers: Secret Wars",
   "data_br": "2027-12-16",
-  "total": 3.0,
+  "total": 7.0,
   "motivos": [
-   "diretor com 5 filmes bem avaliados"
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Rainha ao Mar",
   "original": "Queen at Sea",
   "data_br": "2027-01-07",
-  "total": 3.0,
-  "motivos": []
+  "total": 7.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Fogo Contra Fogo 2",
   "original": "Heat 2",
   "data_br": "",
-  "total": 3.0,
+  "total": 7.0,
   "motivos": [
-   "diretor com 6 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "007: O 26º filme",
-  "original": "Untitled James Bond Film",
-  "data_br": "",
-  "total": 3.0,
-  "motivos": [
-   "diretor com 10 filmes bem avaliados"
+   "diretor com 6 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Josephine: Fragmentos de um Crime",
   "original": "Josephine",
   "data_br": "2026-11-19",
-  "total": 3.0,
-  "motivos": []
+  "total": 7.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Filhas da Noite",
   "original": "Filhas da Noite",
   "data_br": "2024-12-04",
-  "total": 3.0,
-  "motivos": []
+  "total": 7.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Place in Hell",
   "original": "A Place in Hell",
   "data_br": "",
-  "total": 3.0,
+  "total": 7.0,
   "motivos": [
-   "produção NEON"
+   "produção NEON",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Michael 2",
   "original": "Michael 2",
   "data_br": "",
-  "total": 3.0,
+  "total": 7.0,
   "motivos": [
-   "diretor com 7 filmes bem avaliados"
+   "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Anjos da Lei 3",
+  "original": "24 Jump Street",
+  "data_br": "2027-12-09",
+  "total": 7.0,
+  "motivos": [
+   "você segue Rodney Rothman",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "कभी ख़ुशी कभी ग़म २",
   "original": "कभी ख़ुशी कभी ग़म २",
   "data_br": "",
-  "total": 2.6,
+  "total": 6.6,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Chicas tristes",
   "original": "Chicas tristes",
   "data_br": "2026-12-31",
-  "total": 2.5,
+  "total": 6.5,
   "motivos": [
-   "marcado como cinema de arte"
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Wicker: Feito Sob Medida",
   "original": "Wicker",
   "data_br": "2027-02-18",
-  "total": 2.34,
+  "total": 6.33,
   "motivos": [
-   "nota 7.4 no TMDB"
+   "nota 7.4 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Amintiri din epoca de aur: Pactul de la Varșovia",
   "original": "Amintiri din epoca de aur: Pactul de la Varșovia",
   "data_br": "",
-  "total": 2.3,
+  "total": 6.3,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled Labyrinth Sequel",
   "original": "Untitled Labyrinth Sequel",
   "data_br": "",
-  "total": 2.1,
+  "total": 6.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Little Monsters",
   "original": "Little Monsters",
   "data_br": "",
-  "total": 2.1,
+  "total": 6.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Pink Panther",
   "original": "The Pink Panther",
   "data_br": "",
-  "total": 2.1,
+  "total": 6.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "London Ghost Tour",
   "original": "London Ghost Tour",
   "data_br": "",
-  "total": 2.1,
+  "total": 6.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Uma em Mil",
   "original": "Uma em Mil",
   "data_br": "2026-12-03",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Nada a Fazer",
   "original": "Nada a Fazer",
   "data_br": "",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
-  "titulo": "Você Acredita em Lobisomens?",
-  "original": "Você Acredita em Lobisomens?",
-  "data_br": "2026-12-20",
-  "total": 2.0,
-  "motivos": []
+  "titulo": "Memória dos Outros",
+  "original": "Memória dos Outros",
+  "data_br": "2026-12-22",
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Homem do Fraque Verde",
   "original": "O Homem do Fraque Verde",
   "data_br": "2027-01-07",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Tom Jobim: Este Seu Olhar",
   "original": "Tom Jobim: Este Seu Olhar",
   "data_br": "2027-01-28",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Baleia Branca",
   "original": "A Baleia Branca",
   "data_br": "2027-01-26",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Cinemateca Trudi - Um Mocumentário por Arthur Timotheo",
   "original": "Cinemateca Trudi - Um Mocumentário por Arthur Timotheo",
   "data_br": "2026-12-24",
-  "total": 2.0,
-  "motivos": []
+  "total": 6.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Ressurreição de Cristo: Parte I",
   "original": "The Resurrection of the Christ: Part One",
   "data_br": "2027-05-06",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "A Ressurreição de Cristo: Parte II",
   "original": "The Resurrection of the Christ: Part Two",
   "data_br": "2028-05-25",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Beatles: John",
   "original": "The Beatles: John",
   "data_br": "2028-04-06",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Beatles: George",
   "original": "The Beatles: George",
   "data_br": "2028-04-06",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Beatles: Paul",
   "original": "The Beatles: Paul",
   "data_br": "2028-04-06",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Beatles: Ringo",
   "original": "The Beatles: Ringo",
   "data_br": "2028-04-06",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Pantera Negra 3",
   "original": "Black Panther 3",
   "data_br": "",
-  "total": 1.8,
+  "total": 5.8,
   "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Dois Córregos - Verdades Submersas no Tempo",
-  "original": "Dois Córregos - Verdades Submersas no Tempo",
-  "data_br": "1999-10-22",
-  "total": 1.5,
-  "motivos": []
+  "titulo": "A Empregada",
+  "original": "The Housemaid",
+  "data_br": "2025-12-19",
+  "total": 5.68,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "nota 7.2 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Cuadecuc, vampir",
+  "original": "Cuadecuc, vampir",
+  "data_br": "2024-11-07",
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Oceânico",
   "original": "Oceânico",
   "data_br": "2026-12-24",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Geni e o Zepelim",
   "original": "Geni e o Zepelim",
   "data_br": "2027-04-22",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Por um Fio",
   "original": "Por um Fio",
   "data_br": "2027-04-15",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "27 ans et demi",
   "original": "27 ans et demi",
   "data_br": "2027-04-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Delator",
   "original": "O Delator",
   "data_br": "2027-01-21",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Morte Não Se Farta",
   "original": "A Morte Não Se Farta",
   "data_br": "2027-01-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Funk",
   "original": "Funk",
   "data_br": "2027-04-08",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Na Terra de Arto",
   "original": "Le Pays d’Arto",
   "data_br": "2027-02-04",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Cartas para Deus",
   "original": "Cartas para Deus",
   "data_br": "2027-04-15",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Estranho Amor",
   "original": "Estranho Amor",
   "data_br": "2027-04-08",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Picaretas Não Vão Pro Céu",
   "original": "Picaretas Não Vão Pro Céu",
   "data_br": "2027-03-04",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Cabras da Peste 2: Miami Vixe",
   "original": "Cabras da Peste 2: Miami Vixe",
   "data_br": "2027-03-18",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Pele de Rinoceronte",
   "original": "Pele de Rinoceronte",
   "data_br": "",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "3xHelô",
   "original": "3xHelô",
   "data_br": "2026-12-31",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Apenas 3 Meninas",
   "original": "Apenas 3 Meninas",
   "data_br": "2027-03-25",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Álibi",
   "original": "Álibi",
   "data_br": "2027-01-14",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Homens mortos não contam histórias",
   "original": "Homens mortos não contam histórias",
   "data_br": "2027-01-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Torniquete",
   "original": "Torniquete",
   "data_br": "2027-01-21",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Amigos em Fuga",
   "original": "Amigos em Fuga",
   "data_br": "2027-03-11",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Se Não Eu, Quem Vai Fazer Você Feliz?",
   "original": "Se Não Eu, Quem Vai Fazer Você Feliz?",
   "data_br": "2027-03-04",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Dio ride",
   "original": "Dio ride",
   "data_br": "",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Mulher Desconhecida",
   "original": "Kvinde ukendt",
   "data_br": "2027-02-18",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Um Homem Perdido",
   "original": "Der verlorene Mann",
   "data_br": "2027-01-21",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Quatro Meninas",
   "original": "Quatro Meninas",
   "data_br": "2026-11-12",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Missão 171",
   "original": "Missão 171",
   "data_br": "2027-03-04",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Tadaima",
   "original": "Tadaima",
   "data_br": "2026-12-31",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Farsa do Sertão",
   "original": "A Farsa do Sertão",
   "data_br": "2027-04-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Marta",
   "original": "Marta",
   "data_br": "2027-04-08",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Sua Frente",
   "original": "A Sua Frente",
   "data_br": "2027-02-18",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "o nó entre nossos dedos",
   "original": "o nó entre nossos dedos",
   "data_br": "2027-03-31",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Eu, a Kombi e a Garotinha que Encontrei no Meio do Caminho",
   "original": "Eu, a Kombi e a Garotinha que Encontrei no Meio do Caminho",
   "data_br": "2027-01-16",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Deixar a Vida Me Levar",
   "original": "Deixar a Vida Me Levar",
   "data_br": "2027-03-18",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Som da Sua Voz",
   "original": "O Som da Sua Voz",
   "data_br": "2027-02-10",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Quando a Noite Brilha",
   "original": "Quando a Noite Brilha",
   "data_br": "2027-01-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "INANE FECIT",
   "original": "INANE FECIT",
   "data_br": "2027-02-02",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Mentira Tem Perna Curta",
   "original": "Mentira Tem Perna Curta",
   "data_br": "2027-04-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Bárbara não lhe Adora",
   "original": "Bárbara não lhe Adora",
   "data_br": "2027-03-11",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Ykamiabas",
   "original": "Ykamiabas",
   "data_br": "2027-02-18",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Vinho Seco",
   "original": "Vinho Seco",
   "data_br": "2027-01-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Máquina Abdutora",
   "original": "Máquina Abdutora",
   "data_br": "2027-01-01",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "MARTA",
   "original": "MARTA",
   "data_br": "2026-12-23",
-  "total": 1.5,
-  "motivos": []
- },
- {
-  "titulo": "As Visitas",
-  "original": "As Visitas",
-  "data_br": "2026-12-20",
-  "total": 1.5,
-  "motivos": []
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Noite Ainda Mais Infeliz",
   "original": "Violent Night 2",
   "data_br": "2026-12-03",
-  "total": 1.4,
+  "total": 5.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "哪吒3",
   "original": "哪吒3",
   "data_br": "",
-  "total": 1.4,
+  "total": 5.4,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Le petit prince",
   "original": "Le petit prince",
   "data_br": "",
-  "total": 1.4,
+  "total": 5.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "धूम 4",
   "original": "धूम 4",
   "data_br": "",
-  "total": 1.1,
+  "total": 5.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Mirreyes contra Godínez: Las Vegas",
   "original": "Mirreyes contra Godínez: Las Vegas",
   "data_br": "",
-  "total": 1.1,
+  "total": 5.1,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -3352,9 +4297,22 @@
   "titulo": "70 Up",
   "original": "70 Up",
   "data_br": "",
-  "total": 1.1,
+  "total": 5.1,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou",
+   "ainda sem data no Brasil"
+  ]
+ },
+ {
+  "titulo": "SISU: Estrada da Vingança",
+  "original": "Sisu 2",
+  "data_br": "",
+  "total": 5.03,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "nota 7.2 no TMDB",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -3362,262 +4320,339 @@
   "titulo": "O Rouxinol",
   "original": "The Nightingale",
   "data_br": "2027-03-18",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Thomas Crown - A Arte do Crime",
   "original": "The Thomas Crown Affair",
   "data_br": "2027-03-04",
-  "total": 1.0,
-  "motivos": []
- },
- {
-  "titulo": "Homem-Aranha: Além do Aranhaverso",
-  "original": "Spider-Man: Beyond the Spider-Verse",
-  "data_br": "2027-06-17",
-  "total": 1.0,
+  "total": 5.0,
   "motivos": [
-   "animação de Sony Pictures Animation"
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Como Nasce um Assassino",
   "original": "A Talent for Murder",
   "data_br": "2027-02-18",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Senhor dos Anéis: A Caçada por Gollum",
   "original": "The Lord of the Rings: The Hunt for Gollum",
   "data_br": "2027-12-16",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Risco Total",
   "original": "Cliffhanger",
   "data_br": "",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Amor Fora do Mapa",
   "original": "Eternal Return",
   "data_br": "2027-03-11",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Chasing Red",
   "original": "Chasing Red",
   "data_br": "",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "X-Men",
   "original": "Untitled X-Men Film",
   "data_br": "",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Possession",
   "original": "Possession",
   "data_br": "2027-06-10",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Rolling Loud: Um Festival de Problemas",
   "original": "Rolling Loud: The Movie",
   "data_br": "2027-01-21",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Karōshi: Código de Honra",
   "original": "Karōshi",
   "data_br": "2027-02-04",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Último Dia",
   "original": "The Last Day",
   "data_br": "2027-04-22",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Marama: A Herança do Mal",
   "original": "Mārama",
   "data_br": "2027-01-14",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Vida Por Um Sonho",
   "original": "Mr. Irrelevant",
   "data_br": "2027-02-04",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Pendulum",
   "original": "Pendulum",
   "data_br": "2027-02-11",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Monitor",
   "original": "Monitor",
   "data_br": "2027-04-15",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Next Life",
   "original": "Next Life",
   "data_br": "2027-02-25",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Grande Estreia",
   "original": "The Debut",
   "data_br": "2027-01-28",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Pânico Calculado",
   "original": "Panic Carefully",
   "data_br": "2027-04-08",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Último Rastro",
   "original": "The Rescue",
   "data_br": "2027-02-18",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Entidade",
   "original": "What Happened to Doris?",
   "data_br": "2027-02-04",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Hershey",
   "original": "Hershey",
   "data_br": "2027-01-21",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "The Comeback King",
   "original": "The Comeback King",
   "data_br": "2027-02-18",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Bunker",
   "original": "Bunker",
   "data_br": "2027-02-25",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Artificial",
   "original": "Artificial",
   "data_br": "2027-01-21",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "K-Pop: O Debut",
   "original": "K-POP: The Debut",
   "data_br": "2027-02-25",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "River: Morte Sem Rosto",
   "original": "River",
   "data_br": "2027-01-14",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Babies",
   "original": "Babies",
   "data_br": "",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Tudo Menos Fantasmas",
+  "original": "Anything But Ghosts",
+  "data_br": "2027-05-06",
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Invocação do Mal: Primeira Comunhão",
   "original": "The Conjuring: First Communion",
   "data_br": "2027-09-09",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Elsinore",
   "original": "Elsinore",
   "data_br": "2027-01-14",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Não Faltam Parafusos",
   "original": "Não Faltam Parafusos",
   "data_br": "2027-01-31",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Boys for Life",
   "original": "Boys for Life",
   "data_br": "2027-04-08",
-  "total": 1.0,
-  "motivos": []
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Shrek 5",
   "original": "Shrek 5",
   "data_br": "2027-06-30",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Nevermoor",
+  "original": "Nevermoor",
+  "data_br": "",
+  "total": 4.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Frozen III",
   "original": "Frozen III",
   "data_br": "2027-11-25",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
    "diretor de animação reconhecido",
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "I, Object",
   "original": "I, Object",
   "data_br": "",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
  },
@@ -3625,347 +4660,470 @@
   "titulo": "Nárnia: O Sobrinho do Mago",
   "original": "Narnia: The Magician's Nephew",
   "data_br": "2027-02-11",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Untitled Chronicles of Narnia Film #2",
   "original": "Untitled Chronicles of Narnia Film #2",
   "data_br": "",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Frozen IV",
+  "original": "Frozen IV",
+  "data_br": "",
+  "total": 4.9,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Rio 3",
+  "original": "Rio 3",
+  "data_br": "",
+  "total": 4.9,
+  "motivos": [
+   "diretor de animação reconhecido",
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Enrolados",
   "original": "Tangled",
   "data_br": "",
-  "total": 0.9,
+  "total": 4.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Batman - Parte II",
   "original": "The Batman: Part II",
   "data_br": "",
-  "total": 0.6,
+  "total": 4.6,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "O Segredo da Empregada",
   "original": "The Housemaid's Secret",
   "data_br": "2028-01-06",
-  "total": 0.6,
+  "total": 4.6,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Untitled The Italian Job Sequel",
+  "original": "Untitled The Italian Job Sequel",
+  "data_br": "",
+  "total": 4.6,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Como Treinar o Seu Dragão 2",
+  "original": "How to Train Your Dragon 2",
+  "data_br": "2027-06-10",
+  "total": 4.5,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Anônimo 2",
   "original": "Nobody 2",
   "data_br": "2025-08-21",
-  "total": -0.02,
+  "total": 3.98,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
-   "nota 6.9 no TMDB"
+   "nota 6.9 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "The Big 4: Badai Pasti Kembali",
   "original": "The Big 4: Badai Pasti Kembali",
   "data_br": "",
-  "total": -0.1,
+  "total": 3.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "신과함께-생과 사",
   "original": "신과함께-생과 사",
   "data_br": "",
-  "total": -0.1,
+  "total": 3.9,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "O Senhor das Armas 2",
   "original": "Lords of War",
   "data_br": "2027-01-28",
-  "total": -0.6,
+  "total": 3.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "O Exorcista: Mártires",
   "original": "The Exorcist: Martyrs",
   "data_br": "2027-03-11",
-  "total": -0.6,
+  "total": 3.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Um Lugar Silencioso - Parte III",
   "original": "A Quiet Place Part III",
   "data_br": "2027-07-29",
-  "total": -0.6,
+  "total": 3.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Beekeeper 2: Sem Perdão",
   "original": "The Beekeeper 2",
   "data_br": "2027-01-14",
-  "total": -0.6,
+  "total": 3.4,
   "motivos": [
-   "diretor com 2 filmes bem avaliados"
-  ]
- },
- {
-  "titulo": "Lilo & Stitch 2",
-  "original": "Lilo & Stitch 2",
-  "data_br": "2028-05-25",
-  "total": -0.7,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados"
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
   "original": "Hexed",
   "data_br": "2026-11-26",
-  "total": -1.0,
-  "motivos": []
+  "total": 3.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "O Mundo de Emília - Especial de Natal no Sítio",
   "original": "O Mundo de Emília - Especial de Natal no Sítio",
   "data_br": "2026-12-21",
-  "total": -1.0,
-  "motivos": []
+  "total": 3.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Senhorita Moxy",
   "original": "Miss Moxy",
   "data_br": "2027-01-07",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Cloud Girl",
   "original": "La Fille dans les nuages",
   "data_br": "2027-04-08",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Búfalo Kids",
   "original": "Buffalo Kids",
   "data_br": "2026-12-03",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Super Charlie",
   "original": "Super Charlie",
   "data_br": "2026-10-29",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Guardiões do Reino",
   "original": "องครักษ์พิทักษ์เจี๊ยบ",
   "data_br": "2027-01-14",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Galinha Pintadinha: O Filme",
   "original": "Galinha Pintadinha: O Filme",
   "data_br": "2026-10-01",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Memorias do Amanhã",
   "original": "Memorias do Amanhã",
   "data_br": "2027-02-12",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Mão Humana Diz Olá",
   "original": "Mão Humana Diz Olá",
   "data_br": "2027-01-01",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Vanunu e Totoii – A Revolta das Águas",
   "original": "Vanunu e Totoii – A Revolta das Águas",
   "data_br": "2026-12-24",
-  "total": -1.5,
-  "motivos": []
+  "total": 2.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Sonic 4: O Filme",
   "original": "Sonic the Hedgehog 4",
   "data_br": "2027-03-18",
-  "total": -1.9,
+  "total": 2.1,
   "motivos": [
-   "diretor com 3 filmes bem avaliados"
+   "diretor com 3 filmes bem avaliados",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Bluey: O Filme",
   "original": "The Bluey Movie",
   "data_br": "2027-08-05",
-  "total": -2.0,
-  "motivos": []
+  "total": 2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "CoComelon: O Filme",
   "original": "CoComelon: The Movie",
   "data_br": "2027-02-25",
-  "total": -2.0,
-  "motivos": []
+  "total": 2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Interligados",
   "original": "Not Alone",
   "data_br": "2027-03-25",
-  "total": -2.0,
-  "motivos": []
+  "total": 2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Entrando Numa Grande Fria",
   "original": "Focker In-Law",
   "data_br": "2026-11-26",
-  "total": -2.4,
+  "total": 1.56,
   "motivos": [
-   "nota 6.9 no TMDB"
+   "nota 6.9 no TMDB",
+   "parecido com o que você marcou"
   ]
  },
  {
   "titulo": "Alice Júnior: Férias de Verão",
   "original": "Alice Júnior: Férias de Verão",
   "data_br": "2027-01-28",
-  "total": -2.5,
-  "motivos": []
+  "total": 1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Os Farofeiros 3",
   "original": "Os Farofeiros 3",
   "data_br": "2026-11-05",
-  "total": -2.5,
-  "motivos": []
+  "total": 1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Bruna Surfistinha 2",
   "original": "Bruna Surfistinha 2",
   "data_br": "2027-02-25",
-  "total": -2.5,
-  "motivos": []
+  "total": 1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Nosso Lar 3: Vida Eterna",
   "original": "Nosso Lar 3: Vida Eterna",
   "data_br": "2027-01-21",
-  "total": -2.5,
-  "motivos": []
+  "total": 1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Motoqueiro Fantasma",
   "original": "Ghost Rider",
   "data_br": "2007-02-16",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Lunático",
+  "original": "Creep",
+  "data_br": "",
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Jumanji: Mundo Real",
   "original": "Jumanji: Open World",
   "data_br": "2027-01-07",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Godzilla e Kong: Supernova",
   "original": "Godzilla x Kong: Supernova",
   "data_br": "2027-03-25",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "S.O.S. Novo Louco no Espaço",
   "original": "Spaceballs: The New One",
   "data_br": "2027-04-22",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "The Chosen: Crucificação",
   "original": "The Chosen Crucifixion",
   "data_br": "2027-03-11",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Vingança da Chorona",
   "original": "The Revenge of La Llorona",
   "data_br": "",
-  "total": -3.0,
-  "motivos": []
+  "total": 1.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Angry Birds 3: O Filme",
   "original": "The Angry Birds Movie 3",
   "data_br": "2027-01-01",
-  "total": -4.0,
-  "motivos": []
+  "total": 0.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Asterix: O Reino da Nubia",
   "original": "Astérix - Le Royaume de Nubie",
   "data_br": "2027-02-18",
-  "total": -5.5,
-  "motivos": []
+  "total": -1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Um Filme Minecraft: Ao Quadrado",
   "original": "A Minecraft Movie Squared",
   "data_br": "2027-07-22",
-  "total": -5.5,
-  "motivos": []
+  "total": -1.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "As Tartarugas Ninja: Caos Mutante 2",
   "original": "Teenage Mutant Ninja Turtles: Mutant Mayhem 2",
   "data_br": "2027-08-12",
-  "total": -6.0,
-  "motivos": []
+  "total": -2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "A Era do Gelo: Mundo de Lava",
   "original": "Ice Age: Boiling Point",
   "data_br": "2027-01-28",
-  "total": -6.0,
-  "motivos": []
+  "total": -2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
  },
  {
   "titulo": "Os Simpsons Contra o Futuro: O Filme",
   "original": "The Simpsons vs. the Future: The Movie",
   "data_br": "2027-09-02",
-  "total": -6.0,
-  "motivos": []
+  "total": -2.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Ghostwatch",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
  },
  {
   "titulo": "Bola pra Cima",
@@ -3976,6 +5134,13 @@
  },
  {
   "titulo": "Caramelo",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "Ataque Brutal",
   "total": null,
   "motivos": [
    "só streaming/TV"
@@ -4003,7 +5168,28 @@
   ]
  },
  {
+  "titulo": "Wicked: One Wonderful Night",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "Descendants/ZOMBIES Worlds Collide: Concert Special",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
   "titulo": "Lean On Me",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "Sebastian Maniscalco: Algo Está Errado",
   "total": null,
   "motivos": [
    "só streaming/TV"
@@ -4038,7 +5224,28 @@
   ]
  },
  {
+  "titulo": "Harry Styles: Uma Noite em Manchester",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "Forever Young: A Grammy Salute to Rod Stewart Live",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
   "titulo": "Southbank at 75: You Are Here",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "Disney Princess: The Ultimate Concert Celebration",
   "total": null,
   "motivos": [
    "só streaming/TV"
@@ -4053,6 +5260,13 @@
  },
  {
   "titulo": "Feel It Forever",
+  "total": null,
+  "motivos": [
+   "só streaming/TV"
+  ]
+ },
+ {
+  "titulo": "COUNTDOWN CONCERT 2026-2027 STARTO to WORLD",
   "total": null,
   "motivos": [
    "só streaming/TV"
