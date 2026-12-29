@@ -3,7 +3,7 @@
   "titulo": "Apenas uma Ilusão",
   "original": "Juste une illusion",
   "data_br": "2026-11-12",
-  "total": 24.58,
+  "total": 24.61,
   "motivos": [
    "você segue Olivier Nakache",
    "você segue Éric Toledano",
@@ -42,7 +42,7 @@
   "titulo": "A Terra do Meu Pai",
   "original": "Fatherland",
   "data_br": "2026-10-29",
-  "total": 20.36,
+  "total": 20.34,
   "motivos": [
    "você segue Paweł Pawlikowski",
    "diretor com 2 filmes bem avaliados",
@@ -65,18 +65,6 @@
   ]
  },
  {
-  "titulo": "A Única Saída",
-  "original": "어쩔수가없다",
-  "data_br": "2026-01-22",
-  "total": 19.0,
-  "motivos": [
-   "você segue Park Chan-wook",
-   "diretor com 9 filmes bem avaliados",
-   "nota 7.5 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "앨리",
   "original": "앨리",
   "data_br": "",
@@ -90,10 +78,22 @@
   ]
  },
  {
+  "titulo": "A Única Saída",
+  "original": "어쩔수가없다",
+  "data_br": "2026-01-22",
+  "total": 18.98,
+  "motivos": [
+   "você segue Park Chan-wook",
+   "diretor com 9 filmes bem avaliados",
+   "nota 7.5 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Na Zona Cinzenta",
   "original": "In the Grey",
   "data_br": "2026-05-14",
-  "total": 18.44,
+  "total": 18.5,
   "motivos": [
    "você segue Guy Ritchie",
    "diretor com 10 filmes bem avaliados",
@@ -105,7 +105,7 @@
   "titulo": "Toy Story 5",
   "original": "Toy Story 5",
   "data_br": "2026-06-18",
-  "total": 18.35,
+  "total": 18.33,
   "motivos": [
    "animação de Pixar",
    "você segue Andrew Stanton",
@@ -118,7 +118,7 @@
   "titulo": "A Ilha Esquecida",
   "original": "Forgotten Island",
   "data_br": "2026-09-10",
-  "total": 18.35,
+  "total": 18.3,
   "motivos": [
    "diretor de animação reconhecido",
    "você segue Joel Crawford",
@@ -143,7 +143,7 @@
   "titulo": "Ponto Sem Retorno",
   "original": "The Dog Stars",
   "data_br": "2026-08-27",
-  "total": 17.88,
+  "total": 17.87,
   "motivos": [
    "você segue Ridley Scott",
    "diretor com 12 filmes bem avaliados",
@@ -283,7 +283,7 @@
   "titulo": "Duna: Parte Três",
   "original": "Dune: Part Three",
   "data_br": "2026-12-15",
-  "total": 17.39,
+  "total": 17.37,
   "motivos": [
    "você segue Denis Villeneuve",
    "diretor com 10 filmes bem avaliados",
@@ -615,15 +615,27 @@
   ]
  },
  {
+  "titulo": "O Ser Querido",
+  "original": "El ser querido",
+  "data_br": "2026-11-26",
+  "total": 16.98,
+  "motivos": [
+   "diretor com 3 filmes bem avaliados",
+   "produção Le Pacte",
+   "nota 7.1 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "As Novas Desventuras de Cliff Booth",
   "original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
   "data_br": "2026-11-25",
-  "total": 16.35,
+  "total": 16.25,
   "motivos": [
    "você segue David Fincher",
    "diretor com 9 filmes bem avaliados",
    "produção Plan B Entertainment",
-   "nota 7.4 no TMDB",
+   "nota 7.3 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -643,7 +655,7 @@
   "titulo": "Avatar Aang: O Último Mestre do Ar",
   "original": "Avatar Aang: The Last Airbender",
   "data_br": "",
-  "total": 16.1,
+  "total": 16.08,
   "motivos": [
    "diretor de animação reconhecido",
    "diretor com 6 filmes bem avaliados",
@@ -656,23 +668,11 @@
   "titulo": "Ray Gunn",
   "original": "Ray Gunn",
   "data_br": "2026-12-03",
-  "total": 16.05,
+  "total": 16.04,
   "motivos": [
    "técnica: adult animation",
    "diretor com 7 filmes bem avaliados",
    "nota 7.9 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "O Ser Querido",
-  "original": "El ser querido",
-  "data_br": "2026-11-26",
-  "total": 15.98,
-  "motivos": [
-   "diretor com 3 filmes bem avaliados",
-   "produção Le Pacte",
-   "nota 7.1 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -816,7 +816,7 @@
   "titulo": "Cara de Um, Focinho de Outro",
   "original": "Hoppers",
   "data_br": "2026-03-05",
-  "total": 13.78,
+  "total": 13.77,
   "motivos": [
    "animação de Pixar",
    "diretor com 2 filmes bem avaliados",
@@ -828,7 +828,7 @@
   "titulo": "Como Mágica",
   "original": "Swapped",
   "data_br": "",
-  "total": 13.55,
+  "total": 13.56,
   "motivos": [
    "diretor de animação reconhecido",
    "diretor com 3 filmes bem avaliados",
@@ -1076,7 +1076,7 @@
   "titulo": "Frankenstein",
   "original": "Frankenstein",
   "data_br": "2025-10-23",
-  "total": 12.65,
+  "total": 12.62,
   "motivos": [
    "diretor com 5 filmes bem avaliados",
    "nota 7.6 no TMDB",
@@ -1098,10 +1098,20 @@
   "titulo": "Nouvelle Vague",
   "original": "Nouvelle Vague",
   "data_br": "2025-12-18",
-  "total": 12.53,
+  "total": 12.52,
   "motivos": [
    "diretor com 9 filmes bem avaliados",
    "nota 7.2 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Jim Queen à la recherche de la Chloroqueer",
+  "original": "Jim Queen à la recherche de la Chloroqueer",
+  "data_br": "2026-11-19",
+  "total": 12.5,
+  "motivos": [
+   "técnica: adult animation",
    "parecido com o que você marcou"
   ]
  },
@@ -1131,7 +1141,7 @@
   "titulo": "Dia D",
   "original": "Disclosure Day",
   "data_br": "2026-06-11",
-  "total": 12.35,
+  "total": 12.28,
   "motivos": [
    "diretor com 24 filmes bem avaliados",
    "nota 7.4 no TMDB",
@@ -1256,17 +1266,6 @@
   ]
  },
  {
-  "titulo": "Fjord",
-  "original": "Fjord",
-  "data_br": "2027-02-04",
-  "total": 11.5,
-  "motivos": [
-   "diretor com 4 filmes bem avaliados",
-   "nota 7.3 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "A Margem do Rio",
   "original": "A Margem do Rio",
   "data_br": "2027-01-07",
@@ -1322,7 +1321,7 @@
   "titulo": "A Longa Marcha: Caminhe ou Morra",
   "original": "The Long Walk",
   "data_br": "2025-09-18",
-  "total": 11.48,
+  "total": 11.45,
   "motivos": [
    "diretor com 5 filmes bem avaliados",
    "nota 6.8 no TMDB",
@@ -1330,13 +1329,13 @@
   ]
  },
  {
-  "titulo": "A Bola Preta",
-  "original": "La bola negra",
-  "data_br": "2027-01-14",
+  "titulo": "Fjord",
+  "original": "Fjord",
+  "data_br": "2027-02-04",
   "total": 11.45,
   "motivos": [
-   "produção Le Pacte",
-   "nota 7.8 no TMDB",
+   "diretor com 4 filmes bem avaliados",
+   "nota 7.3 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1348,6 +1347,17 @@
   "motivos": [
    "diretor com 5 filmes bem avaliados",
    "nota 6.8 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Bola Preta",
+  "original": "La bola negra",
+  "data_br": "2027-01-14",
+  "total": 11.44,
+  "motivos": [
+   "produção Le Pacte",
+   "nota 7.8 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1366,10 +1376,10 @@
   "titulo": "Eu Sou o Rocky",
   "original": "I Play Rocky",
   "data_br": "2026-11-19",
-  "total": 11.05,
+  "total": 11.15,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
-   "nota 8.1 no TMDB",
+   "nota 8.2 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1726,6 +1736,15 @@
   ]
  },
  {
+  "titulo": "Retratos da Várzea",
+  "original": "Retratos da Várzea",
+  "data_br": "2026-11-26",
+  "total": 11.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Untitled Hawaii Five-0 Film",
   "original": "Untitled Hawaii Five-0 Film",
   "data_br": "",
@@ -1759,7 +1778,7 @@
   "titulo": "Tigre de Papel",
   "original": "Paper Tiger",
   "data_br": "2026-12-25",
-  "total": 10.9,
+  "total": 10.83,
   "motivos": [
    "na sua lista",
    "produção RT Features",
@@ -1772,10 +1791,10 @@
   "titulo": "Operação Sombra",
   "original": "捕风追影",
   "data_br": "",
-  "total": 10.75,
+  "total": 10.67,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
-   "nota 8.4 no TMDB",
+   "nota 8.3 no TMDB",
    "parecido com o que você marcou",
    "ainda sem data no Brasil"
   ]
@@ -1784,7 +1803,7 @@
   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
   "original": "The Hunger Games: Sunrise on the Reaping",
   "data_br": "2026-11-18",
-  "total": 10.64,
+  "total": 10.65,
   "motivos": [
    "diretor com 5 filmes bem avaliados",
    "nota 7.6 no TMDB",
@@ -1825,16 +1844,6 @@
   ]
  },
  {
-  "titulo": "Jim Queen à la recherche de la Chloroqueer",
-  "original": "Jim Queen à la recherche de la Chloroqueer",
-  "data_br": "2026-11-19",
-  "total": 10.5,
-  "motivos": [
-   "técnica: adult animation",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "劇場版「鬼滅の刃」無限城編 2",
   "original": "劇場版「鬼滅の刃」無限城編 2",
   "data_br": "",
@@ -1853,6 +1862,16 @@
   "motivos": [
    "técnica: anime",
    "diretor com 7 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Nosso Segredo",
+  "original": "Nosso Segredo",
+  "data_br": "2026-08-27",
+  "total": 10.5,
+  "motivos": [
+   "produção Desvia Produções",
    "parecido com o que você marcou"
   ]
  },
@@ -1890,23 +1909,23 @@
   ]
  },
  {
+  "titulo": "Zona Zero",
+  "original": "군체",
+  "data_br": "2026-10-22",
+  "total": 10.33,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "nota 8.1 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "A sangre y fuego",
   "original": "A sangre y fuego",
   "data_br": "",
   "total": 10.3,
   "motivos": [
    "diretor com 4 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Zona Zero",
-  "original": "군체",
-  "data_br": "2026-10-22",
-  "total": 10.3,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "nota 8.1 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1988,13 +2007,12 @@
   ]
  },
  {
-  "titulo": "Vingadores: Doutor Destino",
-  "original": "Avengers: Doomsday",
-  "data_br": "2026-12-16",
-  "total": 10.08,
+  "titulo": "A Última Praia",
+  "original": "La vita va così",
+  "data_br": "2026-12-10",
+  "total": 10.07,
   "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 6.6 no TMDB",
+   "nota 6.9 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -2010,11 +2028,22 @@
   ]
  },
  {
-  "titulo": "Retratos da Várzea",
-  "original": "Retratos da Várzea",
-  "data_br": "2026-11-26",
+  "titulo": "Vingadores: Doutor Destino",
+  "original": "Avengers: Doomsday",
+  "data_br": "2026-12-16",
   "total": 10.0,
   "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "100 Dias",
+  "original": "100 Dias",
+  "data_br": "2026-09-24",
+  "total": 9.9,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
    "parecido com o que você marcou"
   ]
  },
@@ -2062,24 +2091,22 @@
   ]
  },
  {
-  "titulo": "Vidas Passadas",
-  "original": "Past Lives",
-  "data_br": "2024-01-25",
-  "total": 9.8,
-  "motivos": [
-   "produção A24",
-   "nota 7.7 no TMDB",
-   "marcado como cinema de arte",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "Truce",
   "original": "Truce",
   "data_br": "",
   "total": 9.8,
   "motivos": [
    "diretor com 4 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "As Provadoras de Hitler",
+  "original": "Le assaggiatrici",
+  "data_br": "2027-01-07",
+  "total": 9.8,
+  "motivos": [
+   "nota 6.7 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -2134,6 +2161,18 @@
   ]
  },
  {
+  "titulo": "Vidas Passadas",
+  "original": "Past Lives",
+  "data_br": "2024-01-25",
+  "total": 9.79,
+  "motivos": [
+   "produção A24",
+   "nota 7.7 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Stray Kids: The dominATE Experience",
   "original": "스트레이 키즈: 더 도미네이트 익스피리언스",
   "data_br": "2026-02-05",
@@ -2175,12 +2214,20 @@
   ]
  },
  {
-  "titulo": "Nosso Segredo",
-  "original": "Nosso Segredo",
-  "data_br": "2026-08-27",
+  "titulo": "Cinco Júlias",
+  "original": "Cinco Júlias",
+  "data_br": "2026-12-24",
   "total": 9.5,
   "motivos": [
-   "produção Desvia Produções",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Meu Verão na Sicília",
+  "original": "Gioia mia",
+  "data_br": "2026-10-22",
+  "total": 9.5,
+  "motivos": [
    "parecido com o que você marcou"
   ]
  },
@@ -2283,6 +2330,15 @@
   ]
  },
  {
+  "titulo": "Josephine: Fragmentos de um Crime",
+  "original": "Josephine",
+  "data_br": "2026-11-19",
+  "total": 9.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Behemoth! Uma Vida Composta em Peças",
   "original": "Behemoth!",
   "data_br": "2026-12-03",
@@ -2307,7 +2363,7 @@
   "titulo": "Supergirl",
   "original": "Supergirl",
   "data_br": "2026-06-25",
-  "total": 8.78,
+  "total": 8.77,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
    "nota 6.6 no TMDB",
@@ -2739,6 +2795,17 @@
   ]
  },
  {
+  "titulo": "Leviticus: Ritual de Sangue",
+  "original": "Leviticus",
+  "data_br": "2026-11-26",
+  "total": 8.5,
+  "motivos": [
+   "nota 6.8 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "劇場版 薬屋のひとりごと 亡妃の秘宝",
   "original": "劇場版 薬屋のひとりごと 亡妃の秘宝",
   "data_br": "2027-03-25",
@@ -2756,27 +2823,6 @@
   "motivos": [
    "diretor de animação reconhecido",
    "diretor com 9 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Leviticus: Ritual de Sangue",
-  "original": "Leviticus",
-  "data_br": "2026-11-26",
-  "total": 8.45,
-  "motivos": [
-   "nota 6.8 no TMDB",
-   "marcado como cinema de arte",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "A Última Praia",
-  "original": "La vita va così",
-  "data_br": "2026-12-10",
-  "total": 8.07,
-  "motivos": [
-   "nota 6.9 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -2804,6 +2850,15 @@
   "titulo": "Uivo de Inverno",
   "original": "Aullido de invierno",
   "data_br": "2026-12-31",
+  "total": 8.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "I fratelli Segreto",
+  "original": "I fratelli Segreto",
+  "data_br": "",
   "total": 8.0,
   "motivos": [
    "parecido com o que você marcou"
@@ -2838,13 +2893,12 @@
   ]
  },
  {
-  "titulo": "Club Kid",
-  "original": "Club Kid",
+  "titulo": "O Homem de Ouro",
+  "original": "O Homem de Ouro",
   "data_br": "",
-  "total": 7.95,
+  "total": 7.9,
   "motivos": [
-   "nota 7.8 no TMDB",
-   "marcado como cinema de arte",
+   "diretor com 2 filmes bem avaliados",
    "parecido com o que você marcou"
   ]
  },
@@ -2872,16 +2926,6 @@
   "titulo": "Jerry and Ms. Universe",
   "original": "Jerry and Ms. Universe",
   "data_br": "",
-  "total": 7.9,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "100 Dias",
-  "original": "100 Dias",
-  "data_br": "2026-09-24",
   "total": 7.9,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
@@ -2991,8 +3035,8 @@
   ]
  },
  {
-  "titulo": "ドクター アポカリプス",
-  "original": "ドクター アポカリプス",
+  "titulo": "닥터 아포칼립스",
+  "original": "닥터 아포칼립스",
   "data_br": "",
   "total": 7.9,
   "motivos": [
@@ -3007,6 +3051,17 @@
   "total": 7.9,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Club Kid",
+  "original": "Club Kid",
+  "data_br": "",
+  "total": 7.86,
+  "motivos": [
+   "nota 7.7 no TMDB",
+   "marcado como cinema de arte",
    "parecido com o que você marcou"
   ]
  },
@@ -3029,16 +3084,6 @@
   "motivos": [
    "diretor de animação reconhecido",
    "diretor com 4 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "As Provadoras de Hitler",
-  "original": "Le assaggiatrici",
-  "data_br": "2027-01-07",
-  "total": 7.8,
-  "motivos": [
-   "nota 6.7 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -3106,15 +3151,6 @@
   ]
  },
  {
-  "titulo": "Cinco Júlias",
-  "original": "Cinco Júlias",
-  "data_br": "2026-12-24",
-  "total": 7.5,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "Feito Pipa",
   "original": "Feito Pipa",
   "data_br": "2026-10-29",
@@ -3127,15 +3163,6 @@
   "titulo": "Rua Málaga",
   "original": "Calle Málaga",
   "data_br": "",
-  "total": 7.5,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Meu Verão na Sicília",
-  "original": "Gioia mia",
-  "data_br": "2026-10-22",
   "total": 7.5,
   "motivos": [
    "parecido com o que você marcou"
@@ -3291,16 +3318,6 @@
   "titulo": "The Big Blow",
   "original": "The Big Blow",
   "data_br": "",
-  "total": 7.4,
-  "motivos": [
-   "diretor com 2 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "John Rambo",
-  "original": "John Rambo",
-  "data_br": "2027-06-03",
   "total": 7.4,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
@@ -3592,30 +3609,21 @@
   ]
  },
  {
-  "titulo": "Josephine: Fragmentos de um Crime",
-  "original": "Josephine",
-  "data_br": "2026-11-19",
-  "total": 7.0,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Filhas da Noite",
-  "original": "Filhas da Noite",
-  "data_br": "2024-12-04",
-  "total": 7.0,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "A Place in Hell",
   "original": "A Place in Hell",
   "data_br": "",
   "total": 7.0,
   "motivos": [
    "produção NEON",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Uma em Mil",
+  "original": "Uma em Mil",
+  "data_br": "2026-12-03",
+  "total": 7.0,
+  "motivos": [
    "parecido com o que você marcou"
   ]
  },
@@ -3663,7 +3671,7 @@
   "titulo": "Wicker: Feito Sob Medida",
   "original": "Wicker",
   "data_br": "2027-02-18",
-  "total": 6.33,
+  "total": 6.35,
   "motivos": [
    "nota 7.4 no TMDB",
    "parecido com o que você marcou"
@@ -3716,15 +3724,6 @@
   "total": 6.1,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Uma em Mil",
-  "original": "Uma em Mil",
-  "data_br": "2026-12-03",
-  "total": 6.0,
-  "motivos": [
    "parecido com o que você marcou"
   ]
  },
@@ -3876,6 +3875,15 @@
   "titulo": "Oceânico",
   "original": "Oceânico",
   "data_br": "2026-12-24",
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "A Vida de Cada Um",
+  "original": "A Vida de Cada Um",
+  "data_br": "",
   "total": 5.5,
   "motivos": [
    "parecido com o que você marcou"
@@ -4188,6 +4196,15 @@
   ]
  },
  {
+  "titulo": "Noite do Australopithecus",
+  "original": "Noite do Australopithecus",
+  "data_br": "2027-01-01",
+  "total": 5.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Mentira Tem Perna Curta",
   "original": "Mentira Tem Perna Curta",
   "data_br": "2027-04-01",
@@ -4308,7 +4325,7 @@
   "titulo": "SISU: Estrada da Vingança",
   "original": "Sisu 2",
   "data_br": "",
-  "total": 5.03,
+  "total": 5.02,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
    "nota 7.2 no TMDB",
@@ -4780,9 +4797,38 @@
   ]
  },
  {
+  "titulo": "Entrando Numa Grande Fria",
+  "original": "Focker In-Law",
+  "data_br": "2026-11-26",
+  "total": 3.56,
+  "motivos": [
+   "nota 6.9 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Os Farofeiros 3",
+  "original": "Os Farofeiros 3",
+  "data_br": "2026-11-05",
+  "total": 3.5,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "O Senhor das Armas 2",
   "original": "Lords of War",
   "data_br": "2027-01-28",
+  "total": 3.4,
+  "motivos": [
+   "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "John Rambo",
+  "original": "John Rambo",
+  "data_br": "2027-06-03",
   "total": 3.4,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
@@ -4823,15 +4869,6 @@
   "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
   "original": "Hexed",
   "data_br": "2026-11-26",
-  "total": 3.0,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "O Mundo de Emília - Especial de Natal no Sítio",
-  "original": "O Mundo de Emília - Especial de Natal no Sítio",
-  "data_br": "2026-12-21",
   "total": 3.0,
   "motivos": [
    "parecido com o que você marcou"
@@ -4956,28 +4993,9 @@
   ]
  },
  {
-  "titulo": "Entrando Numa Grande Fria",
-  "original": "Focker In-Law",
-  "data_br": "2026-11-26",
-  "total": 1.56,
-  "motivos": [
-   "nota 6.9 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "Alice Júnior: Férias de Verão",
   "original": "Alice Júnior: Férias de Verão",
   "data_br": "2027-01-28",
-  "total": 1.5,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Os Farofeiros 3",
-  "original": "Os Farofeiros 3",
-  "data_br": "2026-11-05",
   "total": 1.5,
   "motivos": [
    "parecido com o que você marcou"

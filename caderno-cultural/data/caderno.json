@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T20:00+00:00",
+ "gerado_em": "2026-12-29T17:14+00:00",
  "secoes": {
   "ultima_chance": [],
   "quinzena": [
@@ -25,7 +25,12 @@
      "Searchlight Pictures",
      "Blueprint Pictures"
     ],
-    "elenco": [],
+    "elenco": [
+     {
+      "id": 6949,
+      "nome": "John Malkovich"
+     }
+    ],
     "paises": [
      "GB",
      "US"
@@ -35,19 +40,6 @@
     "onde": [],
     "sessoes": [
      {
-      "data": "2026-12-28",
-      "hora": "20:20",
-      "sala": "Cinema Belas Artes",
-      "lat": -21.17089,
-      "lng": -47.8184,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 295.0,
-      "favorita": true
-     },
-     {
       "data": "2026-12-29",
       "hora": "20:20",
       "sala": "Cinema Belas Artes",
@@ -62,32 +54,6 @@
      },
      {
       "data": "2026-12-29",
-      "hora": "20:50",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-30",
-      "hora": "20:50",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
-     },
-     {
-      "data": "2027-01-01",
       "hora": "20:50",
       "sala": "Cinema Reserva Cultural São Paulo",
       "lat": -23.56498,
@@ -101,16 +67,55 @@
      },
      {
       "data": "2027-01-02",
-      "hora": "20:50",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
+      "hora": "20:40",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 4.2,
-      "favorita": false
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "20:40",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-04",
+      "hora": "20:40",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-05",
+      "hora": "20:40",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
      }
     ],
     "poster": "https://image.tmdb.org/t/p/w185/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
@@ -207,8 +212,8 @@
     ],
     "sessoes": [
      {
-      "data": "2026-12-28",
-      "hora": "20:00",
+      "data": "2026-12-29",
+      "hora": "20:10",
       "sala": "Kinoplex Itaim",
       "lat": -23.58452,
       "lng": -46.67453,
@@ -220,21 +225,8 @@
       "favorita": true
      },
      {
-      "data": "2026-12-28",
-      "hora": "20:50",
-      "sala": "Kinoplex Vila Olímpia",
-      "lat": -23.59577,
-      "lng": -46.68689,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 2.2,
-      "favorita": true
-     },
-     {
       "data": "2026-12-29",
-      "hora": "20:10",
+      "hora": "21:10",
       "sala": "Kinoplex Itaim",
       "lat": -23.58452,
       "lng": -46.67453,
@@ -274,6 +266,19 @@
      {
       "data": "2026-12-30",
       "hora": "21:10",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.0,
+      "favorita": true
+     },
+     {
+      "data": "2026-12-30",
+      "hora": "21:10",
       "sala": "Kinoplex Vila Olímpia",
       "lat": -23.59577,
       "lng": -46.68689,
@@ -288,9 +293,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
     "link": "https://www.themoviedb.org/movie/1170608",
     "pontos": {
-     "base": 10.39,
+     "base": 10.37,
      "afinidade": 4.0,
-     "total": 17.39
+     "total": 17.37
     },
     "motivos": [
      "você segue Denis Villeneuve",
@@ -354,45 +359,6 @@
     "onde": [],
     "sessoes": [
      {
-      "data": "2026-12-28",
-      "hora": "20:30",
-      "sala": "Cinema Belas Artes",
-      "lat": -21.17089,
-      "lng": -47.8184,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 295.0,
-      "favorita": true
-     },
-     {
-      "data": "2026-12-28",
-      "hora": "20:40",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-28",
-      "hora": "21:10",
-      "sala": "Espaço Petrobras de Cinema",
-      "lat": -23.55664,
-      "lng": -46.65837,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.9,
-      "favorita": false
-     },
-     {
       "data": "2026-12-29",
       "hora": "20:30",
       "sala": "Cinema Belas Artes",
@@ -404,22 +370,61 @@
       "horario": "ok",
       "km": 295.0,
       "favorita": true
-     },
-     {
-      "data": "2026-12-29",
-      "hora": "20:40",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
      },
      {
       "data": "2026-12-30",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-01",
+      "hora": "20:50",
+      "sala": "Cinesystem Belas Artes Frei Caneca",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-04",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-05",
+      "hora": "20:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-06",
       "hora": "20:30",
       "sala": "Cinema Belas Artes",
       "lat": -21.17089,
@@ -503,36 +508,17 @@
        "17:15"
       ],
       "dublado": false
+     },
+     {
+      "sala": "Instituto Moreira Salles - IMS Paulista",
+      "horas": [
+       "14:30"
+      ],
+      "dublado": false
      }
     ],
     "sessoes": [
      {
-      "data": "2026-12-28",
-      "hora": "19:00",
-      "sala": "Cinema Belas Artes",
-      "lat": -21.17089,
-      "lng": -47.8184,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 295.0,
-      "favorita": true
-     },
-     {
-      "data": "2026-12-28",
-      "hora": "20:00",
-      "sala": "Cinesystem Belas Artes Frei Caneca",
-      "lat": 0.0,
-      "lng": 0.0,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 5674.8,
-      "favorita": true
-     },
-     {
       "data": "2026-12-29",
       "hora": "19:00",
       "sala": "Cinema Belas Artes",
@@ -543,19 +529,6 @@
       "fonte": "ingresso",
       "horario": "ok",
       "km": 295.0,
-      "favorita": true
-     },
-     {
-      "data": "2026-12-29",
-      "hora": "20:00",
-      "sala": "Cinesystem Belas Artes Frei Caneca",
-      "lat": 0.0,
-      "lng": 0.0,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 5674.8,
       "favorita": true
      },
      {
@@ -572,16 +545,55 @@
       "favorita": true
      },
      {
-      "data": "2026-12-30",
-      "hora": "20:00",
-      "sala": "Cinesystem Belas Artes Frei Caneca",
-      "lat": 0.0,
-      "lng": 0.0,
+      "data": "2027-01-02",
+      "hora": "15:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 5674.8,
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "15:30",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "19:00",
+      "sala": "Cinema Belas Artes",
+      "lat": -21.17089,
+      "lng": -47.8184,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 295.0,
       "favorita": true
      }
     ],
@@ -611,141 +623,6 @@
     "distribuidora": "Sony Pictures",
     "link_ingresso": "https://www.ingresso.com/filme/tudo-pode-ser-visto?city=sao-paulo",
     "epoca": "lancamento"
-   },
-   {
-    "id": "tmdb:31767",
-    "tipo": "filme",
-    "titulo": "Os Demônios",
-    "titulo_original": "The Devils",
-    "ano": "1971",
-    "diretores": [
-     {
-      "id": 32327,
-      "nome": "Ken Russell"
-     }
-    ],
-    "roteiro": [
-     {
-      "id": 32327,
-      "nome": "Ken Russell"
-     }
-    ],
-    "producao": [
-     "Russo Productions"
-    ],
-    "elenco": [],
-    "paises": [
-     "GB"
-    ],
-    "duracao": 112,
-    "data_br": "1999-04-15",
-    "onde": [],
-    "sessoes": [
-     {
-      "data": "2026-12-28",
-      "hora": "20:50",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-28",
-      "hora": "19:00",
-      "sala": "Espaço Petrobras de Cinema",
-      "lat": -23.55664,
-      "lng": -46.65837,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.9,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-29",
-      "hora": "19:00",
-      "sala": "Espaço Petrobras de Cinema",
-      "lat": -23.55664,
-      "lng": -46.65837,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.9,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-30",
-      "hora": "19:00",
-      "sala": "Espaço Petrobras de Cinema",
-      "lat": -23.55664,
-      "lng": -46.65837,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.9,
-      "favorita": false
-     },
-     {
-      "data": "2026-12-30",
-      "hora": "20:00",
-      "sala": "Instituto Moreira Salles SP",
-      "lat": -23.55609,
-      "lng": 46.66197,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 9297.4,
-      "favorita": false
-     },
-     {
-      "data": "2027-01-04",
-      "hora": "19:00",
-      "sala": "Espaço Petrobras de Cinema",
-      "lat": -23.55664,
-      "lng": -46.65837,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.9,
-      "favorita": false
-     }
-    ],
-    "poster": "https://image.tmdb.org/t/p/w185/8pL9MIyfqhQSwAATOz7U7tBF1Z1.jpg",
-    "link": "https://www.themoviedb.org/movie/31767",
-    "pontos": {
-     "base": 2.65,
-     "afinidade": 4.0,
-     "total": 12.15
-    },
-    "motivos": [
-     "clássico em tela grande",
-     "nota 7.6 no TMDB",
-     "parecido com o que você marcou"
-    ],
-    "tracos": [
-     "genero:18",
-     "genero:36",
-     "genero:27",
-     "pais:GB",
-     "diretor:32327",
-     "idioma:en"
-    ],
-    "descoberta": false,
-    "animacao": false,
-    "estudio": null,
-    "distribuidora": "Vitrine Filmes",
-    "link_ingresso": "https://www.ingresso.com/filme/os-demonios?city=sao-paulo",
-    "epoca": "antigo"
    },
    {
     "id": "tmdb:1437696",
@@ -842,9 +719,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/5ppRUNVOcmw1oend2FgLMVRGm3x.jpg",
     "link": "https://www.themoviedb.org/movie/1437696",
     "pontos": {
-     "base": 12.36,
+     "base": 12.34,
      "afinidade": 4.0,
-     "total": 20.36
+     "total": 20.34
     },
     "motivos": [
      "você segue Paweł Pawlikowski",
@@ -903,7 +780,15 @@
     ],
     "duracao": 135,
     "data_br": "2026-11-26",
-    "onde": [],
+    "onde": [
+     {
+      "sala": "Instituto Moreira Salles - IMS Paulista",
+      "horas": [
+       "17:45"
+      ],
+      "dublado": false
+     }
+    ],
     "sessoes": [
      {
       "data": "2027-01-02",
@@ -937,7 +822,7 @@
     "pontos": {
      "base": 7.98,
      "afinidade": 4.0,
-     "total": 15.98
+     "total": 16.98
     },
     "motivos": [
      "diretor com 3 filmes bem avaliados",
@@ -956,6 +841,103 @@
     "estudio": null,
     "distribuidora": "Vitrine Filmes",
     "link_ingresso": "https://www.ingresso.com/filme/o-ser-querido?city=sao-paulo",
+    "epoca": "lancamento"
+   },
+   {
+    "id": "tmdb:1061798",
+    "tipo": "filme",
+    "titulo": "Jim Queen à la recherche de la Chloroqueer",
+    "titulo_original": "Jim Queen à la recherche de la Chloroqueer",
+    "ano": "2026",
+    "diretores": [
+     {
+      "id": 1261454,
+      "nome": "Marco Nguyen"
+     },
+     {
+      "id": 1774224,
+      "nome": "Nicolas Athané"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 1774224,
+      "nome": "Nicolas Athané"
+     },
+     {
+      "id": 1261454,
+      "nome": "Marco Nguyen"
+     },
+     {
+      "id": 1774226,
+      "nome": "Brice Chevillard"
+     }
+    ],
+    "producao": [
+     "Bobbypills",
+     "uMedia"
+    ],
+    "elenco": [],
+    "paises": [
+     "FR",
+     "BE"
+    ],
+    "duracao": 85,
+    "data_br": "2026-11-19",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-02",
+      "hora": "18:20",
+      "sala": "Cinesystem Belas Artes Frei Caneca",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "18:20",
+      "sala": "Cinesystem Belas Artes Frei Caneca",
+      "lat": 0.0,
+      "lng": 0.0,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 5674.8,
+      "favorita": true
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/bILLk1YLaCWmJrhBXXWfYqZpMr8.jpg",
+    "link": "https://www.themoviedb.org/movie/1061798",
+    "pontos": {
+     "base": 4.5,
+     "afinidade": 4.0,
+     "total": 12.5
+    },
+    "motivos": [
+     "técnica: adult animation",
+     "parecido com o que você marcou"
+    ],
+    "tracos": [
+     "genero:16",
+     "genero:35",
+     "pais:FR",
+     "pais:BE",
+     "diretor:1261454",
+     "diretor:1774224",
+     "idioma:fr"
+    ],
+    "descoberta": false,
+    "animacao": true,
+    "estudio": "Bobbypills",
+    "distribuidora": "Pandora Filmes",
+    "link_ingresso": "https://www.ingresso.com/filme/jim-queen?city=sao-paulo",
     "epoca": "lancamento"
    },
    {
@@ -1293,7 +1275,12 @@
      "Sikelia Productions",
      "Aldeas Scholas Films"
     ],
-    "elenco": [],
+    "elenco": [
+     {
+      "id": 1032,
+      "nome": "Martin Scorsese"
+     }
+    ],
     "paises": [
      "IT",
      "US"
@@ -1385,24 +1372,24 @@
   ]
  },
  "estatisticas": {
-  "candidatos": 531,
-  "quinzena_avaliados": 46,
-  "radar_avaliados": 143,
+  "candidatos": 533,
+  "quinzena_avaliados": 57,
+  "radar_avaliados": 144,
   "ultima_avaliados": 0,
-  "filmes_em_cartaz": 21,
+  "filmes_em_cartaz": 23,
   "salas_com_filmes": 3,
-  "ingresso_filmes": 52,
-  "ingresso_estreias": 119,
-  "sessoes_total": 3380,
+  "ingresso_filmes": 53,
+  "ingresso_estreias": 120,
+  "sessoes_total": 5785,
   "sessoes_sem_casar": 0,
   "erros": 0
  },
  "avisos": [
   "Cinemateca Brasileira: nenhum filme reconhecido na página",
   "Cinusp Paulo Emílio: nenhum filme reconhecido na página",
+  "Cine Segall: nenhum filme reconhecido na página",
   "Circuito Spcine Olido: nenhum filme reconhecido na página",
   "Circuito Spcine CCSP: nenhum filme reconhecido na página",
-  "Instituto Moreira Salles - IMS Paulista: nenhum filme reconhecido na página",
   "Ingresso.com, Espaço Petrobras de Cinema / Anexo: Expecting value: line 1 column 1 (char 0)",
   "Ingresso.com, Sato Cinema: Expecting value: line 1 column 1 (char 0)"
  ],
