@@ -3,7 +3,7 @@
   "titulo": "Apenas uma Ilusão",
   "original": "Juste une illusion",
   "data_br": "2026-11-12",
-  "total": 24.55,
+  "total": 24.61,
   "motivos": [
    "você segue Olivier Nakache",
    "você segue Éric Toledano",
@@ -80,7 +80,7 @@
   "titulo": "A Terra do Meu Pai",
   "original": "Fatherland",
   "data_br": "2026-10-29",
-  "total": 18.45,
+  "total": 18.44,
   "motivos": [
    "você segue Paweł Pawlikowski",
    "diretor com 2 filmes bem avaliados",
@@ -117,7 +117,7 @@
   "titulo": "A Ilha Esquecida",
   "original": "Forgotten Island",
   "data_br": "2026-09-10",
-  "total": 18.3,
+  "total": 18.28,
   "motivos": [
    "diretor de animação reconhecido",
    "você segue Joel Crawford",
@@ -142,7 +142,7 @@
   "titulo": "Ponto Sem Retorno",
   "original": "The Dog Stars",
   "data_br": "2026-08-27",
-  "total": 17.86,
+  "total": 17.85,
   "motivos": [
    "você segue Ridley Scott",
    "diretor com 12 filmes bem avaliados",
@@ -275,18 +275,6 @@
   "motivos": [
    "você segue Wong Kar-wai",
    "diretor com 8 filmes bem avaliados",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Duna: Parte Três",
-  "original": "Dune: Part Three",
-  "data_br": "2026-12-15",
-  "total": 17.35,
-  "motivos": [
-   "você segue Denis Villeneuve",
-   "diretor com 10 filmes bem avaliados",
-   "nota 7.4 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -614,6 +602,18 @@
   ]
  },
  {
+  "titulo": "Duna: Parte Três",
+  "original": "Dune: Part Three",
+  "data_br": "2026-12-15",
+  "total": 16.36,
+  "motivos": [
+   "você segue Denis Villeneuve",
+   "diretor com 10 filmes bem avaliados",
+   "nota 7.4 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Violência Gratuita",
   "original": "Funny Games",
   "data_br": "",
@@ -652,22 +652,10 @@
   ]
  },
  {
-  "titulo": "Ray Gunn",
-  "original": "Ray Gunn",
-  "data_br": "2026-12-03",
-  "total": 16.04,
-  "motivos": [
-   "técnica: adult animation",
-   "diretor com 7 filmes bem avaliados",
-   "nota 7.9 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "O Ser Querido",
   "original": "El ser querido",
   "data_br": "2026-11-26",
-  "total": 16.01,
+  "total": 16.02,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
    "produção Le Pacte",
@@ -723,7 +711,7 @@
   "titulo": "Acossado",
   "original": "À bout de souffle",
   "data_br": "1961-03-07",
-  "total": 14.96,
+  "total": 15.0,
   "motivos": [
    "diretor com 8 filmes bem avaliados",
    "nota 7.5 no TMDB",
@@ -731,15 +719,14 @@
   ]
  },
  {
-  "titulo": "Tudo Pode Ser Visto",
-  "original": "You Can See Everything",
-  "data_br": "2026-11-26",
-  "total": 14.12,
+  "titulo": "Ray Gunn",
+  "original": "Ray Gunn",
+  "data_br": "2026-12-03",
+  "total": 14.5,
   "motivos": [
-   "na sua lista",
-   "produção A24",
-   "nota 8.2 no TMDB",
-   "marcado como cinema de arte",
+   "diretor de animação reconhecido",
+   "diretor com 7 filmes bem avaliados",
+   "nota 7.8 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -941,6 +928,19 @@
   ]
  },
  {
+  "titulo": "Tudo Pode Ser Visto",
+  "original": "You Can See Everything",
+  "data_br": "2026-11-26",
+  "total": 13.05,
+  "motivos": [
+   "na sua lista",
+   "produção A24",
+   "nota 8.2 no TMDB",
+   "marcado como cinema de arte",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Untitled Richard Linklater John Brinkley Project",
   "original": "Untitled Richard Linklater John Brinkley Project",
   "data_br": "",
@@ -1084,23 +1084,23 @@
   ]
  },
  {
+  "titulo": "Nouvelle Vague",
+  "original": "Nouvelle Vague",
+  "data_br": "2025-12-18",
+  "total": 12.55,
+  "motivos": [
+   "diretor com 9 filmes bem avaliados",
+   "nota 7.2 no TMDB",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Jim Queen à la recherche de la Chloroqueer",
   "original": "Jim Queen à la recherche de la Chloroqueer",
   "data_br": "2026-11-19",
   "total": 12.5,
   "motivos": [
    "técnica: adult animation",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Nouvelle Vague",
-  "original": "Nouvelle Vague",
-  "data_br": "2025-12-18",
-  "total": 12.5,
-  "motivos": [
-   "diretor com 9 filmes bem avaliados",
-   "nota 7.2 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1130,7 +1130,7 @@
   "titulo": "Dia D",
   "original": "Disclosure Day",
   "data_br": "2026-06-11",
-  "total": 12.27,
+  "total": 12.2,
   "motivos": [
    "diretor com 24 filmes bem avaliados",
    "nota 7.3 no TMDB",
@@ -1182,7 +1182,7 @@
  },
  {
   "titulo": "Covarde",
-  "original": "Les Braves",
+  "original": "Coward",
   "data_br": "2026-12-17",
   "total": 11.9,
   "motivos": [
@@ -1329,24 +1329,24 @@
   ]
  },
  {
-  "titulo": "A Bola Preta",
-  "original": "La bola negra",
-  "data_br": "2027-01-14",
+  "titulo": "Ladrões",
+  "original": "Caught Stealing",
+  "data_br": "2025-08-28",
   "total": 11.45,
   "motivos": [
-   "produção Le Pacte",
-   "nota 7.8 no TMDB",
+   "diretor com 5 filmes bem avaliados",
+   "nota 6.8 no TMDB",
    "parecido com o que você marcou"
   ]
  },
  {
-  "titulo": "Ladrões",
-  "original": "Caught Stealing",
-  "data_br": "2025-08-28",
+  "titulo": "A Bola Preta",
+  "original": "La bola negra",
+  "data_br": "2027-01-14",
   "total": 11.44,
   "motivos": [
-   "diretor com 5 filmes bem avaliados",
-   "nota 6.8 no TMDB",
+   "produção Le Pacte",
+   "nota 7.8 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -1758,11 +1758,11 @@
   "titulo": "Tigre de Papel",
   "original": "Paper Tiger",
   "data_br": "2026-12-25",
-  "total": 10.9,
+  "total": 10.81,
   "motivos": [
    "na sua lista",
    "produção RT Features",
-   "nota 7.1 no TMDB",
+   "nota 7.0 no TMDB",
    "marcado como cinema de arte",
    "parecido com o que você marcou"
   ]
@@ -1783,7 +1783,7 @@
   "titulo": "Jogos Vorazes: Amanhecer na Colheita",
   "original": "The Hunger Games: Sunrise on the Reaping",
   "data_br": "2026-11-18",
-  "total": 10.61,
+  "total": 10.64,
   "motivos": [
    "diretor com 5 filmes bem avaliados",
    "nota 7.6 no TMDB",
@@ -1994,16 +1994,6 @@
   "motivos": [
    "diretor com 7 filmes bem avaliados",
    "nota 8.5 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Vingadores: Doutor Destino",
-  "original": "Avengers: Doomsday",
-  "data_br": "2026-12-16",
-  "total": 10.0,
-  "motivos": [
-   "diretor com 5 filmes bem avaliados",
    "parecido com o que você marcou"
   ]
  },
@@ -2419,6 +2409,16 @@
   ]
  },
  {
+  "titulo": "Vingadores: Doutor Destino",
+  "original": "Avengers: Doomsday",
+  "data_br": "2026-12-16",
+  "total": 9.0,
+  "motivos": [
+   "diretor com 5 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Josephine: Fragmentos de um Crime",
   "original": "Josephine",
   "data_br": "2026-11-19",
@@ -2452,7 +2452,7 @@
   "titulo": "Supergirl",
   "original": "Supergirl",
   "data_br": "2026-06-25",
-  "total": 8.77,
+  "total": 8.76,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
    "nota 6.6 no TMDB",
@@ -2864,32 +2864,12 @@
   ]
  },
  {
-  "titulo": "Sangue Para Drácula",
-  "original": "Blood for Dracula",
-  "data_br": "",
-  "total": 8.5,
-  "motivos": [
-   "clássico em tela grande",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "Witch on the Holy Night - O Filme",
   "original": "魔法使いの夜",
   "data_br": "2027-01-28",
   "total": 8.5,
   "motivos": [
    "técnica: anime",
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Nosso Segredo",
-  "original": "Nosso Segredo",
-  "data_br": "2026-08-27",
-  "total": 8.5,
-  "motivos": [
-   "produção Desvia Produções",
    "parecido com o que você marcou"
   ]
  },
@@ -2994,7 +2974,7 @@
  {
   "titulo": "O Homem de Ouro",
   "original": "O Homem de Ouro",
-  "data_br": "",
+  "data_br": "2027-01-07",
   "total": 7.9,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
@@ -3179,7 +3159,7 @@
   "titulo": "Club Kid",
   "original": "Club Kid",
   "data_br": "",
-  "total": 7.73,
+  "total": 7.8,
   "motivos": [
    "nota 7.7 no TMDB",
    "marcado como cinema de arte",
@@ -3727,15 +3707,6 @@
   ]
  },
  {
-  "titulo": "Filhas da Noite",
-  "original": "Filhas da Noite",
-  "data_br": "2024-12-04",
-  "total": 7.0,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "A Place in Hell",
   "original": "A Place in Hell",
   "data_br": "",
@@ -3789,7 +3760,7 @@
   "titulo": "Wicker: Feito Sob Medida",
   "original": "Wicker",
   "data_br": "2027-02-18",
-  "total": 6.34,
+  "total": 6.32,
   "motivos": [
    "nota 7.4 no TMDB",
    "parecido com o que você marcou"
@@ -3964,7 +3935,7 @@
   "titulo": "A Empregada",
   "original": "The Housemaid",
   "data_br": "2025-12-19",
-  "total": 5.65,
+  "total": 5.68,
   "motivos": [
    "diretor com 3 filmes bem avaliados",
    "nota 7.2 no TMDB",
@@ -4350,15 +4321,6 @@
   ]
  },
  {
-  "titulo": "MARTA",
-  "original": "MARTA",
-  "data_br": "2026-12-23",
-  "total": 5.5,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "Noite Ainda Mais Infeliz",
   "original": "Violent Night 2",
   "data_br": "2026-12-03",
@@ -4696,6 +4658,15 @@
   ]
  },
  {
+  "titulo": "Tudo Menos Fantasmas",
+  "original": "Anything But Ghosts",
+  "data_br": "2027-05-06",
+  "total": 5.0,
+  "motivos": [
+   "parecido com o que você marcou"
+  ]
+ },
+ {
   "titulo": "Invocação do Mal: Primeira Comunhão",
   "original": "The Conjuring: First Communion",
   "data_br": "2027-09-09",
@@ -4934,16 +4905,6 @@
   ]
  },
  {
-  "titulo": "Entrando Numa Grande Fria",
-  "original": "Focker In-Law",
-  "data_br": "2026-11-26",
-  "total": 3.45,
-  "motivos": [
-   "nota 6.8 no TMDB",
-   "parecido com o que você marcou"
-  ]
- },
- {
   "titulo": "O Senhor das Armas 2",
   "original": "Lords of War",
   "data_br": "2027-01-28",
@@ -4990,6 +4951,16 @@
   "total": 3.4,
   "motivos": [
    "diretor com 2 filmes bem avaliados",
+   "parecido com o que você marcou"
+  ]
+ },
+ {
+  "titulo": "Entrando Numa Grande Fria",
+  "original": "Focker In-Law",
+  "data_br": "2026-11-26",
+  "total": 3.38,
+  "motivos": [
+   "nota 6.8 no TMDB",
    "parecido com o que você marcou"
   ]
  },
@@ -5197,15 +5168,6 @@
   "titulo": "A Vingança da Chorona",
   "original": "The Revenge of La Llorona",
   "data_br": "",
-  "total": 1.0,
-  "motivos": [
-   "parecido com o que você marcou"
-  ]
- },
- {
-  "titulo": "Tudo Menos Fantasmas",
-  "original": "Anything But Ghosts",
-  "data_br": "2027-05-06",
   "total": 1.0,
   "motivos": [
    "parecido com o que você marcou"

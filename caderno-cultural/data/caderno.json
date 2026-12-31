@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T20:17+00:00",
+ "gerado_em": "2026-12-31T17:09+00:00",
  "secoes": {
   "ultima_chance": [
    {
@@ -16,16 +16,16 @@
     ],
     "roteiro": [
      {
-      "id": 1197395,
-      "nome": "Rubem Rocha Filho"
-     },
-     {
       "id": 112117,
       "nome": "Cacá Diegues"
      },
      {
-      "id": 931718,
-      "nome": "Paulo Gil Soares"
+      "id": 1197395,
+      "nome": "Rubem Rocha Filho"
+     },
+     {
+      "id": 87343,
+      "nome": "Leopoldo Serran"
      }
     ],
     "producao": [
@@ -146,6 +146,141 @@
     "distribuidora": "",
     "link_ingresso": null,
     "epoca": "antigo"
+   },
+   {
+    "id": "tmdb:59990",
+    "tipo": "filme",
+    "titulo": "O Pagador de Promessas",
+    "titulo_original": "O Pagador de Promessas",
+    "ano": "1962",
+    "diretores": [
+     {
+      "id": 1023462,
+      "nome": "Anselmo Duarte"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 1023462,
+      "nome": "Anselmo Duarte"
+     },
+     {
+      "id": 1155695,
+      "nome": "Dias Gomes"
+     }
+    ],
+    "producao": [
+     "Cinedistri"
+    ],
+    "elenco": [],
+    "paises": [
+     "BR"
+    ],
+    "duracao": 92,
+    "data_br": "1962-08-06",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-07",
+      "hora": "18:30",
+      "sala": "CCBB Cinema 11",
+      "obs": "Mostra Pitanga; grátis",
+      "fonte": "CCBB · Mostra Pitanga",
+      "dublado": false,
+      "horario": "especial",
+      "km": 6.8,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/wqxzal8qzNi97iaSSSBQVAsNsyl.jpg",
+    "link": "https://www.themoviedb.org/movie/59990",
+    "pontos": {
+     "base": 1.5,
+     "afinidade": 4.0,
+     "total": 9.0
+    },
+    "motivos": [
+     "clássico em tela grande",
+     "parecido com o que você marcou"
+    ],
+    "tracos": [
+     "genero:18",
+     "pais:BR",
+     "diretor:1023462",
+     "idioma:pt"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "antigo"
+   },
+   {
+    "id": "tmdb:340430",
+    "tipo": "filme",
+    "titulo": "Bahia de Todos os Santos",
+    "titulo_original": "Bahia de Todos os Santos",
+    "ano": "1961",
+    "diretores": [
+     {
+      "id": 1467519,
+      "nome": "Trigueirinho Neto"
+     }
+    ],
+    "roteiro": [
+     {
+      "id": 1467519,
+      "nome": "Trigueirinho Neto"
+     }
+    ],
+    "producao": [
+     "Ubayara Filmes",
+     "Lorenzo Serrano Produções Cinematográficas"
+    ],
+    "elenco": [],
+    "paises": [
+     "BR"
+    ],
+    "duracao": 102,
+    "data_br": "1961-03-19",
+    "onde": [],
+    "sessoes": [
+     {
+      "data": "2027-01-07",
+      "hora": "16:00",
+      "sala": "CCBB Cinema 11",
+      "obs": "Mostra Pitanga; grátis",
+      "fonte": "CCBB · Mostra Pitanga",
+      "dublado": false,
+      "horario": "especial",
+      "km": 6.8,
+      "favorita": false
+     }
+    ],
+    "poster": "https://image.tmdb.org/t/p/w185/okc2PKGom2IkOhZIoxxM4fIl5Yy.jpg",
+    "link": "https://www.themoviedb.org/movie/340430",
+    "pontos": {
+     "base": 1.5,
+     "afinidade": 4.0,
+     "total": 9.0
+    },
+    "motivos": [
+     "clássico em tela grande",
+     "parecido com o que você marcou"
+    ],
+    "tracos": [
+     "genero:18",
+     "pais:BR",
+     "diretor:1467519",
+     "idioma:pt"
+    ],
+    "descoberta": false,
+    "animacao": false,
+    "estudio": null,
+    "distribuidora": "",
+    "link_ingresso": null,
+    "epoca": "antigo"
    }
   ],
   "quinzena": [
@@ -190,19 +325,6 @@
     "onde": [],
     "sessoes": [
      {
-      "data": "2026-12-30",
-      "hora": "20:50",
-      "sala": "Cinema Reserva Cultural São Paulo",
-      "lat": -23.56498,
-      "lng": -46.65106,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 4.2,
-      "favorita": false
-     },
-     {
       "data": "2027-01-01",
       "hora": "20:50",
       "sala": "Cinema Reserva Cultural São Paulo",
@@ -227,6 +349,19 @@
       "horario": "ok",
       "km": 295.0,
       "favorita": true
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "20:50",
+      "sala": "Cinema Reserva Cultural São Paulo",
+      "lat": -23.56498,
+      "lng": -46.65106,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 4.2,
+      "favorita": false
      },
      {
       "data": "2027-01-03",
@@ -342,110 +477,93 @@
     ],
     "duracao": 150,
     "data_br": "2026-12-15",
-    "onde": [
-     {
-      "sala": "Cine Marquise Paulista",
-      "horas": [
-       "14:20",
-       "17:40",
-       "20:40"
-      ],
-      "dublado": false
-     },
-     {
-      "sala": "CineSesc",
-      "horas": [
-       "20:00"
-      ],
-      "dublado": true
-     }
-    ],
+    "onde": [],
     "sessoes": [
      {
-      "data": "2026-12-30",
-      "hora": "20:00",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 2.0,
-      "favorita": true
-     },
-     {
       "data": "2027-01-01",
-      "hora": "20:10",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
+      "hora": "21:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 2.0,
+      "km": 2.2,
       "favorita": true
      },
      {
       "data": "2027-01-02",
-      "hora": "20:30",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
+      "hora": "15:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 2.0,
+      "km": 2.2,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "18:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.2,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "21:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.2,
       "favorita": true
      },
      {
       "data": "2027-01-03",
-      "hora": "20:30",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
+      "hora": "15:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 2.0,
+      "km": 2.2,
       "favorita": true
      },
      {
-      "data": "2027-01-04",
-      "hora": "20:30",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
+      "data": "2027-01-03",
+      "hora": "18:00",
+      "sala": "Kinoplex Vila Olímpia",
+      "lat": -23.59577,
+      "lng": -46.68689,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 2.0,
-      "favorita": true
-     },
-     {
-      "data": "2027-01-05",
-      "hora": "20:30",
-      "sala": "Kinoplex Itaim",
-      "lat": -23.58452,
-      "lng": -46.67453,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 2.0,
+      "km": 2.2,
       "favorita": true
      }
     ],
     "poster": "https://image.tmdb.org/t/p/w185/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
     "link": "https://www.themoviedb.org/movie/1170608",
     "pontos": {
-     "base": 10.35,
+     "base": 10.36,
      "afinidade": 4.0,
-     "total": 17.35
+     "total": 16.36
     },
     "motivos": [
      "você segue Denis Villeneuve",
@@ -509,19 +627,6 @@
     "onde": [],
     "sessoes": [
      {
-      "data": "2026-12-30",
-      "hora": "20:30",
-      "sala": "Cinema Belas Artes",
-      "lat": -21.17089,
-      "lng": -47.8184,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 295.0,
-      "favorita": true
-     },
-     {
       "data": "2027-01-01",
       "hora": "20:50",
       "sala": "Cinesystem Belas Artes Frei Caneca",
@@ -536,15 +641,28 @@
      },
      {
       "data": "2027-01-02",
-      "hora": "20:50",
-      "sala": "Cinesystem Belas Artes Frei Caneca",
-      "lat": 0.0,
-      "lng": 0.0,
+      "hora": "14:20",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 5674.8,
+      "km": 2.0,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-03",
+      "hora": "14:20",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.0,
       "favorita": true
      },
      {
@@ -651,16 +769,21 @@
     ],
     "duracao": 175,
     "data_br": "2026-11-26",
-    "onde": [
-     {
-      "sala": "Cine Marquise Paulista",
-      "horas": [
-       "17:15"
-      ],
-      "dublado": false
-     }
-    ],
+    "onde": [],
     "sessoes": [
+     {
+      "data": "2027-01-01",
+      "hora": "19:50",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.0,
+      "favorita": true
+     },
      {
       "data": "2027-01-01",
       "hora": "20:35",
@@ -672,6 +795,19 @@
       "fonte": "ingresso",
       "horario": "ok",
       "km": 2.2,
+      "favorita": true
+     },
+     {
+      "data": "2027-01-02",
+      "hora": "17:05",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
+      "obs": "",
+      "dublado": false,
+      "fonte": "ingresso",
+      "horario": "ok",
+      "km": 2.0,
       "favorita": true
      },
      {
@@ -689,45 +825,19 @@
      },
      {
       "data": "2027-01-03",
-      "hora": "20:35",
-      "sala": "Kinoplex Vila Olímpia",
-      "lat": -23.59577,
-      "lng": -46.68689,
+      "hora": "17:05",
+      "sala": "Kinoplex Itaim",
+      "lat": -23.58452,
+      "lng": -46.67453,
       "obs": "",
       "dublado": false,
       "fonte": "ingresso",
       "horario": "ok",
-      "km": 2.2,
+      "km": 2.0,
       "favorita": true
      },
      {
-      "data": "2027-01-04",
-      "hora": "20:35",
-      "sala": "Kinoplex Vila Olímpia",
-      "lat": -23.59577,
-      "lng": -46.68689,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 2.2,
-      "favorita": true
-     },
-     {
-      "data": "2027-01-05",
-      "hora": "20:35",
-      "sala": "Kinoplex Vila Olímpia",
-      "lat": -23.59577,
-      "lng": -46.68689,
-      "obs": "",
-      "dublado": false,
-      "fonte": "ingresso",
-      "horario": "ok",
-      "km": 2.2,
-      "favorita": true
-     },
-     {
-      "data": "2027-01-06",
+      "data": "2027-01-03",
       "hora": "20:35",
       "sala": "Kinoplex Vila Olímpia",
       "lat": -23.59577,
@@ -743,9 +853,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
     "link": "https://www.themoviedb.org/movie/1765072",
     "pontos": {
-     "base": 7.12,
+     "base": 7.05,
      "afinidade": 4.0,
-     "total": 14.12
+     "total": 13.05
     },
     "motivos": [
      "na sua lista",
@@ -860,9 +970,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/5ppRUNVOcmw1oend2FgLMVRGm3x.jpg",
     "link": "https://www.themoviedb.org/movie/1437696",
     "pontos": {
-     "base": 10.45,
+     "base": 10.44,
      "afinidade": 4.0,
-     "total": 18.45
+     "total": 18.44
     },
     "motivos": [
      "você segue Paweł Pawlikowski",
@@ -951,9 +1061,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
     "link": "https://www.themoviedb.org/movie/1074074",
     "pontos": {
-     "base": 8.01,
+     "base": 8.02,
      "afinidade": 4.0,
-     "total": 16.01
+     "total": 16.02
     },
     "motivos": [
      "diretor com 3 filmes bem avaliados",
@@ -1503,24 +1613,29 @@
   ]
  },
  "estatisticas": {
-  "candidatos": 546,
-  "quinzena_avaliados": 75,
+  "candidatos": 542,
+  "quinzena_avaliados": 69,
   "radar_avaliados": 140,
-  "ultima_avaliados": 2,
-  "filmes_em_cartaz": 26,
-  "salas_com_filmes": 4,
-  "ingresso_filmes": 46,
-  "ingresso_estreias": 120,
-  "sessoes_total": 7315,
+  "ultima_avaliados": 4,
+  "filmes_em_cartaz": 6,
+  "salas_com_filmes": 1,
+  "ingresso_filmes": 44,
+  "ingresso_estreias": 118,
+  "sessoes_total": 6618,
   "sessoes_sem_casar": 0,
   "erros": 0
  },
  "avisos": [
+  "Cine Marquise Paulista: nenhum filme reconhecido na página",
   "Cinemateca Brasileira: nenhum filme reconhecido na página",
+  "CineSesc: nenhum filme reconhecido na página",
   "Cinusp Paulo Emílio: nenhum filme reconhecido na página",
   "Circuito Spcine Olido: nenhum filme reconhecido na página",
   "Circuito Spcine CCSP: nenhum filme reconhecido na página",
+  "Instituto Moreira Salles - IMS Paulista: nenhum filme reconhecido na página",
   "Ingresso.com, Espaço Petrobras de Cinema / Anexo: Expecting value: line 1 column 1 (char 0)",
+  "Ingresso.com, Instituto Moreira Salles SP: Expecting value: line 1 column 1 (char 0)",
+  "Ingresso.com, Playarte Multiplex Marabá: Expecting value: line 1 column 1 (char 0)",
   "Ingresso.com, Sato Cinema: Expecting value: line 1 column 1 (char 0)"
  ],
  "sem_casar": [],
