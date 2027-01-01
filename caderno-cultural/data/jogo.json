@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31",
+ "gerado_em": "2027-01-01",
  "itens": [
   {
    "id": "tmdb:891621",
@@ -266,53 +266,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:10494",
-   "titulo": "Perfect Blue",
-   "titulo_original": "PERFECT BLUE",
-   "ano": "1998",
-   "diretores": [
-    {
-     "id": 40333,
-     "nome": "今敏"
-    }
-   ],
-   "paises": [
-    "JP"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/79vujbsWEbX4dzffBV541QXN6sf.jpg",
-   "tracos": [
-    "genero:16",
-    "genero:53",
-    "pais:JP",
-    "diretor:40333",
-    "idioma:ja"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:5156",
-   "titulo": "Ladrões de Bicicleta",
-   "titulo_original": "Ladri di biciclette",
-   "ano": "1948",
-   "diretores": [
-    {
-     "id": 12329,
-     "nome": "Vittorio De Sica"
-    }
-   ],
-   "paises": [
-    "IT"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/8hpVv2G8cXXEBp67dkcLNqrjNUs.jpg",
-   "tracos": [
-    "genero:18",
-    "pais:IT",
-    "diretor:12329",
-    "idioma:it"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:387",
    "titulo": "O Barco: Inferno no Mar",
    "titulo_original": "Das Boot",
@@ -334,31 +287,6 @@
     "pais:DE",
     "diretor:5231",
     "idioma:de",
-    "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:1398",
-   "titulo": "Stalker",
-   "titulo_original": "Сталкер",
-   "ano": "1979",
-   "diretores": [
-    {
-     "id": 8452,
-     "nome": "Andrei Tarkovsky"
-    }
-   ],
-   "paises": [
-    "SU"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/ftyrhQS0Kedc55ev4IgBlKSF0ez.jpg",
-   "tracos": [
-    "genero:878",
-    "genero:18",
-    "pais:SU",
-    "diretor:8452",
-    "idioma:ru",
     "duracao:longa"
    ],
    "origem": "classico"
@@ -389,26 +317,76 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:653",
-   "titulo": "Nosferatu: Uma Sinfonia de Horror",
-   "titulo_original": "Nosferatu, eine Symphonie des Grauens",
-   "ano": "1922",
+   "id": "tmdb:10376",
+   "titulo": "A Lenda do Pianista do Mar",
+   "titulo_original": "La leggenda del pianista sull'oceano",
+   "ano": "1998",
    "diretores": [
     {
-     "id": 9076,
-     "nome": "F. W. Murnau"
+     "id": 65314,
+     "nome": "Giuseppe Tornatore"
     }
    ],
    "paises": [
-    "DE"
+    "IT"
    ],
-   "poster": "https://image.tmdb.org/t/p/w342/zEzQTngP7F4qVmLDCWg5Hby6cgX.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/1nAzfbocwtEyvuFVIAycU3xeDrQ.jpg",
    "tracos": [
-    "genero:27",
-    "genero:14",
-    "pais:DE",
-    "diretor:9076",
-    "idioma:de"
+    "genero:18",
+    "genero:10402",
+    "pais:IT",
+    "diretor:65314",
+    "idioma:it",
+    "duracao:longa"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:10098",
+   "titulo": "O Garoto",
+   "titulo_original": "The Kid",
+   "ano": "1921",
+   "diretores": [
+    {
+     "id": 13848,
+     "nome": "Charlie Chaplin"
+    }
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/dQuPjZL1YhZF7uISfqEEqrc1jlg.jpg",
+   "tracos": [
+    "genero:35",
+    "genero:18",
+    "pais:US",
+    "diretor:13848",
+    "idioma:en",
+    "duracao:curta"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:996",
+   "titulo": "Pacto de Sangue",
+   "titulo_original": "Double Indemnity",
+   "ano": "1944",
+   "diretores": [
+    {
+     "id": 3146,
+     "nome": "Billy Wilder"
+    }
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/rHtE9BzynU7JjnV8IZgr5CtXIux.jpg",
+   "tracos": [
+    "genero:80",
+    "genero:53",
+    "pais:US",
+    "diretor:3146",
+    "idioma:en"
    ],
    "origem": "classico"
   },
@@ -438,6 +416,35 @@
     "pais:US",
     "diretor:53431",
     "idioma:ar"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:2000",
+   "titulo": "Aguirre, a Cólera dos Deuses",
+   "titulo_original": "Aguirre, der Zorn Gottes",
+   "ano": "1972",
+   "diretores": [
+    {
+     "id": 6818,
+     "nome": "Werner Herzog"
+    }
+   ],
+   "paises": [
+    "DE",
+    "MX",
+    "PE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bHw8nN9vKn88kqgUsvZrMIiymof.jpg",
+   "tracos": [
+    "genero:36",
+    "genero:12",
+    "genero:18",
+    "pais:DE",
+    "pais:MX",
+    "pais:PE",
+    "diretor:6818",
+    "idioma:de"
    ],
    "origem": "classico"
   },
@@ -696,136 +703,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:906126",
-   "titulo": "A Sociedade da Neve",
-   "titulo_original": "La sociedad de la nieve",
-   "ano": "2023",
-   "diretores": [
-    {
-     "id": 51894,
-     "nome": "J. A. Bayona"
-    }
-   ],
-   "paises": [
-    "ES",
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/7fQTmvKgVGxifieVryqqlxohkoW.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:36",
-    "pais:ES",
-    "pais:US",
-    "diretor:51894",
-    "idioma:es"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:7735",
-   "titulo": "A Onda",
-   "titulo_original": "Die Welle",
-   "ano": "2008",
-   "diretores": [
-    {
-     "id": 52961,
-     "nome": "Dennis Gansel"
-    }
-   ],
-   "paises": [
-    "DE"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/1No5oxuNfsIlAX05ddjOJRcLlM1.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:53",
-    "pais:DE",
-    "diretor:52961",
-    "idioma:de"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:872",
-   "titulo": "Cantando na Chuva",
-   "titulo_original": "Singin' in the Rain",
-   "ano": "1952",
-   "diretores": [
-    {
-     "id": 13294,
-     "nome": "Gene Kelly"
-    },
-    {
-     "id": 13284,
-     "nome": "Stanley Donen"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/tLUOxyl1myKTQGMTCnuA9RRArHS.jpg",
-   "tracos": [
-    "genero:35",
-    "genero:10749",
-    "pais:US",
-    "diretor:13294",
-    "diretor:13284",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:46738",
-   "titulo": "Incêndios",
-   "titulo_original": "Incendies",
-   "ano": "2010",
-   "diretores": [
-    {
-     "id": 137427,
-     "nome": "Denis Villeneuve"
-    }
-   ],
-   "paises": [
-    "CA",
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/uCS7IEfBLoBBLpOdCkfpVA7xhed.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:10752",
-    "genero:9648",
-    "pais:CA",
-    "pais:FR",
-    "diretor:137427",
-    "idioma:fr"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:975",
-   "titulo": "Glória Feita de Sangue",
-   "titulo_original": "Paths of Glory",
-   "ano": "1957",
-   "diretores": [
-    {
-     "id": 240,
-     "nome": "Stanley Kubrick"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/3tn73tCktCnZ9CkiUms2cJC4BKt.jpg",
-   "tracos": [
-    "genero:10752",
-    "genero:18",
-    "pais:US",
-    "diretor:240",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:13310",
    "titulo": "Deixa Ela Entrar",
    "titulo_original": "Låt den rätte komma in",
@@ -980,59 +857,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:25376",
-   "titulo": "O Segredo dos seus Olhos",
-   "titulo_original": "El secreto de sus ojos",
-   "ano": "2009",
-   "diretores": [
-    {
-     "id": 84714,
-     "nome": "Juan José Campanella"
-    }
-   ],
-   "paises": [
-    "AR",
-    "ES"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/pefOYP69bB3ZC6p6B3ZbWc46ioT.jpg",
-   "tracos": [
-    "genero:9648",
-    "genero:53",
-    "genero:18",
-    "pais:AR",
-    "pais:ES",
-    "diretor:84714",
-    "idioma:es"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:1084244",
-   "titulo": "Toy Story 5",
-   "titulo_original": "Toy Story 5",
-   "ano": "2026",
-   "diretores": [
-    {
-     "id": 7,
-     "nome": "Andrew Stanton"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/jTN1hdfP88Km63waezqIN1uUqT3.jpg",
-   "tracos": [
-    "genero:16",
-    "genero:10751",
-    "genero:35",
-    "genero:12",
-    "pais:US",
-    "diretor:7",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:265177",
    "titulo": "Mommy",
    "titulo_original": "Mommy",
@@ -1077,31 +901,6 @@
     "pais:US",
     "diretor:3146",
     "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:7347",
-   "titulo": "Tropa de Elite",
-   "titulo_original": "Tropa de Elite",
-   "ano": "2007",
-   "diretores": [
-    {
-     "id": 52576,
-     "nome": "José Padilha"
-    }
-   ],
-   "paises": [
-    "BR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/wFMkqerSlifIae2cja6K1fdvz2G.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:28",
-    "genero:80",
-    "pais:BR",
-    "diretor:52576",
-    "idioma:pt"
    ],
    "origem": "classico"
   },
@@ -1158,83 +957,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:422",
-   "titulo": "Oito e Meio",
-   "titulo_original": "8½",
-   "ano": "1963",
-   "diretores": [
-    {
-     "id": 4415,
-     "nome": "Federico Fellini"
-    }
-   ],
-   "paises": [
-    "IT",
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/nQkrZRxnvrkb6BV7ZYmdwJoFGDt.jpg",
-   "tracos": [
-    "genero:18",
-    "pais:IT",
-    "pais:FR",
-    "diretor:4415",
-    "idioma:it"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:1327819",
-   "titulo": "Cara de Um, Focinho de Outro",
-   "titulo_original": "Hoppers",
-   "ano": "2026",
-   "diretores": [
-    {
-     "id": 1491592,
-     "nome": "Daniel Chong"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/ftPFJBGbldoWiiPrmesW96zBzdH.jpg",
-   "tracos": [
-    "genero:16",
-    "genero:12",
-    "genero:35",
-    "genero:10751",
-    "genero:878",
-    "pais:US",
-    "diretor:1491592",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:901",
-   "titulo": "Luzes da Cidade",
-   "titulo_original": "City Lights",
-   "ano": "1931",
-   "diretores": [
-    {
-     "id": 13848,
-     "nome": "Charlie Chaplin"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/s0T1MpsDcQCmqOTJ47zASE1PevI.jpg",
-   "tracos": [
-    "genero:35",
-    "genero:18",
-    "genero:10749",
-    "pais:US",
-    "diretor:13848",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:110420",
    "titulo": "Crianças Lobo",
    "titulo_original": "おおかみこどもの雨と雪",
@@ -1280,56 +1002,6 @@
     "pais:SE",
     "diretor:6648",
     "idioma:sv"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:10376",
-   "titulo": "A Lenda do Pianista do Mar",
-   "titulo_original": "La leggenda del pianista sull'oceano",
-   "ano": "1998",
-   "diretores": [
-    {
-     "id": 65314,
-     "nome": "Giuseppe Tornatore"
-    }
-   ],
-   "paises": [
-    "IT"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/1nAzfbocwtEyvuFVIAycU3xeDrQ.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:10402",
-    "pais:IT",
-    "diretor:65314",
-    "idioma:it",
-    "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:10098",
-   "titulo": "O Garoto",
-   "titulo_original": "The Kid",
-   "ano": "1921",
-   "diretores": [
-    {
-     "id": 13848,
-     "nome": "Charlie Chaplin"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/dQuPjZL1YhZF7uISfqEEqrc1jlg.jpg",
-   "tracos": [
-    "genero:35",
-    "genero:18",
-    "pais:US",
-    "diretor:13848",
-    "idioma:en",
-    "duracao:curta"
    ],
    "origem": "classico"
   },
@@ -1384,29 +1056,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:147",
-   "titulo": "Os Incompreendidos",
-   "titulo_original": "Les Quatre Cents Coups",
-   "ano": "1959",
-   "diretores": [
-    {
-     "id": 1650,
-     "nome": "François Truffaut"
-    }
-   ],
-   "paises": [
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/wHITh5qpAZr9e9Q7mtxXYReJxt2.jpg",
-   "tracos": [
-    "genero:18",
-    "pais:FR",
-    "diretor:1650",
-    "idioma:fr"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:1311031",
    "titulo": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
    "titulo_original": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
@@ -1431,33 +1080,6 @@
     "diretor:1283010",
     "idioma:ja",
     "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:655",
-   "titulo": "Paris, Texas",
-   "titulo_original": "Paris, Texas",
-   "ano": "1984",
-   "diretores": [
-    {
-     "id": 2303,
-     "nome": "Wim Wenders"
-    }
-   ],
-   "paises": [
-    "GB",
-    "DE",
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/m9LAmYN699kB7zfDmtx2Nk4gYn9.jpg",
-   "tracos": [
-    "genero:18",
-    "pais:GB",
-    "pais:DE",
-    "pais:FR",
-    "diretor:2303",
-    "idioma:en"
    ],
    "origem": "classico"
   },
@@ -1511,37 +1133,6 @@
     "pais:ES",
     "diretor:121830",
     "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:2011",
-   "titulo": "Persépolis",
-   "titulo_original": "Persepolis",
-   "ano": "2007",
-   "diretores": [
-    {
-     "id": 20659,
-     "nome": "Marjane Satrapi"
-    },
-    {
-     "id": 20709,
-     "nome": "Vincent Paronnaud"
-    }
-   ],
-   "paises": [
-    "FR",
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/nKk6mPk1JmkRxT92MqGWZQoCX2p.jpg",
-   "tracos": [
-    "genero:16",
-    "genero:18",
-    "pais:FR",
-    "pais:US",
-    "diretor:20659",
-    "diretor:20709",
-    "idioma:fr"
    ],
    "origem": "classico"
   },
@@ -1641,133 +1232,6 @@
    "origem": "classico"
   },
   {
-   "id": "tmdb:996",
-   "titulo": "Pacto de Sangue",
-   "titulo_original": "Double Indemnity",
-   "ano": "1944",
-   "diretores": [
-    {
-     "id": 3146,
-     "nome": "Billy Wilder"
-    }
-   ],
-   "paises": [
-    "US"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/rHtE9BzynU7JjnV8IZgr5CtXIux.jpg",
-   "tracos": [
-    "genero:80",
-    "genero:53",
-    "pais:US",
-    "diretor:3146",
-    "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:47931",
-   "titulo": "Tropa de Elite 2: O Inimigo Agora é Outro",
-   "titulo_original": "Tropa de Elite 2",
-   "ano": "2010",
-   "diretores": [
-    {
-     "id": 52576,
-     "nome": "José Padilha"
-    }
-   ],
-   "paises": [
-    "BR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gW2JzWuOKHkKOr33slfBEQJYYeS.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:28",
-    "genero:80",
-    "pais:BR",
-    "diretor:52576",
-    "idioma:pt"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:439",
-   "titulo": "A Doce Vida",
-   "titulo_original": "La dolce vita",
-   "ano": "1960",
-   "diretores": [
-    {
-     "id": 4415,
-     "nome": "Federico Fellini"
-    }
-   ],
-   "paises": [
-    "IT",
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/l0IgwhbAuYIbBgm8YsHRit1Fa4L.jpg",
-   "tracos": [
-    "genero:35",
-    "genero:18",
-    "pais:IT",
-    "pais:FR",
-    "diretor:4415",
-    "idioma:it",
-    "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:149871",
-   "titulo": "O Conto da Princesa Kaguya",
-   "titulo_original": "かぐや姫の物語",
-   "ano": "2013",
-   "diretores": [
-    {
-     "id": 628,
-     "nome": "Isao Takahata"
-    }
-   ],
-   "paises": [
-    "JP"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/cerV9QJhSdDlnUigrsKZQfOeTpA.jpg",
-   "tracos": [
-    "genero:16",
-    "genero:18",
-    "genero:14",
-    "pais:JP",
-    "diretor:628",
-    "idioma:ja"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:25237",
-   "titulo": "Vá e Veja",
-   "titulo_original": "Иди и смотри",
-   "ano": "1985",
-   "diretores": [
-    {
-     "id": 93406,
-     "nome": "Элем Климов"
-    }
-   ],
-   "paises": [
-    "SU"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/tcXEexk4k4PGo6VbUOOXl5W2wlP.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:10752",
-    "genero:36",
-    "genero:27",
-    "pais:SU",
-    "diretor:93406",
-    "idioma:ru"
-   ],
-   "origem": "classico"
-  },
-  {
    "id": "tmdb:458220",
    "titulo": "Palmer",
    "titulo_original": "Palmer",
@@ -1813,85 +1277,6 @@
     "pais:US",
     "diretor:586154",
     "idioma:en"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:11645",
-   "titulo": "Ran",
-   "titulo_original": "乱",
-   "ano": "1985",
-   "diretores": [
-    {
-     "id": 5026,
-     "nome": "Akira Kurosawa"
-    }
-   ],
-   "paises": [
-    "JP",
-    "FR"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/gWw6iyVEoWtYLRNeyS9nv6sgXlx.jpg",
-   "tracos": [
-    "genero:28",
-    "genero:18",
-    "genero:36",
-    "pais:JP",
-    "pais:FR",
-    "diretor:5026",
-    "idioma:ja",
-    "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:593",
-   "titulo": "Solaris",
-   "titulo_original": "Солярис",
-   "ano": "1972",
-   "diretores": [
-    {
-     "id": 8452,
-     "nome": "Andrei Tarkovsky"
-    }
-   ],
-   "paises": [
-    "SU"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/xabQ3ljbRpUYbYxJiRfq7WT15p.jpg",
-   "tracos": [
-    "genero:18",
-    "genero:878",
-    "genero:9648",
-    "pais:SU",
-    "diretor:8452",
-    "idioma:ru",
-    "duracao:longa"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:486947",
-   "titulo": "Culpa",
-   "titulo_original": "Den skyldige",
-   "ano": "2018",
-   "diretores": [
-    {
-     "id": 1923202,
-     "nome": "Gustav Möller"
-    }
-   ],
-   "paises": [
-    "DK"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/wYDk06rt8WAKnhBZX30LVFTh6A3.jpg",
-   "tracos": [
-    "genero:53",
-    "genero:18",
-    "genero:80",
-    "pais:DK",
-    "diretor:1923202",
-    "idioma:da"
    ],
    "origem": "classico"
   },
@@ -2944,35 +2329,6 @@
     "pais:JP",
     "diretor:1188",
     "idioma:ko"
-   ],
-   "origem": "classico"
-  },
-  {
-   "id": "tmdb:2000",
-   "titulo": "Aguirre, a Cólera dos Deuses",
-   "titulo_original": "Aguirre, der Zorn Gottes",
-   "ano": "1972",
-   "diretores": [
-    {
-     "id": 6818,
-     "nome": "Werner Herzog"
-    }
-   ],
-   "paises": [
-    "DE",
-    "MX",
-    "PE"
-   ],
-   "poster": "https://image.tmdb.org/t/p/w342/bHw8nN9vKn88kqgUsvZrMIiymof.jpg",
-   "tracos": [
-    "genero:36",
-    "genero:12",
-    "genero:18",
-    "pais:DE",
-    "pais:MX",
-    "pais:PE",
-    "diretor:6818",
-    "idioma:de"
    ],
    "origem": "classico"
   },
@@ -4106,6 +3462,672 @@
     "pais:RU",
     "diretor:143660",
     "idioma:ru"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:375794",
+   "titulo": "Ninguém Merece, Frida",
+   "titulo_original": "No manches, Frida",
+   "ano": "2016",
+   "diretores": [
+    {
+     "id": 79002,
+     "nome": "Nacho G. Velilla"
+    }
+   ],
+   "paises": [
+    "MX",
+    "DE",
+    "US"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/1HLhSPjTcqaJgfWOMflkJKHuwn.jpg",
+   "tracos": [
+    "genero:35",
+    "pais:MX",
+    "pais:DE",
+    "pais:US",
+    "diretor:79002",
+    "idioma:es"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:760868",
+   "titulo": "Caranguejo Negro",
+   "titulo_original": "Svart krabba",
+   "ano": "2022",
+   "diretores": [
+    {
+     "id": 140283,
+     "nome": "Adam Berg"
+    }
+   ],
+   "paises": [
+    "SE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/sw644BbNIxSGRqjwAC50uskDBHg.jpg",
+   "tracos": [
+    "genero:28",
+    "genero:53",
+    "pais:SE",
+    "diretor:140283",
+    "idioma:sv"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:88273",
+   "titulo": "O Amante da Rainha",
+   "titulo_original": "En kongelig affære",
+   "ano": "2012",
+   "diretores": [
+    {
+     "id": 74752,
+     "nome": "Nikolaj Arcel"
+    }
+   ],
+   "paises": [
+    "CZ",
+    "DK",
+    "DE",
+    "SE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8cGbM2oCOliRYF05EBNT1mKqknD.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:36",
+    "genero:10749",
+    "pais:CZ",
+    "pais:DK",
+    "pais:DE",
+    "pais:SE",
+    "diretor:74752",
+    "idioma:da"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:554596",
+   "titulo": "Ninguém Merece, Frida 2",
+   "titulo_original": "No manches, Frida 2: paraíso destruido",
+   "ano": "2019",
+   "diretores": [
+    {
+     "id": 79002,
+     "nome": "Nacho G. Velilla"
+    }
+   ],
+   "paises": [
+    "MX"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/hKGX8vbL7iQWT1Lr4Vl7dxie9Mr.jpg",
+   "tracos": [
+    "genero:35",
+    "pais:MX",
+    "diretor:79002",
+    "idioma:es"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:375315",
+   "titulo": "O Apartamento",
+   "titulo_original": "فروشنده",
+   "ano": "2016",
+   "diretores": [
+    {
+     "id": 229931,
+     "nome": "اصغر فرهادی"
+    }
+   ],
+   "paises": [
+    "IR",
+    "FR",
+    "QA"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/kGZnoleDpthwsc3DBrPT08CvjLL.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:53",
+    "pais:IR",
+    "pais:FR",
+    "pais:QA",
+    "diretor:229931",
+    "idioma:fa"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:517839",
+   "titulo": "Border",
+   "titulo_original": "Gräns",
+   "ano": "2018",
+   "diretores": [
+    {
+     "id": 1574550,
+     "nome": "Ali Abbasi"
+    }
+   ],
+   "paises": [
+    "DK",
+    "SE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/kVunpVd4Gb0FRD5EvTts0rg5vvk.jpg",
+   "tracos": [
+    "genero:14",
+    "genero:18",
+    "genero:80",
+    "pais:DK",
+    "pais:SE",
+    "diretor:1574550",
+    "idioma:sv"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:17295",
+   "titulo": "A Batalha de Argel",
+   "titulo_original": "La battaglia di Algeri",
+   "ano": "1966",
+   "diretores": [
+    {
+     "id": 90694,
+     "nome": "Gillo Pontecorvo"
+    }
+   ],
+   "paises": [
+    "IT",
+    "DZ"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/egAZJTyIBDWeI9xlmx4sZwvZ2I.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:10752",
+    "genero:36",
+    "pais:IT",
+    "pais:DZ",
+    "diretor:90694",
+    "idioma:it"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:1280738",
+   "titulo": "Fúria Incansável",
+   "titulo_original": "火遮眼",
+   "ano": "2026",
+   "diretores": [
+    {
+     "id": 1113443,
+     "nome": "谷垣健治"
+    }
+   ],
+   "paises": [
+    "HK",
+    "CN",
+    "US"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/AsDF2DNjEPb3y7T6DRw8LiWN77P.jpg",
+   "tracos": [
+    "genero:28",
+    "genero:80",
+    "genero:53",
+    "pais:HK",
+    "pais:CN",
+    "pais:US",
+    "diretor:1113443",
+    "idioma:zh"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:2061",
+   "titulo": "Pusher",
+   "titulo_original": "Pusher",
+   "ano": "1996",
+   "diretores": [
+    {
+     "id": 21183,
+     "nome": "Nicolas Winding Refn"
+    }
+   ],
+   "paises": [
+    "DK"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/bBdk1BjLIgaeumoLWJlXBqdVOZw.jpg",
+   "tracos": [
+    "genero:28",
+    "genero:80",
+    "genero:18",
+    "pais:DK",
+    "diretor:21183",
+    "idioma:da"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:76758",
+   "titulo": "Flores do Oriente",
+   "titulo_original": "金陵十三釵",
+   "ano": "2011",
+   "diretores": [
+    {
+     "id": 607,
+     "nome": "Yimou Zhang"
+    }
+   ],
+   "paises": [
+    "CN",
+    "HK"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/6OBhpnPcL7kHX8KW8l5n603TNbC.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:36",
+    "genero:10752",
+    "pais:CN",
+    "pais:HK",
+    "diretor:607",
+    "idioma:zh"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:9343",
+   "titulo": "Fitzcarraldo",
+   "titulo_original": "Fitzcarraldo",
+   "ano": "1982",
+   "diretores": [
+    {
+     "id": 6818,
+     "nome": "Werner Herzog"
+    }
+   ],
+   "paises": [
+    "DE",
+    "PE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/vxLpcp3LxuhU23Rl74q7k5MReDn.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:12",
+    "pais:DE",
+    "pais:PE",
+    "diretor:6818",
+    "idioma:de",
+    "duracao:longa"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:255709",
+   "titulo": "Esperança",
+   "titulo_original": "소원",
+   "ano": "2013",
+   "diretores": [
+    {
+     "id": 126809,
+     "nome": "이준익"
+    }
+   ],
+   "paises": [
+    "KR"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/m16XObBrqvhX895iwWzZ9Gi7cWY.jpg",
+   "tracos": [
+    "genero:18",
+    "pais:KR",
+    "diretor:126809",
+    "idioma:ko"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:5961",
+   "titulo": "Fanny & Alexander",
+   "titulo_original": "Fanny och Alexander",
+   "ano": "1982",
+   "diretores": [
+    {
+     "id": 6648,
+     "nome": "Ingmar Bergman"
+    }
+   ],
+   "paises": [
+    "SE",
+    "FR",
+    "DE"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/u4q6wg1J2ggIMaVQwdbFQSgv1WF.jpg",
+   "tracos": [
+    "genero:14",
+    "genero:18",
+    "genero:9648",
+    "pais:SE",
+    "pais:FR",
+    "pais:DE",
+    "diretor:6648",
+    "idioma:sv",
+    "duracao:longa"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:12289",
+   "titulo": "A Batalha dos 3 Reinos",
+   "titulo_original": "赤壁",
+   "ano": "2008",
+   "diretores": [
+    {
+     "id": 11401,
+     "nome": "John Woo"
+    }
+   ],
+   "paises": [
+    "CN",
+    "HK",
+    "JP",
+    "KR",
+    "TW"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/nx3PwYewzOBScymcjcF7EIysWxT.jpg",
+   "tracos": [
+    "genero:36",
+    "genero:10752",
+    "genero:28",
+    "pais:CN",
+    "pais:HK",
+    "pais:JP",
+    "pais:KR",
+    "pais:TW",
+    "diretor:11401",
+    "idioma:zh"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:2440",
+   "titulo": "Zona de Risco",
+   "titulo_original": "공동경비구역 JSA",
+   "ano": "2000",
+   "diretores": [
+    {
+     "id": 10099,
+     "nome": "Park Chan-wook"
+    }
+   ],
+   "paises": [
+    "KR"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8buhaL4hh3QQSCgfxaLpBMGw5ti.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:53",
+    "genero:9648",
+    "pais:KR",
+    "diretor:10099",
+    "idioma:ko"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:26451",
+   "titulo": "Investigação sobre um Cidadão Acima de Qualquer Suspeita",
+   "titulo_original": "Indagine su un cittadino al di sopra di ogni sospetto",
+   "ano": "1970",
+   "diretores": [
+    {
+     "id": 95456,
+     "nome": "Elio Petri"
+    }
+   ],
+   "paises": [
+    "IT"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/78J8uySMPfVvXkjYXznBa4fZGUu.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:53",
+    "pais:IT",
+    "diretor:95456",
+    "idioma:it"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:398924",
+   "titulo": "Os Meninos Que Enganavam Nazistas",
+   "titulo_original": "Un sac de billes",
+   "ano": "2017",
+   "diretores": [
+    {
+     "id": 25735,
+     "nome": "Christian Duguay"
+    }
+   ],
+   "paises": [
+    "BE",
+    "CA",
+    "CZ",
+    "FR"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/o9yyogXcUZG3NaBgXvwJMcEQ4b7.jpg",
+   "tracos": [
+    "genero:10752",
+    "genero:18",
+    "pais:BE",
+    "pais:CA",
+    "pais:CZ",
+    "pais:FR",
+    "diretor:25735",
+    "idioma:fr"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:19426",
+   "titulo": "Noites de Cabíria",
+   "titulo_original": "Le notti di Cabiria",
+   "ano": "1957",
+   "diretores": [
+    {
+     "id": 4415,
+     "nome": "Federico Fellini"
+    }
+   ],
+   "paises": [
+    "IT",
+    "FR"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/cawvlpcb45Pk7Z76ofgnRzzwX0B.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:35",
+    "pais:IT",
+    "pais:FR",
+    "diretor:4415",
+    "idioma:it"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:10404",
+   "titulo": "Lanternas Vermelhas",
+   "titulo_original": "大红灯笼高高挂",
+   "ano": "1991",
+   "diretores": [
+    {
+     "id": 607,
+     "nome": "Yimou Zhang"
+    }
+   ],
+   "paises": [
+    "CN",
+    "HK"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/nNgzrXmMa549FVyqs5I0LJbD1OO.jpg",
+   "tracos": [
+    "genero:18",
+    "pais:CN",
+    "pais:HK",
+    "diretor:607",
+    "idioma:zh"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:838240",
+   "titulo": "Meu Amigo Robô",
+   "titulo_original": "Robot Dreams",
+   "ano": "2023",
+   "diretores": [
+    {
+     "id": 95528,
+     "nome": "Pablo Berger"
+    }
+   ],
+   "paises": [
+    "FR",
+    "ES"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/30TUJgAUBbHdq9Rm44Xm6Tlwzwg.jpg",
+   "tracos": [
+    "genero:16",
+    "genero:18",
+    "genero:35",
+    "genero:878",
+    "pais:FR",
+    "pais:ES",
+    "diretor:95528",
+    "idioma:es"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:980477",
+   "titulo": "Ne Zha 2: O Renascer da Alma",
+   "titulo_original": "哪吒之魔童闹海",
+   "ano": "2025",
+   "diretores": [
+    {
+     "id": 2367353,
+     "nome": "饺子"
+    }
+   ],
+   "paises": [
+    "CN"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/wJnb4ikygiVuYLuvj4b4Jpvudn1.jpg",
+   "tracos": [
+    "genero:16",
+    "genero:28",
+    "genero:14",
+    "genero:12",
+    "pais:CN",
+    "diretor:2367353",
+    "idioma:zh"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:18079",
+   "titulo": "Nove Rainhas",
+   "titulo_original": "Nueve reinas",
+   "ano": "2000",
+   "diretores": [
+    {
+     "id": 74907,
+     "nome": "Fabián Bielinsky"
+    }
+   ],
+   "paises": [
+    "AR"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/81dNUMGIB55L8PxYHkcWUG594og.jpg",
+   "tracos": [
+    "genero:80",
+    "genero:53",
+    "genero:18",
+    "pais:AR",
+    "diretor:74907",
+    "idioma:es"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:31442",
+   "titulo": "A Infância de Ivan",
+   "titulo_original": "Иваново детство",
+   "ano": "1962",
+   "diretores": [
+    {
+     "id": 8452,
+     "nome": "Andrei Tarkovsky"
+    }
+   ],
+   "paises": [
+    "SU"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/3ZLz3wMVUYAN9zAAtxgrldpeydR.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:10752",
+    "pais:SU",
+    "diretor:8452",
+    "idioma:ru"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:24188",
+   "titulo": "Aquele Que Sabe Viver",
+   "titulo_original": "Il sorpasso",
+   "ano": "1962",
+   "diretores": [
+    {
+     "id": 57641,
+     "nome": "Dino Risi"
+    }
+   ],
+   "paises": [
+    "IT"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/9vumJKydNxcFtcFNYPIvFeHXVBQ.jpg",
+   "tracos": [
+    "genero:18",
+    "genero:35",
+    "genero:12",
+    "pais:IT",
+    "diretor:57641",
+    "idioma:it"
+   ],
+   "origem": "classico"
+  },
+  {
+   "id": "tmdb:609242",
+   "titulo": "O Roubo do Século",
+   "titulo_original": "El robo del siglo",
+   "ano": "2020",
+   "diretores": [
+    {
+     "id": 567536,
+     "nome": "Ariel Winograd"
+    }
+   ],
+   "paises": [
+    "AR",
+    "US"
+   ],
+   "poster": "https://image.tmdb.org/t/p/w342/8uAwFcUqBpxe4hMCnFwhHCOk3Qt.jpg",
+   "tracos": [
+    "genero:35",
+    "genero:53",
+    "genero:80",
+    "pais:AR",
+    "pais:US",
+    "diretor:567536",
+    "idioma:es"
    ],
    "origem": "classico"
   }

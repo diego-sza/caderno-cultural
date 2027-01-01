@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T17:09+00:00",
+ "gerado_em": "2027-01-01T17:22+00:00",
  "secoes": {
   "ultima_chance": [
    {
@@ -217,38 +217,45 @@
     "epoca": "antigo"
    },
    {
-    "id": "tmdb:340430",
+    "id": "tmdb:66184",
     "tipo": "filme",
-    "titulo": "Bahia de Todos os Santos",
-    "titulo_original": "Bahia de Todos os Santos",
-    "ano": "1961",
+    "titulo": "Barravento",
+    "titulo_original": "Barravento",
+    "ano": "1962",
     "diretores": [
      {
-      "id": 1467519,
-      "nome": "Trigueirinho Neto"
+      "id": 544845,
+      "nome": "Glauber Rocha"
      }
     ],
     "roteiro": [
      {
-      "id": 1467519,
-      "nome": "Trigueirinho Neto"
+      "id": 544847,
+      "nome": "Luiz Paulino dos Santos"
+     },
+     {
+      "id": 544845,
+      "nome": "Glauber Rocha"
+     },
+     {
+      "id": 1469961,
+      "nome": "José Teles de Magalhães"
      }
     ],
     "producao": [
-     "Ubayara Filmes",
-     "Lorenzo Serrano Produções Cinematográficas"
+     "Iglu Filmes"
     ],
     "elenco": [],
     "paises": [
      "BR"
     ],
-    "duracao": 102,
-    "data_br": "1961-03-19",
+    "duracao": 78,
+    "data_br": "1962-05-28",
     "onde": [],
     "sessoes": [
      {
-      "data": "2027-01-07",
-      "hora": "16:00",
+      "data": "2027-01-08",
+      "hora": "18:30",
       "sala": "CCBB Cinema 11",
       "obs": "Mostra Pitanga; grátis",
       "fonte": "CCBB · Mostra Pitanga",
@@ -258,8 +265,8 @@
       "favorita": false
      }
     ],
-    "poster": "https://image.tmdb.org/t/p/w185/okc2PKGom2IkOhZIoxxM4fIl5Yy.jpg",
-    "link": "https://www.themoviedb.org/movie/340430",
+    "poster": "https://image.tmdb.org/t/p/w185/naJthhzYp8kF0YDaAv3BMRHnqAg.jpg",
+    "link": "https://www.themoviedb.org/movie/66184",
     "pontos": {
      "base": 1.5,
      "afinidade": 4.0,
@@ -272,8 +279,9 @@
     "tracos": [
      "genero:18",
      "pais:BR",
-     "diretor:1467519",
-     "idioma:pt"
+     "diretor:544845",
+     "idioma:pt",
+     "duracao:curta"
     ],
     "descoberta": false,
     "animacao": false,
@@ -406,9 +414,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/xqxE6qkEKuBeXInpfLtp6WYZlZA.jpg",
     "link": "https://www.themoviedb.org/movie/891621",
     "pontos": {
-     "base": 17.13,
+     "base": 17.1,
      "afinidade": 4.0,
-     "total": 23.13
+     "total": 23.1
     },
     "motivos": [
      "na sua lista",
@@ -477,7 +485,23 @@
     ],
     "duracao": 150,
     "data_br": "2026-12-15",
-    "onde": [],
+    "onde": [
+     {
+      "sala": "Cine Marquise Paulista",
+      "horas": [
+       "11:45",
+       "15:00"
+      ],
+      "dublado": false
+     },
+     {
+      "sala": "CineSesc",
+      "horas": [
+       "15:30"
+      ],
+      "dublado": true
+     }
+    ],
     "sessoes": [
      {
       "data": "2027-01-01",
@@ -561,9 +585,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/46qTJvJLtJSZ1rk3QTSOrsGrGz7.jpg",
     "link": "https://www.themoviedb.org/movie/1170608",
     "pontos": {
-     "base": 10.36,
+     "base": 10.35,
      "afinidade": 4.0,
-     "total": 16.36
+     "total": 17.35
     },
     "motivos": [
      "você segue Denis Villeneuve",
@@ -769,7 +793,15 @@
     ],
     "duracao": 175,
     "data_br": "2026-11-26",
-    "onde": [],
+    "onde": [
+     {
+      "sala": "Cine Marquise Paulista",
+      "horas": [
+       "14:40"
+      ],
+      "dublado": false
+     }
+    ],
     "sessoes": [
      {
       "data": "2027-01-01",
@@ -853,14 +885,14 @@
     "poster": "https://image.tmdb.org/t/p/w185/l2AEzJ4AQn1p67RKNfYlskvFSAJ.jpg",
     "link": "https://www.themoviedb.org/movie/1765072",
     "pontos": {
-     "base": 7.05,
+     "base": 7.2,
      "afinidade": 4.0,
-     "total": 13.05
+     "total": 14.2
     },
     "motivos": [
      "na sua lista",
      "produção A24",
-     "nota 8.2 no TMDB"
+     "nota 8.3 no TMDB"
     ],
     "tracos": [
      "genero:99",
@@ -970,9 +1002,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/5ppRUNVOcmw1oend2FgLMVRGm3x.jpg",
     "link": "https://www.themoviedb.org/movie/1437696",
     "pontos": {
-     "base": 10.44,
+     "base": 10.45,
      "afinidade": 4.0,
-     "total": 18.44
+     "total": 18.45
     },
     "motivos": [
      "você segue Paweł Pawlikowski",
@@ -1061,9 +1093,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
     "link": "https://www.themoviedb.org/movie/1074074",
     "pontos": {
-     "base": 8.02,
+     "base": 8.0,
      "afinidade": 4.0,
-     "total": 16.02
+     "total": 16.0
     },
     "motivos": [
      "diretor com 3 filmes bem avaliados",
@@ -1087,8 +1119,8 @@
    {
     "id": "tmdb:1061798",
     "tipo": "filme",
-    "titulo": "Jim Queen à la recherche de la Chloroqueer",
-    "titulo_original": "Jim Queen à la recherche de la Chloroqueer",
+    "titulo": "Jim Queen",
+    "titulo_original": "Jim Queen",
     "ano": "2026",
     "diretores": [
      {
@@ -1228,9 +1260,9 @@
     "poster": "https://image.tmdb.org/t/p/w185/kGHyaJTZgCCTOIq4AuszntNP1lG.jpg",
     "link": "https://www.themoviedb.org/movie/10234",
     "pontos": {
-     "base": 8.72,
+     "base": 8.7,
      "afinidade": 4.0,
-     "total": 16.22
+     "total": 16.2
     },
     "motivos": [
      "clássico em tela grande",
@@ -1613,23 +1645,22 @@
   ]
  },
  "estatisticas": {
-  "candidatos": 542,
-  "quinzena_avaliados": 69,
-  "radar_avaliados": 140,
-  "ultima_avaliados": 4,
-  "filmes_em_cartaz": 6,
-  "salas_com_filmes": 1,
+  "candidatos": 539,
+  "quinzena_avaliados": 66,
+  "radar_avaliados": 139,
+  "ultima_avaliados": 5,
+  "filmes_em_cartaz": 13,
+  "salas_com_filmes": 2,
   "ingresso_filmes": 44,
   "ingresso_estreias": 118,
-  "sessoes_total": 6618,
+  "sessoes_total": 6509,
   "sessoes_sem_casar": 0,
   "erros": 0
  },
  "avisos": [
-  "Cine Marquise Paulista: nenhum filme reconhecido na página",
   "Cinemateca Brasileira: nenhum filme reconhecido na página",
-  "CineSesc: nenhum filme reconhecido na página",
   "Cinusp Paulo Emílio: nenhum filme reconhecido na página",
+  "Cine Segall: nenhum filme reconhecido na página",
   "Circuito Spcine Olido: nenhum filme reconhecido na página",
   "Circuito Spcine CCSP: nenhum filme reconhecido na página",
   "Instituto Moreira Salles - IMS Paulista: nenhum filme reconhecido na página",
